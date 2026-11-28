@@ -694,6 +694,20 @@
     "Injury list: Nick Bjugstad (WPG) IR to LTIR",
     "Lines changed: TBL"
    ]
+  },
+  {
+   "id": "2026-11-28.14",
+   "date": "2026-11-28",
+   "n": 14,
+   "utc": "2026-11-28T22:46:58Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: Filip Hallander (EDM) OUT to IR",
+    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
+    "Injury list: Nick Bjugstad (WPG) LTIR to IR",
+    "Lines changed: FLA, TBL"
+   ]
   }
  ]
 }
