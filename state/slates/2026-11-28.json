@@ -31,12 +31,12 @@
   },
   {
    "matchup": "SJS @ COL",
-   "home_win_prob": 0.6677,
+   "home_win_prob": 0.6674,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.6818,
-    "away_prob": 0.3182,
+    "home_prob": 0.6811,
+    "away_prob": 0.3189,
     "books": 6
    },
    "model_home_win_prob": 0.6537,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "WPG @ NJD",
-   "home_win_prob": 0.636,
+   "home_win_prob": 0.6366,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.6213,
-    "away_prob": 0.3787,
+    "home_prob": 0.6227,
+    "away_prob": 0.3773,
     "books": 6
    },
    "model_home_win_prob": 0.6506,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "UTA @ DAL",
-   "home_win_prob": 0.5537,
+   "home_win_prob": 0.5555,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5729,
-    "away_prob": 0.4271,
+    "home_prob": 0.5764,
+    "away_prob": 0.4236,
     "books": 5
    },
    "model_home_win_prob": 0.5346,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "TOR @ PIT",
-   "home_win_prob": 0.5513,
+   "home_win_prob": 0.5509,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5475,
-    "away_prob": 0.4525,
+    "home_prob": 0.5468,
+    "away_prob": 0.4532,
     "books": 6
    },
    "model_home_win_prob": 0.555,
@@ -255,12 +255,12 @@
   },
   {
    "matchup": "NSH @ DET",
-   "home_win_prob": 0.5256,
+   "home_win_prob": 0.5251,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5032,
-    "away_prob": 0.4968,
+    "home_prob": 0.5021,
+    "away_prob": 0.4979,
     "books": 6
    },
    "model_home_win_prob": 0.548,
@@ -283,12 +283,12 @@
   },
   {
    "matchup": "ANA @ LAK",
-   "home_win_prob": 0.5218,
+   "home_win_prob": 0.522,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.567,
-    "away_prob": 0.433,
+    "home_prob": 0.5673,
+    "away_prob": 0.4327,
     "books": 6
    },
    "model_home_win_prob": 0.4767,
@@ -339,12 +339,12 @@
   },
   {
    "matchup": "TBL @ FLA",
-   "home_win_prob": 0.5094,
+   "home_win_prob": 0.5099,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4923,
-    "away_prob": 0.5077,
+    "home_prob": 0.4933,
+    "away_prob": 0.5067,
     "books": 6
    },
    "model_home_win_prob": 0.5265,

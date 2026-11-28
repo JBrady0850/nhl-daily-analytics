@@ -603,6 +603,20 @@
     "Injury list: added Curtis Douglas (SEA, IR)",
     "Injury list: 6 more changes"
    ]
+  },
+  {
+   "id": "2026-11-28.8",
+   "date": "2026-11-28",
+   "n": 8,
+   "utc": "2026-11-28T18:31:19Z",
+   "why": "Game-day watch: LAK goalie: Anton Forsberg (no report) -> Anton Forsberg (Confirmed), reported by Zach Dooley",
+   "changes": [
+    "LAK goalie: Anton Forsberg (projected) to Anton Forsberg (confirmed)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: Ryan Poehling (ANA) LTIR to IR",
+    "Injury list: Igor Shesterkin (NYR) IR to LTIR",
+    "Injury list: Nick Bjugstad (WPG) IR to LTIR"
+   ]
   }
  ]
 }
