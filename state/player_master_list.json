@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-11-28",
-"count": 807,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -2170,6 +2170,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 26
+},
+{
+"team": "EDM",
+"name": "Isaac Howard",
+"player_id": "8483455",
+"position": "L",
+"role": "skater",
+"jersey": 53
 },
 {
 "team": "EDM",

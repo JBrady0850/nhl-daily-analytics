@@ -31,12 +31,12 @@
   },
   {
    "matchup": "SJS @ COL",
-   "home_win_prob": 0.6632,
+   "home_win_prob": 0.6626,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.6727,
-    "away_prob": 0.3273,
+    "home_prob": 0.6715,
+    "away_prob": 0.3285,
     "books": 6
    },
    "model_home_win_prob": 0.6537,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "WSH @ STL",
-   "home_win_prob": 0.4415,
+   "home_win_prob": 0.4407,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4811,
-    "away_prob": 0.5189,
+    "home_prob": 0.4795,
+    "away_prob": 0.5205,
     "books": 6
    },
    "model_home_win_prob": 0.4019,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "TOR @ PIT",
-   "home_win_prob": 0.5394,
+   "home_win_prob": 0.5371,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5429,
-    "away_prob": 0.4571,
+    "home_prob": 0.5381,
+    "away_prob": 0.4619,
     "books": 6
    },
    "model_home_win_prob": 0.536,
@@ -283,12 +283,12 @@
   },
   {
    "matchup": "ANA @ LAK",
-   "home_win_prob": 0.5233,
+   "home_win_prob": 0.5227,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5699,
-    "away_prob": 0.4301,
+    "home_prob": 0.5686,
+    "away_prob": 0.4314,
     "books": 6
    },
    "model_home_win_prob": 0.4767,
@@ -311,12 +311,12 @@
   },
   {
    "matchup": "TBL @ FLA",
-   "home_win_prob": 0.5123,
+   "home_win_prob": 0.5161,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4981,
-    "away_prob": 0.5019,
+    "home_prob": 0.5057,
+    "away_prob": 0.4943,
     "books": 6
    },
    "model_home_win_prob": 0.5265,
@@ -339,7 +339,7 @@
   },
   {
    "matchup": "EDM @ SEA",
-   "home_win_prob": 0.4889,
+   "home_win_prob": 0.4887,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
@@ -347,7 +347,7 @@
     "away_prob": 0.6023,
     "books": 6
    },
-   "model_home_win_prob": 0.58,
+   "model_home_win_prob": 0.5797,
    "home_pillars": {
     "p1_form": 4.663,
     "p2_absence": -1.919,
@@ -358,11 +358,11 @@
    },
    "away_pillars": {
     "p1_form": -5.577,
-    "p2_absence": -2.922,
+    "p2_absence": -2.885,
     "p3_motivation": 0.0,
     "p4_gvi": -1.087,
     "p5_friction": 0.0,
-    "adj_raa": 40.413
+    "adj_raa": 40.451
    }
   }
  ]

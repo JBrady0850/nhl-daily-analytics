@@ -665,6 +665,20 @@
     "Injury list: Nick Bjugstad (WPG) LTIR to IR",
     "Lines changed: COL, PIT"
    ]
+  },
+  {
+   "id": "2026-11-28.12",
+   "date": "2026-11-28",
+   "n": 12,
+   "utc": "2026-11-28T22:01:28Z",
+   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Confirmed), reported by Curtis Pashelka; TBL lineup changed on Daily Faceoff (Last Game (2026-11-27))",
+   "changes": [
+    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
+    "Injury list: added Brandon Hagel (TBL, OUT)",
+    "Injury list: Rickard Rakell (PIT) DTD to OUT",
+    "Injury list: Victor Hedman (TBL) DTD to OUT",
+    "Injury list: Erik Cernak (TBL) DTD to OUT"
+   ]
   }
  ]
 }
