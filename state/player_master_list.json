@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-11-28",
-"count": 806,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -5674,6 +5674,14 @@
 "position": "R",
 "role": "skater",
 "jersey": 65
+},
+{
+"team": "VAN",
+"name": "Chase Wouters",
+"player_id": "8481163",
+"position": "C",
+"role": "skater",
+"jersey": 21
 },
 {
 "team": "VAN",

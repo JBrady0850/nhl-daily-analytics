@@ -542,6 +542,17 @@
     "WSH goalie: Charlie Lindgren (rotation guess) to Charlie Lindgren (projected)",
     "23 more changes"
    ]
+  },
+  {
+   "id": "2026-11-28.4",
+   "date": "2026-11-28",
+   "n": 4,
+   "utc": "2026-11-28T17:01:25Z",
+   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Bruce LeVine",
+   "changes": [
+    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
+    "Lines changed: ANA, BUF, CHI, COL, DAL, NYI, PHI, PIT, TBL, TOR, UTA"
+   ]
   }
  ]
 }
