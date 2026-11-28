@@ -679,6 +679,21 @@
     "Injury list: Victor Hedman (TBL) DTD to OUT",
     "Injury list: Erik Cernak (TBL) DTD to OUT"
    ]
+  },
+  {
+   "id": "2026-11-28.13",
+   "date": "2026-11-28",
+   "n": 13,
+   "utc": "2026-11-28T22:15:54Z",
+   "why": "Game-day watch: WSH goalie: Charlie Lindgren (no report) -> Clay Stevenson (Confirmed), reported by Mike Vogel; PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Josh Getzoff; TBL lineup changed on Daily Faceoff (Projected)",
+   "changes": [
+    "WSH goalie: Charlie Lindgren (projected) to Charlie Lindgren (rotation guess)",
+    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: Igor Shesterkin (NYR) IR to LTIR",
+    "Injury list: Nick Bjugstad (WPG) IR to LTIR",
+    "Lines changed: TBL"
+   ]
   }
  ]
 }
