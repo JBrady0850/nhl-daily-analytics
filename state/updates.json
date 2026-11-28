@@ -570,6 +570,22 @@
     "Injury list: 1 more changes",
     "Lines changed: CGY"
    ]
+  },
+  {
+   "id": "2026-11-28.6",
+   "date": "2026-11-28",
+   "n": 6,
+   "utc": "2026-11-28T18:02:41Z",
+   "why": "Game-day watch: STL goalie: Jordan Binnington (no report) -> Jordan Binnington (Confirmed), reported by Lou Korac",
+   "changes": [
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: removed Matthew Savoie (EDM)",
+    "Injury list: removed William Trudeau (NSH)",
+    "Injury list: removed Gabriel Perreault (NYR)",
+    "Injury list: removed Matvei Michkov (PHI)",
+    "Injury list: removed Nicholas Robertson (PIT)",
+    "Injury list: 6 more changes"
+   ]
   }
  ]
 }
