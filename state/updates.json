@@ -649,6 +649,22 @@
     "Injury list: Nick Bjugstad (WPG) IR to LTIR",
     "Lines changed: MTL, PHI, VGK"
    ]
+  },
+  {
+   "id": "2026-11-28.11",
+   "date": "2026-11-28",
+   "n": 11,
+   "utc": "2026-11-28T21:46:35Z",
+   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Confirmed), reported by Diandra Loux",
+   "changes": [
+    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
+    "Injury list: added Rickard Rakell (PIT, DTD)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: Martin Necas (COL) DTD to OUT",
+    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
+    "Injury list: Nick Bjugstad (WPG) LTIR to IR",
+    "Lines changed: COL, PIT"
+   ]
   }
  ]
 }
