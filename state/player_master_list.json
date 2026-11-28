@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-11-28",
-"count": 808,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -3330,14 +3330,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 59
-},
-{
-"team": "NSH",
-"name": "William Trudeau",
-"player_id": "8482806",
-"position": "D",
-"role": "skater",
-"jersey": 85
 },
 {
 "team": "NSH",

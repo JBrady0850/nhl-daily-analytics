@@ -631,6 +631,24 @@
     "Injury list: Igor Shesterkin (NYR) LTIR to IR",
     "Injury list: Nick Bjugstad (WPG) LTIR to IR"
    ]
+  },
+  {
+   "id": "2026-11-28.10",
+   "date": "2026-11-28",
+   "n": 10,
+   "utc": "2026-11-28T20:46:16Z",
+   "why": "Game-day watch: MTL lineup changed on Daily Faceoff (Arpon Basu); VGK goalie: Adin Hill (no report) -> Adin Hill (Confirmed), reported by Jesse Granger; VGK lineup changed on Daily Faceoff (Hannah Kirkell); FLA goalie: Akira Schmid (Likely) -> Akira Schmid (Confirmed), reported by Jameson Olive",
+   "changes": [
+    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
+    "FLA goalie: Akira Schmid (projected) to Akira Schmid (confirmed)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Mark Stone (VGK, OUT)",
+    "Injury list: removed Matvei Michkov (PHI)",
+    "Injury list: A.J. Greer (ANA) IR to LTIR",
+    "Injury list: Igor Shesterkin (NYR) IR to LTIR",
+    "Injury list: Nick Bjugstad (WPG) IR to LTIR",
+    "Lines changed: MTL, PHI, VGK"
+   ]
   }
  ]
 }
