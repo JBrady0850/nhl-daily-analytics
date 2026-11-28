@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-11-28",
-"count": 807,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -4546,6 +4546,14 @@
 "position": "G",
 "role": "goalie",
 "jersey": 35
+},
+{
+"team": "SEA",
+"name": "Nikke Kokko",
+"player_id": "8483668",
+"position": "G",
+"role": "goalie",
+"jersey": 39
 },
 {
 "team": "SEA",
