@@ -878,6 +878,16 @@
     "New Game Score (latest finished game): CHI, MIN",
     "Injury list: removed James Hagens (BOS)"
    ]
+  },
+  {
+   "id": "2026-11-29.6",
+   "date": "2026-11-29",
+   "n": 6,
+   "utc": "2026-11-29T21:41:50Z",
+   "why": "Game-day watch: VAN lineup changed on Daily Faceoff (Thomas Drance)",
+   "changes": [
+    "Lines changed: VAN"
+   ]
   }
  ]
 }
