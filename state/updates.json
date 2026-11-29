@@ -799,6 +799,27 @@
     "Injury list: removed Matthew Savoie (EDM)",
     "Lines changed: EDM"
    ]
+  },
+  {
+   "id": "2026-11-29.1",
+   "date": "2026-11-29",
+   "n": 1,
+   "utc": "2026-11-29T15:01:14Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Sun, Nov 29: 2 games",
+    "New Game Score (latest finished game): ANA, COL, DAL, EDM, LAK, NYI, PHI, PIT, SEA, SJS, TOR, UTA",
+    "Game Score rescored with newer inputs: CAR, CGY, DET, FLA, MTL, NJD, NSH, NYR, OTT, STL, TBL, VGK, WPG, WSH",
+    "Season record: 13 more games settled (427 in all)",
+    "Model learning cycle 38 run",
+    "Injury list: added Wyatt Kaiser (CHI, OUT)",
+    "Injury list: added Roope Hintz (DAL, DTD)",
+    "Injury list: added Bobby McMann (SEA, DTD)",
+    "Injury list: added Berkly Catton (SEA, DTD)",
+    "Injury list: added Mikhail Sergachev (UTA, DTD)",
+    "Injury list: removed Jonathan Huberdeau (CGY)",
+    "2 more changes"
+   ]
   }
  ]
 }

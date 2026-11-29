@@ -1,0 +1,61 @@
+{
+ "date": "2026-11-29",
+ "games": [
+  {
+   "matchup": "VAN @ BOS",
+   "home_win_prob": 0.7024,
+   "tier": "HIGH",
+   "gate_cleared": true,
+   "market": {
+    "home_prob": 0.7206,
+    "away_prob": 0.2794,
+    "books": 6
+   },
+   "model_home_win_prob": 0.6841,
+   "home_pillars": {
+    "p1_form": 6.274,
+    "p2_absence": -7.019,
+    "p3_motivation": 0.0,
+    "p4_gvi": -0.525,
+    "p5_friction": 0.0,
+    "adj_raa": 48.73
+   },
+   "away_pillars": {
+    "p1_form": -17.608,
+    "p2_absence": -8.91,
+    "p3_motivation": 0.0,
+    "p4_gvi": -3.287,
+    "p5_friction": 0.0,
+    "adj_raa": 20.195
+   }
+  },
+  {
+   "matchup": "MIN @ CHI",
+   "home_win_prob": 0.3403,
+   "tier": "HIGH",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.3142,
+    "away_prob": 0.6858,
+    "books": 6
+   },
+   "model_home_win_prob": 0.3664,
+   "home_pillars": {
+    "p1_form": -16.377,
+    "p2_absence": -12.0,
+    "p3_motivation": 0.0,
+    "p4_gvi": 3.863,
+    "p5_friction": 0.0,
+    "adj_raa": 25.486
+   },
+   "away_pillars": {
+    "p1_form": 4.703,
+    "p2_absence": -3.815,
+    "p3_motivation": 0.0,
+    "p4_gvi": -3.347,
+    "p5_friction": 0.0,
+    "adj_raa": 47.541
+   }
+  }
+ ]
+}
