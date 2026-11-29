@@ -833,6 +833,23 @@
     "Injury list: Jordan Greenway (CHI) DTD to OUT",
     "Lines changed: CBJ, CHI, FLA, NYI, OTT, TOR"
    ]
+  },
+  {
+   "id": "2026-11-29.3",
+   "date": "2026-11-29",
+   "n": 3,
+   "utc": "2026-11-29T18:45:55Z",
+   "why": "Game-day watch: MIN goalie: Filip Gustavsson (no report) -> Filip Gustavsson (Confirmed), reported by Joe Smith; MIN lineup changed on Daily Faceoff (Joe Smith); CHI goalie: Spencer Knight (no report) -> Spencer Knight (Confirmed), reported by Scott Powers; CHI lineup changed on Daily Faceoff (Be...",
+   "changes": [
+    "MIN goalie: Filip Gustavsson (projected) to Filip Gustavsson (confirmed)",
+    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
+    "Injury list: added Jonathan Huberdeau (CGY, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Nick Bjugstad (WPG, LTIR)",
+    "Injury list: Tyler Bertuzzi (CHI) DTD to OUT",
+    "Lines changed: CHI, MIN"
+   ]
   }
  ]
 }
