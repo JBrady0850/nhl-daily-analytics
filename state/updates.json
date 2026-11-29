@@ -820,6 +820,19 @@
     "Injury list: removed Jonathan Huberdeau (CGY)",
     "2 more changes"
    ]
+  },
+  {
+   "id": "2026-11-29.2",
+   "date": "2026-11-29",
+   "n": 2,
+   "utc": "2026-11-29T17:46:08Z",
+   "why": "Game-day watch: CHI lineup changed on Daily Faceoff (Last Game (2026-11-27))",
+   "changes": [
+    "Injury list: removed Wyatt Kaiser (CHI)",
+    "Injury list: removed Seamus Casey (NJD)",
+    "Injury list: Jordan Greenway (CHI) DTD to OUT",
+    "Lines changed: CBJ, CHI, FLA, NYI, OTT, TOR"
+   ]
   }
  ]
 }

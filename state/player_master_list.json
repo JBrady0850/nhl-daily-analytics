@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-11-29",
-"count": 809,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -1405,14 +1405,6 @@
 },
 {
 "team": "COL",
-"name": "Gavin Brindley",
-"player_id": "8484149",
-"position": "C",
-"role": "skater",
-"jersey": 54
-},
-{
-"team": "COL",
 "name": "Martin Necas",
 "player_id": "8480039",
 "position": "C",
@@ -1530,14 +1522,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 41
-},
-{
-"team": "COL",
-"name": "Trent Miner",
-"player_id": "8481529",
-"position": "G",
-"role": "goalie",
-"jersey": 50
 },
 {
 "team": "COL",
@@ -3602,14 +3586,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 90
-},
-{
-"team": "NYR",
-"name": "Juuso Parssinen",
-"player_id": "8481704",
-"position": "C",
-"role": "skater",
-"jersey": 71
 },
 {
 "team": "NYR",

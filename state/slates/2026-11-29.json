@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "VAN @ BOS",
-   "home_win_prob": 0.7024,
+   "home_win_prob": 0.7028,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7206,
-    "away_prob": 0.2794,
+    "home_prob": 0.7216,
+    "away_prob": 0.2784,
     "books": 6
    },
    "model_home_win_prob": 0.6841,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "MIN @ CHI",
-   "home_win_prob": 0.3403,
+   "home_win_prob": 0.3402,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3142,
-    "away_prob": 0.6858,
+    "home_prob": 0.314,
+    "away_prob": 0.686,
     "books": 6
    },
    "model_home_win_prob": 0.3664,
