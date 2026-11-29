@@ -865,6 +865,19 @@
     "Injury list: removed Nick Bjugstad (WPG)",
     "Injury list: Filip Chytil (VAN) DTD to OUT"
    ]
+  },
+  {
+   "id": "2026-11-29.5",
+   "date": "2026-11-29",
+   "n": 5,
+   "utc": "2026-11-29T21:38:46Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Confirmed), reported by Scott Powers",
+   "changes": [
+    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
+    "Final: MIN 2, CHI 3, the pick lost",
+    "New Game Score (latest finished game): CHI, MIN",
+    "Injury list: removed James Hagens (BOS)"
+   ]
   }
  ]
 }

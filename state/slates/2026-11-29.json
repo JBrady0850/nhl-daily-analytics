@@ -3,22 +3,22 @@
  "games": [
   {
    "matchup": "VAN @ BOS",
-   "home_win_prob": 0.7028,
+   "home_win_prob": 0.7026,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7216,
-    "away_prob": 0.2784,
+    "home_prob": 0.7213,
+    "away_prob": 0.2787,
     "books": 6
    },
-   "model_home_win_prob": 0.6841,
+   "model_home_win_prob": 0.6839,
    "home_pillars": {
     "p1_form": 6.274,
-    "p2_absence": -7.019,
+    "p2_absence": -7.05,
     "p3_motivation": 0.0,
     "p4_gvi": -0.525,
     "p5_friction": 0.0,
-    "adj_raa": 48.73
+    "adj_raa": 48.699
    },
    "away_pillars": {
     "p1_form": -17.608,
