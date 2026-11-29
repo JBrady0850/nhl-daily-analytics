@@ -59,12 +59,12 @@
   },
   {
    "matchup": "WPG @ NJD",
-   "home_win_prob": 0.6382,
+   "home_win_prob": 0.636,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.6258,
-    "away_prob": 0.3742,
+    "home_prob": 0.6213,
+    "away_prob": 0.3787,
     "books": 6
    },
    "model_home_win_prob": 0.6506,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "WSH @ STL",
-   "home_win_prob": 0.4204,
+   "home_win_prob": 0.4178,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.442,
-    "away_prob": 0.558,
+    "home_prob": 0.4368,
+    "away_prob": 0.5632,
     "books": 6
    },
    "model_home_win_prob": 0.3987,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "NYI @ PHI",
-   "home_win_prob": 0.4621,
+   "home_win_prob": 0.4609,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4752,
-    "away_prob": 0.5248,
+    "home_prob": 0.473,
+    "away_prob": 0.527,
     "books": 6
    },
    "model_home_win_prob": 0.4489,
@@ -283,12 +283,12 @@
   },
   {
    "matchup": "ANA @ LAK",
-   "home_win_prob": 0.5222,
+   "home_win_prob": 0.5216,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5676,
-    "away_prob": 0.4324,
+    "home_prob": 0.5665,
+    "away_prob": 0.4335,
     "books": 6
    },
    "model_home_win_prob": 0.4767,
@@ -311,22 +311,22 @@
   },
   {
    "matchup": "NSH @ DET",
-   "home_win_prob": 0.5191,
+   "home_win_prob": 0.4855,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4902,
-    "away_prob": 0.5098,
+    "home_prob": 0.4837,
+    "away_prob": 0.5163,
     "books": 6
    },
-   "model_home_win_prob": 0.548,
+   "model_home_win_prob": 0.4872,
    "home_pillars": {
     "p1_form": -4.183,
     "p2_absence": -2.588,
     "p3_motivation": 0.0,
-    "p4_gvi": 3.762,
+    "p4_gvi": -5.576,
     "p5_friction": 0.0,
-    "adj_raa": 46.99
+    "adj_raa": 37.653
    },
    "away_pillars": {
     "p1_form": -2.878,
@@ -339,12 +339,12 @@
   },
   {
    "matchup": "EDM @ SEA",
-   "home_win_prob": 0.4887,
+   "home_win_prob": 0.4884,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3977,
-    "away_prob": 0.6023,
+    "home_prob": 0.3972,
+    "away_prob": 0.6028,
     "books": 6
    },
    "model_home_win_prob": 0.5797,
