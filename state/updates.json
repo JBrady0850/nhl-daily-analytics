@@ -888,6 +888,19 @@
    "changes": [
     "Lines changed: VAN"
    ]
+  },
+  {
+   "id": "2026-11-29.7",
+   "date": "2026-11-29",
+   "n": 7,
+   "utc": "2026-11-29T22:47:17Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Injury list: added Jonathan Huberdeau (CGY, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Nick Bjugstad (WPG, LTIR)"
+   ]
   }
  ]
 }
