@@ -143,12 +143,12 @@
   },
   {
    "matchup": "UTA @ DAL",
-   "home_win_prob": 0.5543,
+   "home_win_prob": 0.5552,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.574,
-    "away_prob": 0.426,
+    "home_prob": 0.5758,
+    "away_prob": 0.4242,
     "books": 5
    },
    "model_home_win_prob": 0.5346,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "NYI @ PHI",
-   "home_win_prob": 0.4609,
+   "home_win_prob": 0.46,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.473,
-    "away_prob": 0.527,
+    "home_prob": 0.4711,
+    "away_prob": 0.5289,
     "books": 6
    },
    "model_home_win_prob": 0.4489,
