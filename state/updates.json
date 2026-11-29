@@ -781,6 +781,24 @@
     "Injury list: 6 more changes",
     "Lines changed: ANA, COL, DAL, UTA, WPG"
    ]
+  },
+  {
+   "id": "2026-11-28.19",
+   "date": "2026-11-28",
+   "n": 19,
+   "utc": "2026-11-29T02:46:37Z",
+   "why": "Game-day watch: EDM lineup changed on Daily Faceoff (Last Game (2026-11-27)); SEA goalie: Joey Daccord (no report) -> Joey Daccord (Confirmed), reported by Sound of Hockey",
+   "changes": [
+    "Final: OTT 2, CAR 3, the pick won",
+    "Final: WPG 1, NJD 2, the pick won",
+    "Final: WSH 4, STL 1, the pick won",
+    "Final: CGY 0, NYR 1, the pick won",
+    "SEA goalie: Joey Daccord (projected) to Joey Daccord (confirmed)",
+    "EDM @ SEA pick: EDM 50.6% to SEA 50.0%",
+    "New Game Score (latest finished game): CAR, CGY, NJD, NYR, OTT, STL, WPG, WSH",
+    "Injury list: removed Matthew Savoie (EDM)",
+    "Lines changed: EDM"
+   ]
   }
  ]
 }
