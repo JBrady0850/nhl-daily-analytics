@@ -850,6 +850,21 @@
     "Injury list: Tyler Bertuzzi (CHI) DTD to OUT",
     "Lines changed: CHI, MIN"
    ]
+  },
+  {
+   "id": "2026-11-29.4",
+   "date": "2026-11-29",
+   "n": 4,
+   "utc": "2026-11-29T20:31:18Z",
+   "why": "Game-day watch: BOS lineup changed on Daily Faceoff (Jack Studley)",
+   "changes": [
+    "Injury list: added Danila Yurov (MIN, OUT)",
+    "Injury list: removed Jonathan Huberdeau (CGY)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Nick Bjugstad (WPG)",
+    "Injury list: Filip Chytil (VAN) DTD to OUT"
+   ]
   }
  ]
 }
