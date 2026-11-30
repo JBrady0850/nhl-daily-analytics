@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-25.13",
-   "date": "2026-11-25",
-   "n": 13,
-   "utc": "2026-11-26T00:46:41Z",
-   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Confirmed), reported by Utah Mammoth; UTA lineup changed on Daily Faceoff (Utah Mammoth); NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by @PredsNHL",
-   "changes": [
-    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
-    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
-    "Injury list: William Wallinder (DET) DTD to OUT",
-    "Lines changed: UTA"
-   ]
-  },
-  {
    "id": "2026-11-25.14",
    "date": "2026-11-25",
    "n": 14,
@@ -923,6 +910,24 @@
     "Injury list: Bobby McMann (SEA) DTD to IR",
     "Injury list: 2 more changes",
     "Lines changed: CHI, MTL, UTA"
+   ]
+  },
+  {
+   "id": "2026-11-30.13",
+   "date": "2026-11-30",
+   "n": 13,
+   "utc": "2026-11-30T22:46:05Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Final: OTT 3, NSH 2, the pick won",
+    "New Game Score (latest finished game): NSH, OTT",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonathan Huberdeau (CGY, IR)",
+    "Injury list: added Josh Manson (COL, LTIR)",
+    "Injury list: added Simon Edvinsson (DET, IR-NR)",
+    "Injury list: added Frederik Andersen (EDM, IR-NR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: 15 more changes"
    ]
   }
  ]
