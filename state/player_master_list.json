@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-11-30",
-"count": 809,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -4314,14 +4314,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 1
-},
-{
-"team": "PIT",
-"name": "Andrei Kuzmenko",
-"player_id": "8483808",
-"position": "L",
-"role": "skater",
-"jersey": 62
 },
 {
 "team": "PIT",

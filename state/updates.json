@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-25.11",
-   "date": "2026-11-25",
-   "n": 11,
-   "utc": "2026-11-25T23:49:06Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (Likely) -> Connor Hellebuyck (Confirmed), reported by Amanda Stein; STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by Stefen Rosner; NYI lineup changed on Daily Faceoff (Stefen Rosner); WSH lineup changed on Daily Faceoff (Tom...",
-   "changes": [
-    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
-    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
-    "CAR goalie: Brandon Bussi (projected) to Brandon Bussi (confirmed)",
-    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
-    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
-    "Injury list: added Conor Garland (CBJ, IR)",
-    "Injury list: added William Trudeau (NSH, IR)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: added Curtis Douglas (SEA, IR)",
-    "Injury list: added Victor Hedman (TBL, OUT)",
-    "Injury list: added Erik Cernak (TBL, OUT)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-11-25.12",
    "date": "2026-11-25",
    "n": 12,
@@ -921,6 +900,23 @@
     "Injury list: added Jonah Gadjovich (FLA, LTIR)",
     "Injury list: added Anthony Mantha (NJD, LTIR)",
     "Injury list: 16 more changes"
+   ]
+  },
+  {
+   "id": "2026-11-30.11",
+   "date": "2026-11-30",
+   "n": 11,
+   "utc": "2026-11-30T18:31:29Z",
+   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Likely), reported by Cole Bagley",
+   "changes": [
+    "Injury list: added Conor Garland (CBJ, IR)",
+    "Injury list: added Mathieu Olivier (CBJ, OUT)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: added Nicholas Robertson (PIT, IR)",
+    "Injury list: added Artem Duda (UTA, IR)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: 17 more changes",
+    "Lines changed: BOS, BUF, NJD, NSH, NYI, OTT, SJS, WSH"
    ]
   }
  ]
