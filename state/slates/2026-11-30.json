@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CHI @ WPG",
-   "home_win_prob": 0.6882,
+   "home_win_prob": 0.6884,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7065,
-    "away_prob": 0.2935,
+    "home_prob": 0.7068,
+    "away_prob": 0.2932,
     "books": 6
    },
    "model_home_win_prob": 0.6699,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "CAR @ NYR",
-   "home_win_prob": 0.3726,
+   "home_win_prob": 0.3735,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.352,
-    "away_prob": 0.648,
+    "home_prob": 0.3538,
+    "away_prob": 0.6462,
     "books": 6
    },
    "model_home_win_prob": 0.3932,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "PHI @ TOR",
-   "home_win_prob": 0.5608,
+   "home_win_prob": 0.5611,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5491,
-    "away_prob": 0.4509,
+    "home_prob": 0.5497,
+    "away_prob": 0.4503,
     "books": 6
    },
    "model_home_win_prob": 0.5725,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "OTT @ NSH",
-   "home_win_prob": 0.4435,
+   "home_win_prob": 0.4429,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.438,
-    "away_prob": 0.562,
+    "home_prob": 0.4368,
+    "away_prob": 0.5632,
     "books": 6
    },
    "model_home_win_prob": 0.4489,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "CBJ @ PIT",
-   "home_win_prob": 0.5309,
+   "home_win_prob": 0.5323,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5124,
-    "away_prob": 0.4876,
+    "home_prob": 0.5153,
+    "away_prob": 0.4847,
     "books": 6
    },
    "model_home_win_prob": 0.5494,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "MTL @ UTA",
-   "home_win_prob": 0.5272,
+   "home_win_prob": 0.5261,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5021,
-    "away_prob": 0.4979,
+    "home_prob": 0.5,
+    "away_prob": 0.5,
     "books": 5
    },
    "model_home_win_prob": 0.5522,

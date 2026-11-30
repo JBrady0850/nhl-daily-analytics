@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-11-30",
-"count": 806,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -282,6 +282,14 @@
 "position": "C",
 "role": "skater",
 "jersey": 18
+},
+{
+"team": "BOS",
+"name": "Riley Duran",
+"player_id": "8482213",
+"position": "C",
+"role": "skater",
+"jersey": 62
 },
 {
 "team": "BOS",
@@ -5746,6 +5754,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 4
+},
+{
+"team": "VAN",
+"name": "Kirill Kudryavtsev",
+"player_id": "8483467",
+"position": "D",
+"role": "skater",
+"jersey": 59
 },
 {
 "team": "VAN",
