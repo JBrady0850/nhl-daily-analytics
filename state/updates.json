@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-25.9",
-   "date": "2026-11-25",
-   "n": 9,
-   "utc": "2026-11-25T23:35:42Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (Likely) -> Connor Hellebuyck (Confirmed), reported by Amanda Stein; STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by Stefen Rosner; TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Confirmed), reported by Gab...",
-   "changes": [
-    "Injury list: Michael Carcone (UTA) OUT to IR"
-   ]
-  },
-  {
    "id": "2026-11-25.10",
    "date": "2026-11-25",
    "n": 10,
@@ -910,6 +900,21 @@
    "changes": [
     "NYR goalie: Joonas Korpisalo (projected) to Joonas Korpisalo (confirmed)",
     "Injury list: removed Josh Morrissey (WPG)"
+   ]
+  },
+  {
+   "id": "2026-11-30.9",
+   "date": "2026-11-30",
+   "n": 9,
+   "utc": "2026-11-30T17:31:43Z",
+   "why": "Game-day watch: PHI goalie: Dan Vladar (Likely) -> Dan Vladar (Confirmed), reported by Jackie Spiegel",
+   "changes": [
+    "PHI goalie: Dan Vladar (projected) to Dan Vladar (confirmed)",
+    "Injury list: added Logan Stankoven (CAR, DTD)",
+    "Injury list: removed Pavel Dorofeyev (NYR)",
+    "Injury list: removed Matvei Michkov (PHI)",
+    "Injury list: removed Tyler Tucker (STL)",
+    "Lines changed: PHI"
    ]
   }
  ]
