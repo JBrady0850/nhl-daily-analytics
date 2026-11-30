@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-25.12",
-   "date": "2026-11-25",
-   "n": 12,
-   "utc": "2026-11-26T00:16:42Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Thomas Drance",
-   "changes": [
-    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
-    "Injury list: Oskar Back (DAL) LTIR to IR",
-    "Lines changed: STL, TBL"
-   ]
-  },
-  {
    "id": "2026-11-25.13",
    "date": "2026-11-25",
    "n": 13,
@@ -917,6 +905,24 @@
     "Injury list: removed Matt Grzelcyk (BUF)",
     "Injury list: 17 more changes",
     "Lines changed: BOS, BUF, NJD, NSH, NYI, OTT, SJS, WSH"
+   ]
+  },
+  {
+   "id": "2026-11-30.12",
+   "date": "2026-11-30",
+   "n": 12,
+   "utc": "2026-11-30T20:01:39Z",
+   "why": "Game-day watch: CHI goalie: Drew Commesso (no report) -> Drew Commesso (Likely), reported by Vinnie Parise",
+   "changes": [
+    "MTL @ UTA pick: UTA 51.7% to MTL 50.4%",
+    "Injury list: added Laurent Brossoit (ANA, DTD)",
+    "Injury list: added Zack Bolduc (MTL, OUT)",
+    "Injury list: added Logan Cooley (UTA, OUT)",
+    "Injury list: added Daniil But (UTA, OUT)",
+    "Injury list: removed Ivan Demidov (MTL)",
+    "Injury list: Bobby McMann (SEA) DTD to IR",
+    "Injury list: 2 more changes",
+    "Lines changed: CHI, MTL, UTA"
    ]
   }
  ]

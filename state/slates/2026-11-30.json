@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CHI @ WPG",
-   "home_win_prob": 0.6879,
+   "home_win_prob": 0.6881,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7071,
-    "away_prob": 0.2929,
+    "home_prob": 0.7073,
+    "away_prob": 0.2927,
     "books": 6
    },
    "model_home_win_prob": 0.6688,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "PHI @ TOR",
-   "home_win_prob": 0.5563,
+   "home_win_prob": 0.5566,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5449,
-    "away_prob": 0.4551,
+    "home_prob": 0.5456,
+    "away_prob": 0.4544,
     "books": 6
    },
    "model_home_win_prob": 0.5676,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "CBJ @ PIT",
-   "home_win_prob": 0.5341,
+   "home_win_prob": 0.5347,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5153,
-    "away_prob": 0.4847,
+    "home_prob": 0.5166,
+    "away_prob": 0.4834,
     "books": 6
    },
    "model_home_win_prob": 0.5529,
@@ -143,22 +143,22 @@
   },
   {
    "matchup": "MTL @ UTA",
-   "home_win_prob": 0.5175,
+   "home_win_prob": 0.4957,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4829,
-    "away_prob": 0.5171,
+    "home_prob": 0.4807,
+    "away_prob": 0.5193,
     "books": 5
    },
-   "model_home_win_prob": 0.5522,
+   "model_home_win_prob": 0.5107,
    "home_pillars": {
     "p1_form": 8.119,
-    "p2_absence": -5.608,
+    "p2_absence": -12.0,
     "p3_motivation": 0.0,
     "p4_gvi": -5.638,
     "p5_friction": 0.0,
-    "adj_raa": 46.873
+    "adj_raa": 40.481
    },
    "away_pillars": {
     "p1_form": -0.92,
