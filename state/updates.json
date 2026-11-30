@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-25.3",
-   "date": "2026-11-25",
-   "n": 3,
-   "utc": "2026-11-25T18:16:39Z",
-   "why": "Game-day watch: WPG goalie: Nico Daws (Likely) -> Nico Daws (Confirmed), reported by Winnipeg Jets; ANA goalie: Lukas Dostal (no report) -> Laurent Brossoit (Likely), reported by Derek Lee",
-   "changes": [
-    "WPG goalie: Nico Daws (projected) to Nico Daws (confirmed)",
-    "ANA goalie: Lukas Dostal (projected) to Laurent Brossoit (projected)"
-   ]
-  },
-  {
    "id": "2026-11-25.4",
    "date": "2026-11-25",
    "n": 4,
@@ -913,6 +902,18 @@
     "Injury list: added Elias Pettersson (VAN, IR)",
     "Injury list: Jakob Chychrun (WSH) DTD to IR",
     "Lines changed: NYI"
+   ]
+  },
+  {
+   "id": "2026-11-30.3",
+   "date": "2026-11-30",
+   "n": 3,
+   "utc": "2026-11-30T15:46:23Z",
+   "why": "Game-day watch: TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Likely), reported by Andre Leal",
+   "changes": [
+    "Injury list: removed Dakota Joshua (TOR)",
+    "Injury list: Kaiden Guhle (MTL) DTD to OUT",
+    "Lines changed: NYR, TOR"
    ]
   }
  ]
