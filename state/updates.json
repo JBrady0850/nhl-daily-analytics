@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-25.2",
-   "date": "2026-11-25",
-   "n": 2,
-   "utc": "2026-11-25T18:02:03Z",
-   "why": "Game-day watch: SEA goalie: Joey Daccord (no report) -> Joey Daccord (Likely), reported by Mike Benton",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-11-25.3",
    "date": "2026-11-25",
    "n": 3,
@@ -911,6 +901,18 @@
     "Injury list: added Dakota Joshua (TOR, DTD)",
     "Injury list: 23 more changes",
     "Lines changed: CBJ, NYI"
+   ]
+  },
+  {
+   "id": "2026-11-30.2",
+   "date": "2026-11-30",
+   "n": 2,
+   "utc": "2026-11-30T15:31:42Z",
+   "why": "Game-day watch: WPG goalie: Stuart Skinner (no report) -> Stuart Skinner (Likely), reported by Mitchell Clinton",
+   "changes": [
+    "Injury list: added Elias Pettersson (VAN, IR)",
+    "Injury list: Jakob Chychrun (WSH) DTD to IR",
+    "Lines changed: NYI"
    ]
   }
  ]
