@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-25.1",
-   "date": "2026-11-25",
-   "n": 1,
-   "utc": "2026-11-25T17:49:15Z",
-   "why": "Run by hand",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-11-25.2",
    "date": "2026-11-25",
    "n": 2,
@@ -900,6 +890,27 @@
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: added Nick Bjugstad (WPG, LTIR)"
+   ]
+  },
+  {
+   "id": "2026-11-30.1",
+   "date": "2026-11-30",
+   "n": 1,
+   "utc": "2026-11-30T15:01:29Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Mon, Nov 30: 6 games",
+    "New Game Score (latest finished game): BOS, VAN",
+    "Game Score rescored with newer inputs: CHI, MIN",
+    "Season record: 2 more games settled (429 in all)",
+    "Injury list: added Elias Lindholm (BOS, DTD)",
+    "Injury list: added Conor Garland (CBJ, IR)",
+    "Injury list: added Mathieu Olivier (CBJ, OUT)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: added Nicholas Robertson (PIT, IR)",
+    "Injury list: added Dakota Joshua (TOR, DTD)",
+    "Injury list: 23 more changes",
+    "Lines changed: CBJ, NYI"
    ]
   }
  ]
