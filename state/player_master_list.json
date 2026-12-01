@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-01",
-"count": 809,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -4565,6 +4565,22 @@
 },
 {
 "team": "SEA",
+"name": "Jagger Firkus",
+"player_id": "8483442",
+"position": "R",
+"role": "skater",
+"jersey": 57
+},
+{
+"team": "SEA",
+"name": "Jani Nyman",
+"player_id": "8483497",
+"position": "R",
+"role": "skater",
+"jersey": 38
+},
+{
+"team": "SEA",
 "name": "Jordan Eberle",
 "player_id": "8474586",
 "position": "R",
@@ -5221,14 +5237,6 @@
 },
 {
 "team": "TOR",
-"name": "Brendan Brisson",
-"player_id": "8482153",
-"position": "C",
-"role": "skater",
-"jersey": 90
-},
-{
-"team": "TOR",
 "name": "Colton Sissons",
 "player_id": "8476925",
 "position": "C",
@@ -5274,14 +5282,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 8
-},
-{
-"team": "TOR",
-"name": "Cole McWard",
-"player_id": "8484287",
-"position": "D",
-"role": "skater",
-"jersey": 82
 },
 {
 "team": "TOR",
@@ -5354,14 +5354,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 41
-},
-{
-"team": "TOR",
-"name": "Artur Akhtyamov",
-"player_id": "8482515",
-"position": "G",
-"role": "goalie",
-"jersey": 70
 },
 {
 "team": "TOR",
@@ -5602,14 +5594,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 72
-},
-{
-"team": "UTA",
-"name": "Ben McCartney",
-"player_id": "8481827",
-"position": "L",
-"role": "skater",
-"jersey": 62
 },
 {
 "team": "UTA",

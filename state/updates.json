@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.14",
-   "date": "2026-11-27",
-   "n": 14,
-   "utc": "2026-11-27T20:31:46Z",
-   "why": "Game-day watch: NYR goalie: Dylan Garand (no report) -> Dylan Garand (Confirmed), reported by Mollie Walker; MIN lineup changed on Daily Faceoff (Last Game (2026-11-25))",
-   "changes": [
-    "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)",
-    "Injury list: added Owen Tippett (PHI, DTD)",
-    "Injury list: Noah Ostlund (BUF) OUT to IR",
-    "Injury list: William Wallinder (DET) DTD to OUT",
-    "Injury list: Erik Cernak (TBL) DTD to OUT",
-    "Lines changed: MIN, OTT, PHI, VAN"
-   ]
-  },
-  {
    "id": "2026-11-27.15",
    "date": "2026-11-27",
    "n": 15,
@@ -958,6 +943,17 @@
     "Injury list: removed Warren Foegele (OTT)",
     "Injury list: 13 more changes",
     "Lines changed: FLA"
+   ]
+  },
+  {
+   "id": "2026-12-01.15",
+   "date": "2026-12-01",
+   "n": 15,
+   "utc": "2026-12-01T22:31:57Z",
+   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Doug Plagens",
+   "changes": [
+    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
+    "Lines changed: SEA"
    ]
   }
  ]
