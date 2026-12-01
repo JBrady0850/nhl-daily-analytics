@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.3",
-   "date": "2026-11-27",
-   "n": 3,
-   "utc": "2026-11-27T15:47:35Z",
-   "why": "Game-day watch: VAN goalie: nothing saved -> Kevin Lankinen (no report); PHI goalie: nothing saved -> Dan Vladar (no report); VGK goalie: nothing saved -> Adin Hill (no report); SJS goalie: nothing saved -> Yaroslav Askarov (no report); CGY goalie: nothing saved -> Dustin Wolf (no report); NJD go...",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-11-27.4",
    "date": "2026-11-27",
    "n": 4,
@@ -947,6 +937,24 @@
     "Injury list: added William Eklund (OTT, IR)",
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: 11 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-01.4",
+   "date": "2026-12-01",
+   "n": 4,
+   "utc": "2026-12-01T16:31:44Z",
+   "why": "Game-day watch: WSH goalie: Logan Thompson (Likely) -> Logan Thompson (Confirmed), reported by Tom Gulitti; BOS goalie: Jeremy Swayman (no report) -> Jeremy Swayman (Confirmed), reported by Andrew Fantucchio",
+   "changes": [
+    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
+    "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Warren Foegele (OTT)",
+    "Injury list: removed William Eklund (OTT)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: 14 more changes"
    ]
   }
  ]
