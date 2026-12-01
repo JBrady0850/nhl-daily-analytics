@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.10",
-   "date": "2026-11-27",
-   "n": 10,
-   "utc": "2026-11-27T17:46:22Z",
-   "why": "Game-day watch: TOR lineup changed on Daily Faceoff (David Alter); BOS lineup changed on Daily Faceoff (Belle Fraser); CBJ goalie: Jet Greaves (Confirmed) -> Jet Greaves (Confirmed), reported by Aaron Portzline; UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Confirmed), reported by Bro...",
-   "changes": [
-    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
-    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
-    "Injury list: added Dakota Joshua (TOR, OUT)",
-    "Lines changed: BOS, TOR"
-   ]
-  },
-  {
    "id": "2026-11-27.11",
    "date": "2026-11-27",
    "n": 11,
@@ -957,6 +944,25 @@
     "Injury list: added William Eklund (OTT, IR)",
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: 15 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-01.11",
+   "date": "2026-12-01",
+   "n": 11,
+   "utc": "2026-12-01T19:01:39Z",
+   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng; ANA goalie: Lukas Dostal (no report) -> Laurent Brossoit (Confirmed), reported by Derek Lee; LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
+   "changes": [
+    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
+    "ANA goalie: Lukas Dostal (projected) to Laurent Brossoit (confirmed)",
+    "Injury list: added Roger McQueen (ANA, DTD)",
+    "Injury list: added Gavin Brindley (COL, DTD)",
+    "Injury list: added Mark Stone (VGK, DTD)",
+    "Injury list: added Noah Hanifin (VGK, OUT)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: 15 more changes",
+    "Lines changed: ANA, COL"
    ]
   }
  ]
