@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.16",
-   "date": "2026-11-27",
-   "n": 16,
-   "utc": "2026-11-27T21:46:04Z",
-   "why": "Game-day watch: CHI lineup changed on Daily Faceoff (Projected)",
-   "changes": [
-    "Final: DAL 3, STL 5, the pick lost",
-    "Final: UTA 6, NSH 5 in a shootout, the pick lost",
-    "New Game Score (latest finished game): DAL, NSH, STL, UTA",
-    "Injury list: added Martin Necas (COL, OUT)",
-    "Injury list: removed Marc Gatcomb (VGK)",
-    "Injury list: Tyler Bertuzzi (CHI) DTD to OUT",
-    "Injury list: Owen Tippett (PHI) DTD to OUT",
-    "Lines changed: CHI, COL"
-   ]
-  },
-  {
    "id": "2026-11-27.17",
    "date": "2026-11-27",
    "n": 17,
@@ -952,6 +935,18 @@
     "Injury list: added Warren Foegele (OTT, IR)",
     "Injury list: added William Eklund (OTT, IR)",
     "Injury list: 12 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-01.17",
+   "date": "2026-12-01",
+   "n": 17,
+   "utc": "2026-12-01T23:32:46Z",
+   "why": "Game-day watch: SJS lineup changed on Daily Faceoff (Sheng Peng)",
+   "changes": [
+    "Injury list: removed Gavin Brindley (COL)",
+    "Injury list: removed Mark Stone (VGK)",
+    "Injury list: removed Noah Hanifin (VGK)"
    ]
   }
  ]
