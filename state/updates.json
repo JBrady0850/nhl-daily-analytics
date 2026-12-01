@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.7",
-   "date": "2026-11-27",
-   "n": 7,
-   "utc": "2026-11-27T16:46:35Z",
-   "why": "Game-day watch: BOS goalie: Jeremy Swayman (no report) -> Jeremy Swayman (Confirmed), reported by Mitchell Clinton",
-   "changes": [
-    "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
-    "Injury list: removed Justin Danforth (BUF)",
-    "Injury list: Noah Ostlund (BUF) DTD to OUT",
-    "Injury list: Zach Benson (BUF) DTD to OUT",
-    "Lines changed: CAR, EDM"
-   ]
-  },
-  {
    "id": "2026-11-27.8",
    "date": "2026-11-27",
    "n": 8,
@@ -951,6 +937,19 @@
     "Injury list: added William Eklund (OTT, IR)",
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: 10 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-01.8",
+   "date": "2026-12-01",
+   "n": 8,
+   "utc": "2026-12-01T17:50:25Z",
+   "why": "Game-day watch: VAN goalie: Kevin Lankinen (Likely) -> Kevin Lankinen (Confirmed), reported by Iain MacIntyre",
+   "changes": [
+    "Injury list: removed Gavin Brindley (COL)",
+    "Injury list: removed Mark Stone (VGK)",
+    "Injury list: removed Noah Hanifin (VGK)",
+    "Injury list: Mason Appleton (DET) DTD to OUT"
    ]
   }
  ]
