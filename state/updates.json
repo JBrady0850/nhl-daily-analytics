@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.1",
-   "date": "2026-11-27",
-   "n": 1,
-   "utc": "2026-11-27T15:02:43Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Fri, Nov 27: 15 games",
-    "Injury list: Gavin Brindley (COL) OUT to IR"
-   ]
-  },
-  {
    "id": "2026-11-27.2",
    "date": "2026-11-27",
    "n": 2,
@@ -931,6 +920,27 @@
     "Injury list: added Anthony Mantha (NJD, LTIR)",
     "Injury list: added Johnathan Kovacevic (NJD, IR)",
     "Injury list: 22 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-01.2",
+   "date": "2026-12-01",
+   "n": 2,
+   "utc": "2026-12-01T15:31:41Z",
+   "why": "Game-day watch: VAN goalie: nothing saved -> Leevi Merilainen (no report); WSH goalie: nothing saved -> Logan Thompson (no report); SJS goalie: nothing saved -> Yaroslav Askarov (no report); NJD goalie: nothing saved -> Connor Hellebuyck (no report); FLA goalie: nothing saved -> Jacob Markstrom (...",
+   "changes": [
+    "VAN goalie: Leevi Meril\u00e4inen (rotation guess) to Leevi Meril\u00e4inen (projected)",
+    "WSH goalie: Clay Stevenson (rotation guess) to Logan Thompson (projected)",
+    "SJS goalie: Alex Nedeljkovic (rotation guess) to Yaroslav Askarov (projected)",
+    "NJD goalie: Connor Hellebuyck (rotation guess) to Connor Hellebuyck (projected)",
+    "BUF goalie: Alex Lyon (rotation guess) to Colten Ellis (projected)",
+    "EDM goalie: Devon Levi (rotation guess) to Devon Levi (confirmed)",
+    "CGY goalie: Dustin Wolf (rotation guess) to Dustin Wolf (projected)",
+    "DET goalie: John Gibson (rotation guess) to Daniil Tarasov (confirmed)",
+    "DAL goalie: Jake Oettinger (rotation guess) to Jake Oettinger (projected)",
+    "SEA goalie: Joey Daccord (rotation guess) to Joey Daccord (projected)",
+    "COL goalie: Scott Wedgewood (rotation guess) to Mackenzie Blackwood (projected)",
+    "16 more changes"
    ]
   }
  ]
