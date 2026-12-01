@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CHI @ WPG",
-   "home_win_prob": 0.6899,
+   "home_win_prob": 0.6904,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7095,
-    "away_prob": 0.2905,
+    "home_prob": 0.7106,
+    "away_prob": 0.2894,
     "books": 6
    },
    "model_home_win_prob": 0.6702,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "PHI @ TOR",
-   "home_win_prob": 0.5585,
+   "home_win_prob": 0.5581,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5512,
-    "away_prob": 0.4488,
+    "home_prob": 0.5503,
+    "away_prob": 0.4497,
     "books": 6
    },
    "model_home_win_prob": 0.5659,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "MTL @ UTA",
-   "home_win_prob": 0.4916,
+   "home_win_prob": 0.4895,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4742,
-    "away_prob": 0.5258,
+    "home_prob": 0.4701,
+    "away_prob": 0.5299,
     "books": 5
    },
    "model_home_win_prob": 0.5089,

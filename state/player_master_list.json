@@ -1,7 +1,7 @@
 {
 "season": "20262027",
-"generated": "2026-11-30",
-"count": 808,
+"generated": "2026-12-01",
+"count": 809,
 "players": [
 {
 "team": "ANA",
@@ -5602,6 +5602,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 72
+},
+{
+"team": "UTA",
+"name": "Ben McCartney",
+"player_id": "8481827",
+"position": "L",
+"role": "skater",
+"jersey": 62
 },
 {
 "team": "UTA",

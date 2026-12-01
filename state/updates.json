@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-25.14",
-   "date": "2026-11-25",
-   "n": 14,
-   "utc": "2026-11-26T02:32:50Z",
-   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Confirmed), reported by Ben Pope; SEA goalie: Joey Daccord (Likely) -> Joey Daccord (Confirmed), reported by Ben Pope",
-   "changes": [
-    "Injury list: added Tyler Bertuzzi (CHI, OUT)",
-    "Injury list: added Pontus Holmberg (TBL, DTD)",
-    "Injury list: removed Conor Garland (CBJ)",
-    "Injury list: removed Anton Frondell (CHI)",
-    "Injury list: removed Oskar Back (DAL)",
-    "Injury list: removed William Trudeau (NSH)",
-    "Injury list: 3 more changes"
-   ]
-  },
-  {
    "id": "2026-11-26.1",
    "date": "2026-11-26",
    "n": 1,
@@ -928,6 +912,22 @@
     "Injury list: added Frederik Andersen (EDM, IR-NR)",
     "Injury list: added Jonah Gadjovich (FLA, LTIR)",
     "Injury list: 15 more changes"
+   ]
+  },
+  {
+   "id": "2026-11-30.14",
+   "date": "2026-11-30",
+   "n": 14,
+   "utc": "2026-12-01T00:16:02Z",
+   "why": "Game-day watch: TOR goalie: Anthony Stolarz (Likely) -> Anthony Stolarz (Confirmed), reported by David Alter",
+   "changes": [
+    "CHI goalie: Drew Commesso (projected) to Drew Commesso (confirmed)",
+    "TOR goalie: Anthony Stolarz (projected) to Anthony Stolarz (confirmed)",
+    "Injury list: removed Rickard Rakell (PIT)",
+    "Injury list: Nikolaj Ehlers (CAR) DTD to OUT",
+    "Injury list: Logan Stankoven (CAR) DTD to OUT",
+    "Injury list: Mikhail Sergachev (UTA) OUT to IR",
+    "Lines changed: CAR, NYR, PIT"
    ]
   }
  ]
