@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-26.1",
-   "date": "2026-11-26",
-   "n": 1,
-   "utc": "2026-11-26T15:02:20Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Thu, Nov 26: 0 games",
-    "New Game Score (latest finished game): ANA, BOS, BUF, CAR, CBJ, CGY, CHI, COL, DAL, DET, FLA, MIN, MTL, NJD, NSH, NYI, NYR, OTT, PHI, PIT, SEA, SJS, STL, TBL, UTA, VAN, WPG, WSH",
-    "Season record: 14 more games settled (399 in all)",
-    "Model learning cycle 36 run",
-    "Injury list: added Denton Mateychuk (CBJ, DTD)",
-    "Injury list: added Kaiden Guhle (MTL, DTD)",
-    "Injury list: Leo Carlsson (ANA) OUT to DTD",
-    "Injury list: Tyson Kozak (BUF) OUT to DTD",
-    "Injury list: Nikolaj Ehlers (CAR) OUT to DTD",
-    "Injury list: K'Andre Miller (CAR) OUT to DTD",
-    "Injury list: 9 more changes"
-   ]
-  },
-  {
    "id": "2026-11-26.2",
    "date": "2026-11-26",
    "n": 2,
@@ -928,6 +908,24 @@
     "Injury list: Logan Stankoven (CAR) DTD to OUT",
     "Injury list: Mikhail Sergachev (UTA) OUT to IR",
     "Lines changed: CAR, NYR, PIT"
+   ]
+  },
+  {
+   "id": "2026-11-30.15",
+   "date": "2026-11-30",
+   "n": 15,
+   "utc": "2026-12-01T02:16:30Z",
+   "why": "Game-day watch: UTA goalie: Karel Vejmelka (Likely) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart; UTA lineup changed on Daily Faceoff (Utah Mammoth)",
+   "changes": [
+    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Josh Manson (COL)",
+    "Injury list: removed Simon Edvinsson (DET)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Anthony Mantha (NJD)",
+    "Injury list: removed Johnathan Kovacevic (NJD)",
+    "Injury list: 13 more changes",
+    "Lines changed: UTA"
    ]
   }
  ]

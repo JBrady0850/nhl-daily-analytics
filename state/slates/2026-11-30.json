@@ -143,12 +143,12 @@
   },
   {
    "matchup": "MTL @ UTA",
-   "home_win_prob": 0.4895,
+   "home_win_prob": 0.4894,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4701,
-    "away_prob": 0.5299,
+    "home_prob": 0.47,
+    "away_prob": 0.53,
     "books": 5
    },
    "model_home_win_prob": 0.5089,
