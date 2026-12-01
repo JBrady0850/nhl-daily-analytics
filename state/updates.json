@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.8",
-   "date": "2026-11-27",
-   "n": 8,
-   "utc": "2026-11-27T17:01:09Z",
-   "why": "Game-day watch: EDM goalie: Tristan Jarry (no report) -> Tristan Jarry (Confirmed), reported by Edmonton Oilers; BOS lineup changed on Daily Faceoff (Joe McDonald)",
-   "changes": [
-    "EDM goalie: Tristan Jarry (projected) to Tristan Jarry (confirmed)",
-    "Lines changed: BOS, OTT, PIT"
-   ]
-  },
-  {
    "id": "2026-11-27.9",
    "date": "2026-11-27",
    "n": 9,
@@ -950,6 +939,24 @@
     "Injury list: removed Mark Stone (VGK)",
     "Injury list: removed Noah Hanifin (VGK)",
     "Injury list: Mason Appleton (DET) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-01.9",
+   "date": "2026-12-01",
+   "n": 9,
+   "utc": "2026-12-01T18:01:41Z",
+   "why": "Game-day watch: VAN goalie: Kevin Lankinen (Likely) -> Kevin Lankinen (Confirmed), reported by Iain MacIntyre; SEA goalie: Joey Daccord (no report) -> Joey Daccord (Likely), reported by Circling Sports",
+   "changes": [
+    "VAN goalie: Kevin Lankinen (projected) to Kevin Lankinen (confirmed)",
+    "Injury list: added Gavin Brindley (COL, DTD)",
+    "Injury list: added Mark Stone (VGK, DTD)",
+    "Injury list: added Noah Hanifin (VGK, OUT)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: 14 more changes",
+    "Lines changed: PIT"
    ]
   }
  ]
