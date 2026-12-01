@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.4",
-   "date": "2026-11-27",
-   "n": 4,
-   "utc": "2026-11-27T16:02:52Z",
-   "why": "Game-day watch: VAN goalie: nothing saved -> Kevin Lankinen (no report); PHI goalie: nothing saved -> Dan Vladar (no report); VGK goalie: nothing saved -> Adin Hill (no report); SJS goalie: nothing saved -> Yaroslav Askarov (no report); CGY goalie: nothing saved -> Dustin Wolf (no report); NJD go...",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-11-27.5",
    "date": "2026-11-27",
    "n": 5,
@@ -955,6 +945,17 @@
     "Injury list: removed William Eklund (OTT)",
     "Injury list: removed Nikita Grebenkin (PHI)",
     "Injury list: 14 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-01.5",
+   "date": "2026-12-01",
+   "n": 5,
+   "utc": "2026-12-01T16:46:23Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Kevin Lankinen (Likely), reported by Thomas Drance",
+   "changes": [
+    "VAN goalie: Leevi Meril\u00e4inen (projected) to Kevin Lankinen (projected)",
+    "Lines changed: NYI"
    ]
   }
  ]
