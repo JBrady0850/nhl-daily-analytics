@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.2",
-   "date": "2026-11-27",
-   "n": 2,
-   "utc": "2026-11-27T15:32:42Z",
-   "why": "Game-day watch: CGY goalie: nothing saved -> Dustin Wolf (no report); NJD goalie: nothing saved -> Jake Allen (no report); VAN goalie: nothing saved -> Kevin Lankinen (no report); PHI goalie: nothing saved -> Dan Vladar (no report); VGK goalie: nothing saved -> Adin Hill (no report); SJS goalie: ...",
-   "changes": [
-    "Injury list: removed Vincent Desharnais (WSH)",
-    "Injury list: Jordan Kyrou (WSH) OUT to IR"
-   ]
-  },
-  {
    "id": "2026-11-27.3",
    "date": "2026-11-27",
    "n": 3,
@@ -941,6 +930,23 @@
     "SEA goalie: Joey Daccord (rotation guess) to Joey Daccord (projected)",
     "COL goalie: Scott Wedgewood (rotation guess) to Mackenzie Blackwood (projected)",
     "16 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-01.3",
+   "date": "2026-12-01",
+   "n": 3,
+   "utc": "2026-12-01T15:46:16Z",
+   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Likely), reported by Sammi Silber; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; NYI goalie: Ilya Sorokin (no report) -> Ilya Sorokin (Confirmed), reported by Stefen Rosner",
+   "changes": [
+    "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Warren Foegele (OTT, IR)",
+    "Injury list: added William Eklund (OTT, IR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: 11 more changes"
    ]
   }
  ]
