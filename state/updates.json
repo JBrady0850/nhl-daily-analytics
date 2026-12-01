@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.6",
-   "date": "2026-11-27",
-   "n": 6,
-   "utc": "2026-11-27T16:34:55Z",
-   "why": "Run by hand",
-   "changes": [
-    "PIT @ BUF: BUF win chance 53.0% to 50.9%",
-    "Injury list: added Noah Ostlund (BUF, DTD)",
-    "Injury list: added Zach Benson (BUF, DTD)",
-    "Lines changed: BUF, NYR"
-   ]
-  },
-  {
    "id": "2026-11-27.7",
    "date": "2026-11-27",
    "n": 7,
@@ -947,6 +934,23 @@
     "CGY goalie: Dustin Wolf (projected) to Devin Cooley (confirmed)",
     "Injury list: added Mason Appleton (DET, DTD)",
     "Lines changed: DET, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-01.7",
+   "date": "2026-12-01",
+   "n": 7,
+   "utc": "2026-12-01T17:31:00Z",
+   "why": "Game-day watch: COL goalie: Mackenzie Blackwood (no report) -> Mackenzie Blackwood (Confirmed), reported by Corey Masisak",
+   "changes": [
+    "COL goalie: Mackenzie Blackwood (projected) to Mackenzie Blackwood (confirmed)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Warren Foegele (OTT, IR)",
+    "Injury list: added William Eklund (OTT, IR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: 10 more changes"
    ]
   }
  ]
