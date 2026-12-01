@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.9",
-   "date": "2026-11-27",
-   "n": 9,
-   "utc": "2026-11-27T17:31:07Z",
-   "why": "Game-day watch: CGY goalie: Dustin Wolf (no report) -> Devin Cooley (Confirmed), reported by Eric Francis; UTA lineup changed on Daily Faceoff (Projected); FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Doug Plagens; PIT goalie: Sergei Murashov (no report) -> ...",
-   "changes": [
-    "CGY goalie: Dustin Wolf (projected) to Devin Cooley (confirmed)",
-    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
-    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
-    "Injury list: removed Andre Burakovsky (OTT)",
-    "Injury list: removed Hayden Hodgson (OTT)",
-    "Injury list: Leo Carlsson (ANA) DTD to IR",
-    "Lines changed: OTT, UTA"
-   ]
-  },
-  {
    "id": "2026-11-27.10",
    "date": "2026-11-27",
    "n": 10,
@@ -957,6 +941,22 @@
     "Injury list: removed Joe Veleno (NYR)",
     "Injury list: 14 more changes",
     "Lines changed: PIT"
+   ]
+  },
+  {
+   "id": "2026-12-01.10",
+   "date": "2026-12-01",
+   "n": 10,
+   "utc": "2026-12-01T18:47:55Z",
+   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng",
+   "changes": [
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Warren Foegele (OTT, IR)",
+    "Injury list: added William Eklund (OTT, IR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: 15 more changes"
    ]
   }
  ]
