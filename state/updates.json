@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.6",
-   "date": "2026-11-28",
-   "n": 6,
-   "utc": "2026-11-28T18:02:41Z",
-   "why": "Game-day watch: STL goalie: Jordan Binnington (no report) -> Jordan Binnington (Confirmed), reported by Lou Korac",
-   "changes": [
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: removed Matthew Savoie (EDM)",
-    "Injury list: removed William Trudeau (NSH)",
-    "Injury list: removed Gabriel Perreault (NYR)",
-    "Injury list: removed Matvei Michkov (PHI)",
-    "Injury list: removed Nicholas Robertson (PIT)",
-    "Injury list: 6 more changes"
-   ]
-  },
-  {
    "id": "2026-11-28.7",
    "date": "2026-11-28",
    "n": 7,
@@ -951,6 +935,23 @@
     "Injury list: Kaiden Guhle (MTL) DTD to OUT",
     "Injury list: Zack Bolduc (MTL) DTD to OUT",
     "Lines changed: WSH"
+   ]
+  },
+  {
+   "id": "2026-12-02.4",
+   "date": "2026-12-02",
+   "n": 4,
+   "utc": "2026-12-02T17:10:39Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Likely), reported by Lou Korac",
+   "changes": [
+    "Injury list: added Nicholas Robertson (PIT, IR)",
+    "Injury list: added Anthony Cirelli (TBL, DTD)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Josh Manson (COL)",
+    "Injury list: removed Matt Duchene (DAL)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: 18 more changes",
+    "Lines changed: MTL"
    ]
   }
  ]
