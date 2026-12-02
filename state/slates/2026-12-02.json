@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "PIT @ STL",
-   "home_win_prob": 0.4763,
+   "home_win_prob": 0.4756,
    "tier": "LOW",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.5571,
-    "away_prob": 0.4429,
+    "home_prob": 0.5558,
+    "away_prob": 0.4442,
     "books": 6
    },
    "model_home_win_prob": 0.3954,
@@ -31,7 +31,7 @@
   },
   {
    "matchup": "TBL @ MTL",
-   "home_win_prob": 0.4839,
+   "home_win_prob": 0.4838,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
@@ -39,14 +39,14 @@
     "away_prob": 0.4484,
     "books": 6
    },
-   "model_home_win_prob": 0.4161,
+   "model_home_win_prob": 0.4159,
    "home_pillars": {
     "p1_form": 3.487,
-    "p2_absence": -8.274,
+    "p2_absence": -8.307,
     "p3_motivation": 0.0,
     "p4_gvi": -2.247,
     "p5_friction": -1.11,
-    "adj_raa": 41.856
+    "adj_raa": 41.823
    },
    "away_pillars": {
     "p1_form": 5.073,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "WPG @ UTA",
-   "home_win_prob": 0.5108,
+   "home_win_prob": 0.5105,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5433,
-    "away_prob": 0.4567,
+    "home_prob": 0.5427,
+    "away_prob": 0.4573,
     "books": 5
    },
    "model_home_win_prob": 0.4783,

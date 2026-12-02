@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.4",
-   "date": "2026-11-28",
-   "n": 4,
-   "utc": "2026-11-28T17:01:25Z",
-   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Bruce LeVine",
-   "changes": [
-    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
-    "Lines changed: ANA, BUF, CHI, COL, DAL, NYI, PHI, PIT, TBL, TOR, UTA"
-   ]
-  },
-  {
    "id": "2026-11-28.5",
    "date": "2026-11-28",
    "n": 5,
@@ -951,6 +940,20 @@
     "Injury list: added Joe Veleno (NYR, LTIR)",
     "Injury list: 27 more changes",
     "Lines changed: DET, SJS, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-02.2",
+   "date": "2026-12-02",
+   "n": 2,
+   "utc": "2026-12-02T16:21:06Z",
+   "why": "Game-day watch: MTL goalie: Jacob Fowler (no report) -> Jacob Fowler (Confirmed), reported by Renaud Lavoie",
+   "changes": [
+    "MTL goalie: Jacob Fowler (projected) to Jacob Fowler (confirmed)",
+    "Game Score rescored with newer inputs: ANA, BOS, BUF, CGY, COL, DAL, DET, EDM, FLA, LAK, MIN, NJD, NYI, SEA, SJS, VAN, VGK, WSH",
+    "Injury list: removed Denton Mateychuk (CBJ)",
+    "Injury list: Victor Hedman (TBL) OUT to IR",
+    "Lines changed: ANA, CAR, COL, MIN"
    ]
   }
  ]
