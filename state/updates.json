@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.1",
-   "date": "2026-11-28",
-   "n": 1,
-   "utc": "2026-11-28T15:02:36Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Sat, Nov 28: 13 games",
-    "New Game Score (latest finished game): ANA, BUF, CHI, COL, EDM, FLA, LAK, MIN, NYI, NYR, PIT, SEA, SJS, VGK, WPG, WSH",
-    "Game Score rescored with newer inputs: BOS, CBJ, CGY, DAL, DET, NJD, NSH, OTT, PHI, STL, TBL, TOR, UTA, VAN",
-    "Season record: 15 more games settled (414 in all)",
-    "Model learning cycle 37 run",
-    "Injury list: added Jordan Greenway (CHI, DTD)",
-    "Injury list: added Garnet Hathaway (FLA, OUT)",
-    "Injury list: added Philipp Grubauer (SEA, DTD)",
-    "Injury list: added Victor Hedman (TBL, DTD)",
-    "Injury list: removed Matvei Michkov (PHI)",
-    "Injury list: Zach Benson (BUF) OUT to DTD",
-    "Injury list: 10 more changes"
-   ]
-  },
-  {
    "id": "2026-11-28.2",
    "date": "2026-11-28",
    "n": 2,
@@ -944,6 +923,23 @@
     "Injury list: removed Colton Dach (EDM)",
     "Injury list: removed Jacob Trouba (SJS)",
     "Lines changed: BUF, EDM, SJS"
+   ]
+  },
+  {
+   "id": "2026-12-01.20",
+   "date": "2026-12-01",
+   "n": 20,
+   "utc": "2026-12-02T02:31:07Z",
+   "why": "Game-day watch: SEA goalie: Joey Daccord (Likely) -> Joey Daccord (Confirmed), reported by @CirclingSports",
+   "changes": [
+    "SEA goalie: Joey Daccord (projected) to Joey Daccord (confirmed)",
+    "Injury list: added Casey Mittelstadt (BOS, DTD)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Warren Foegele (OTT, IR)",
+    "Injury list: 13 more changes"
    ]
   }
  ]
