@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-02",
-"count": 807,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -6306,14 +6306,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 6
-},
-{
-"team": "WSH",
-"name": "Justin Holl",
-"player_id": "8475718",
-"position": "D",
-"role": "skater",
-"jersey": 4
 },
 {
 "team": "WSH",
