@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.2",
-   "date": "2026-11-28",
-   "n": 2,
-   "utc": "2026-11-28T15:32:36Z",
-   "why": "Game-day watch: OTT goalie: nothing saved -> Samuel Ersson (no report); CAR goalie: nothing saved -> Pyotr Kochetkov (no report); SJS goalie: nothing saved -> Alex Nedeljkovic (no report); COL goalie: nothing saved -> Scott Wedgewood (no report); WPG goalie: nothing saved -> Nico Daws (no report)...",
-   "changes": [
-    "Injury list: removed Wyatt Kaiser (CHI)"
-   ]
-  },
-  {
    "id": "2026-11-28.3",
    "date": "2026-11-28",
    "n": 3,
@@ -940,6 +930,27 @@
     "Injury list: added Joe Veleno (NYR, LTIR)",
     "Injury list: added Warren Foegele (OTT, IR)",
     "Injury list: 13 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-01.21",
+   "date": "2026-12-01",
+   "n": 21,
+   "utc": "2026-12-02T02:46:32Z",
+   "why": "Game-day watch: LAK goalie: Darcy Kuemper (Likely) -> Darcy Kuemper (Confirmed), reported by Zach Dooley; MIN lineup changed on Daily Faceoff (Joe Smith)",
+   "changes": [
+    "Final: VAN 0, WSH 3, the pick won",
+    "Final: CGY 3, DET 1, the pick lost",
+    "Final: FLA 6, NYI 3, the pick won",
+    "LAK goalie: Darcy Kuemper (projected) to Darcy Kuemper (confirmed)",
+    "New Game Score (latest finished game): CGY, DET, FLA, NYI, VAN, WSH",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Warren Foegele (OTT)",
+    "Injury list: removed William Eklund (OTT)",
+    "2 more changes"
    ]
   }
  ]
