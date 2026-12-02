@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.9",
-   "date": "2026-11-28",
-   "n": 9,
-   "utc": "2026-11-28T19:31:38Z",
-   "why": "Game-day watch: COL goalie: Scott Wedgewood (no report) -> Scott Wedgewood (Likely), reported by Aarif Deen",
-   "changes": [
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: Nikolaj Ehlers (CAR) DTD to OUT",
-    "Injury list: Nathan MacKinnon (COL) OUT to IR",
-    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
-    "Injury list: Nick Bjugstad (WPG) LTIR to IR"
-   ]
-  },
-  {
    "id": "2026-11-28.10",
    "date": "2026-11-28",
    "n": 10,
@@ -949,6 +935,16 @@
     "Injury list: added Denton Mateychuk (CBJ, OUT)",
     "Injury list: added William Eklund (OTT, IR)",
     "Lines changed: CBJ, TOR"
+   ]
+  },
+  {
+   "id": "2026-12-02.7",
+   "date": "2026-12-02",
+   "n": 7,
+   "utc": "2026-12-02T18:31:27Z",
+   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Likely), reported by Renaud Lavoie",
+   "changes": [
+    "No change to goalies, picks, results, injuries, lines or Game Scores"
    ]
   }
  ]
