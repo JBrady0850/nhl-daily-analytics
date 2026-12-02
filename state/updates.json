@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-27.17",
-   "date": "2026-11-27",
-   "n": 17,
-   "utc": "2026-11-27T22:16:45Z",
-   "why": "Game-day watch: NYR lineup changed on Daily Faceoff (Mollie Walker); CHI goalie: Spencer Knight (no report) -> Spencer Knight (Confirmed), reported by Ben Pope; CHI lineup changed on Daily Faceoff (Jack Bushman)",
-   "changes": [
-    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
-    "Injury list: added Filip Chytil (VAN, DTD)",
-    "Injury list: Gabriel Perreault (NYR) OUT to IR",
-    "Lines changed: CHI, NYR"
-   ]
-  },
-  {
    "id": "2026-11-27.18",
    "date": "2026-11-27",
    "n": 18,
@@ -947,6 +934,23 @@
     "Injury list: removed Gavin Brindley (COL)",
     "Injury list: removed Mark Stone (VGK)",
     "Injury list: removed Noah Hanifin (VGK)"
+   ]
+  },
+  {
+   "id": "2026-12-01.18",
+   "date": "2026-12-01",
+   "n": 18,
+   "utc": "2026-12-02T00:01:32Z",
+   "why": "Game-day watch: SJS lineup changed on Daily Faceoff (Sheng Peng)",
+   "changes": [
+    "Injury list: added Gavin Brindley (COL, DTD)",
+    "Injury list: added Zeev Buium (VAN, OUT)",
+    "Injury list: added Elias Nils Pettersson (VAN, DTD)",
+    "Injury list: added Mark Stone (VGK, DTD)",
+    "Injury list: added Noah Hanifin (VGK, OUT)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: 18 more changes",
+    "Lines changed: CGY, FLA, SJS, VAN, WSH"
    ]
   }
  ]
