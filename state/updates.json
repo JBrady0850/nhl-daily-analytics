@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.11",
-   "date": "2026-11-28",
-   "n": 11,
-   "utc": "2026-11-28T21:46:35Z",
-   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Confirmed), reported by Diandra Loux",
-   "changes": [
-    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
-    "Injury list: added Rickard Rakell (PIT, DTD)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: Martin Necas (COL) DTD to OUT",
-    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
-    "Injury list: Nick Bjugstad (WPG) LTIR to IR",
-    "Lines changed: COL, PIT"
-   ]
-  },
-  {
    "id": "2026-11-28.12",
    "date": "2026-11-28",
    "n": 12,
@@ -939,6 +923,16 @@
     "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
     "Injury list: removed Lucas Condotta (MTL)",
     "Lines changed: PHI, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-02.9",
+   "date": "2026-12-02",
+   "n": 9,
+   "utc": "2026-12-02T22:46:03Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Injury list: Erik Cernak (TBL) OUT to IR"
    ]
   }
  ]

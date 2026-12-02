@@ -2693,14 +2693,6 @@
 },
 {
 "team": "MIN",
-"name": "Calvin Pickard",
-"player_id": "8475717",
-"position": "G",
-"role": "goalie",
-"jersey": 31
-},
-{
-"team": "MIN",
 "name": "Filip Gustavsson",
 "player_id": "8479406",
 "position": "G",
@@ -6314,6 +6306,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 38
+},
+{
+"team": "WSH",
+"name": "Ryan Chesley",
+"player_id": "8483430",
+"position": "D",
+"role": "skater",
+"jersey": 41
 },
 {
 "team": "WSH",
