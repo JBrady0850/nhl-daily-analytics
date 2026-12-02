@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.10",
-   "date": "2026-11-28",
-   "n": 10,
-   "utc": "2026-11-28T20:46:16Z",
-   "why": "Game-day watch: MTL lineup changed on Daily Faceoff (Arpon Basu); VGK goalie: Adin Hill (no report) -> Adin Hill (Confirmed), reported by Jesse Granger; VGK lineup changed on Daily Faceoff (Hannah Kirkell); FLA goalie: Akira Schmid (Likely) -> Akira Schmid (Confirmed), reported by Jameson Olive",
-   "changes": [
-    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
-    "FLA goalie: Akira Schmid (projected) to Akira Schmid (confirmed)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Mark Stone (VGK, OUT)",
-    "Injury list: removed Matvei Michkov (PHI)",
-    "Injury list: A.J. Greer (ANA) IR to LTIR",
-    "Injury list: Igor Shesterkin (NYR) IR to LTIR",
-    "Injury list: Nick Bjugstad (WPG) IR to LTIR",
-    "Lines changed: MTL, PHI, VGK"
-   ]
-  },
-  {
    "id": "2026-11-28.11",
    "date": "2026-11-28",
    "n": 11,
@@ -945,6 +927,18 @@
    "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Likely), reported by Renaud Lavoie",
    "changes": [
     "No change to goalies, picks, results, injuries, lines or Game Scores"
+   ]
+  },
+  {
+   "id": "2026-12-02.8",
+   "date": "2026-12-02",
+   "n": 8,
+   "utc": "2026-12-02T19:12:40Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (Likely) -> Joel Hofer (Confirmed), reported by Lou Korac",
+   "changes": [
+    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
+    "Injury list: removed Lucas Condotta (MTL)",
+    "Lines changed: PHI, TBL"
    ]
   }
  ]
