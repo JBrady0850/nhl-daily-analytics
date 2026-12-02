@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.3",
-   "date": "2026-11-28",
-   "n": 3,
-   "utc": "2026-11-28T16:16:10Z",
-   "why": "Game-day watch: OTT goalie: nothing saved -> Samuel Ersson (no report); CAR goalie: nothing saved -> Pyotr Kochetkov (Confirmed), reported by Cory Lavalette; SJS goalie: nothing saved -> Alex Nedeljkovic (no report); COL goalie: nothing saved -> Scott Wedgewood (no report); WPG goalie: nothing sa...",
-   "changes": [
-    "SJS goalie: Alex Nedeljkovic (rotation guess) to Alex Nedeljkovic (projected)",
-    "COL goalie: Scott Wedgewood (rotation guess) to Scott Wedgewood (projected)",
-    "OTT goalie: Samuel Ersson (rotation guess) to Samuel Ersson (projected)",
-    "CAR goalie: Brandon Bussi (rotation guess) to Pyotr Kochetkov (confirmed)",
-    "WPG goalie: Nico Daws (rotation guess) to Nico Daws (confirmed)",
-    "NJD goalie: Connor Hellebuyck (rotation guess) to Connor Hellebuyck (confirmed)",
-    "CGY goalie: Dustin Wolf (rotation guess) to Dustin Wolf (projected)",
-    "NYR goalie: Joonas Korpisalo (rotation guess) to Joonas Korpisalo (projected)",
-    "UTA goalie: Sebastian Cossa (rotation guess) to Sebastian Cossa (projected)",
-    "DAL goalie: Jake Oettinger (rotation guess) to Jake Oettinger (projected)",
-    "WSH goalie: Charlie Lindgren (rotation guess) to Charlie Lindgren (projected)",
-    "23 more changes"
-   ]
-  },
-  {
    "id": "2026-11-28.4",
    "date": "2026-11-28",
    "n": 4,
@@ -951,6 +930,27 @@
     "Injury list: removed Warren Foegele (OTT)",
     "Injury list: removed William Eklund (OTT)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-02.1",
+   "date": "2026-12-02",
+   "n": 1,
+   "utc": "2026-12-02T15:03:52Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Wed, Dec 2: 3 games",
+    "New Game Score (latest finished game): ANA, BOS, BUF, COL, DAL, EDM, LAK, MIN, NJD, SEA, SJS, VGK",
+    "Season record: 9 more games settled (444 in all)",
+    "Model learning cycle 40 run",
+    "Injury list: added Radek Faksa (DAL, OUT)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Jesper Bratt (NJD, OUT)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: 27 more changes",
+    "Lines changed: DET, SJS, TBL"
    ]
   }
  ]
