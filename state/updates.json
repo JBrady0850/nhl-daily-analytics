@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.7",
-   "date": "2026-11-28",
-   "n": 7,
-   "utc": "2026-11-28T18:16:47Z",
-   "why": "Game-day watch: STL goalie: Jordan Binnington (no report) -> Jordan Binnington (Confirmed), reported by Lou Korac",
-   "changes": [
-    "STL goalie: Jordan Binnington (projected) to Jordan Binnington (confirmed)",
-    "Injury list: added Matthew Savoie (EDM, IR)",
-    "Injury list: added William Trudeau (NSH, IR)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Matvei Michkov (PHI, OUT)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: added Curtis Douglas (SEA, IR)",
-    "Injury list: 6 more changes"
-   ]
-  },
-  {
    "id": "2026-11-28.8",
    "date": "2026-11-28",
    "n": 8,
@@ -952,6 +935,21 @@
     "Injury list: removed Jonah Gadjovich (FLA)",
     "Injury list: 18 more changes",
     "Lines changed: MTL"
+   ]
+  },
+  {
+   "id": "2026-12-02.5",
+   "date": "2026-12-02",
+   "n": 5,
+   "utc": "2026-12-02T17:54:01Z",
+   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Likely), reported by Cole Bagley",
+   "changes": [
+    "WPG goalie: Nico Daws (projected) to Stuart Skinner (projected)",
+    "Injury list: added Pavel Buchnevich (STL, DTD)",
+    "Injury list: removed Logan Stankoven (CAR)",
+    "Injury list: removed Brandon Carlo (STL)",
+    "Injury list: removed Jimmy Snuggerud (STL)",
+    "Lines changed: STL, TBL, UTA"
    ]
   }
  ]

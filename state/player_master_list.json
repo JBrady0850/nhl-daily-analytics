@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-02",
-"count": 806,
+"count": 803,
 "players": [
 {
 "team": "ANA",
@@ -2477,14 +2477,6 @@
 },
 {
 "team": "LAK",
-"name": "Kirill Kirsanov",
-"player_id": "8482922",
-"position": "D",
-"role": "skater",
-"jersey": 78
-},
-{
-"team": "LAK",
 "name": "Mikey Anderson",
 "player_id": "8479998",
 "position": "D",
@@ -4325,14 +4317,6 @@
 },
 {
 "team": "PIT",
-"name": "Avery Hayes",
-"player_id": "8482993",
-"position": "R",
-"role": "skater",
-"jersey": 85
-},
-{
-"team": "PIT",
 "name": "Bryan Rust",
 "player_id": "8475810",
 "position": "R",
@@ -4866,14 +4850,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 25
-},
-{
-"team": "STL",
-"name": "Calle Rosen",
-"player_id": "8480157",
-"position": "D",
-"role": "skater",
-"jersey": 43
 },
 {
 "team": "STL",
