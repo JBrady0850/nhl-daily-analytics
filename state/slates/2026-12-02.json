@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "PIT @ STL",
-   "home_win_prob": 0.4743,
+   "home_win_prob": 0.4746,
    "tier": "LOW",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.553,
-    "away_prob": 0.447,
+    "home_prob": 0.5536,
+    "away_prob": 0.4464,
     "books": 6
    },
    "model_home_win_prob": 0.3955,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "TBL @ MTL",
-   "home_win_prob": 0.4838,
+   "home_win_prob": 0.484,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5516,
-    "away_prob": 0.4484,
+    "home_prob": 0.5522,
+    "away_prob": 0.4478,
     "books": 6
    },
    "model_home_win_prob": 0.4159,
