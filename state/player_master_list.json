@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-03",
-"count": 807,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -5058,14 +5058,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 75
-},
-{
-"team": "TBL",
-"name": "Nick Abruzzese",
-"player_id": "8481720",
-"position": "C",
-"role": "skater",
-"jersey": 80
 },
 {
 "team": "TBL",
