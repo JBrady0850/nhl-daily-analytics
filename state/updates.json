@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.18",
-   "date": "2026-11-28",
-   "n": 18,
-   "utc": "2026-11-29T02:31:42Z",
-   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Jack Michaels",
-   "changes": [
-    "Final: TBL 2, FLA 1, the pick lost",
-    "Final: NSH 3, DET 2, the pick won",
-    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
-    "New Game Score (latest finished game): DET, FLA, NSH, TBL",
-    "Injury list: added Mackenzie Blackwood (COL, DTD)",
-    "Injury list: added Colton Dach (EDM, OUT)",
-    "Injury list: added Anthony Duclair (NYI, DTD)",
-    "Injury list: added Nikita Kucherov (TBL, DTD)",
-    "Injury list: added Josh Morrissey (WPG, OUT)",
-    "Injury list: added Jakob Chychrun (WSH, DTD)",
-    "Injury list: 6 more changes",
-    "Lines changed: ANA, COL, DAL, UTA, WPG"
-   ]
-  },
-  {
    "id": "2026-11-28.19",
    "date": "2026-11-28",
    "n": 19,
@@ -937,6 +916,24 @@
    "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (Likely) -> Alex Nedeljkovic (no report)",
    "changes": [
     "Lines changed: SJS"
+   ]
+  },
+  {
+   "id": "2026-12-03.6",
+   "date": "2026-12-03",
+   "n": 6,
+   "utc": "2026-12-03T16:25:29Z",
+   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Dustin Wolf (Confirmed), reported by Pat Steinberg; OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Confirmed), reported by Andrew Wilimek",
+   "changes": [
+    "CGY goalie: Devin Cooley (projected) to Dustin Wolf (confirmed)",
+    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Dillon Dube (STL, IR)",
+    "Injury list: added Tyler Tucker (STL, IR)",
+    "Injury list: 15 more changes"
    ]
   }
  ]
