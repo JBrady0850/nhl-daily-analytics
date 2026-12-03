@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-03",
-"count": 807,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -5498,14 +5498,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 26
-},
-{
-"team": "UTA",
-"name": "Gregor Biber",
-"player_id": "8485010",
-"position": "D",
-"role": "skater",
-"jersey": 94
 },
 {
 "team": "UTA",
