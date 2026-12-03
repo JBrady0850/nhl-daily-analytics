@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.5",
-   "date": "2026-11-30",
-   "n": 5,
-   "utc": "2026-11-30T16:16:08Z",
-   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (no report) -> Brandon Bussi (Likely), reported by Jonny Lazarus; CBJ goalie: Cam Talbot (no report) -> Cam Talbot (Confirmed), reported by Aaron Portzline; PIT goalie: Sergei Murashov (no report) -> Sergei Murashov (Likely), reported by Seth Rorabaugh",
-   "changes": [
-    "CAR goalie: Pyotr Kochetkov (projected) to Brandon Bussi (projected)",
-    "CBJ goalie: Cam Talbot (projected) to Cam Talbot (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonathan Huberdeau (CGY, IR)",
-    "Injury list: added Josh Manson (COL, LTIR)",
-    "Injury list: added Frederik Andersen (EDM, IR-NR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: 9 more changes"
-   ]
-  },
-  {
    "id": "2026-11-30.6",
    "date": "2026-11-30",
    "n": 6,
@@ -959,6 +941,25 @@
     "Injury list: added Dillon Dube (STL, IR)",
     "Injury list: added Tyler Tucker (STL, IR)",
     "Injury list: 14 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-03.19",
+   "date": "2026-12-03",
+   "n": 19,
+   "utc": "2026-12-03T23:46:42Z",
+   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (Likely) -> Pyotr Kochetkov (Confirmed), reported by Ryan Henkel; CAR lineup changed on Daily Faceoff (Ryan Henkel); NYR lineup changed on Daily Faceoff (Jonny Lazarus); TOR lineup changed on Daily Faceoff (Terry Koshan); DET lineup changed on Daily Fac...",
+   "changes": [
+    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
+    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
+    "Injury list: added Pavel Dorofeyev (NYR, OUT)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Nick Robertson (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Dillon Dube (STL)",
+    "Injury list: 16 more changes",
+    "Lines changed: CAR, DET, NYR, TOR"
    ]
   }
  ]
