@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-29.2",
-   "date": "2026-11-29",
-   "n": 2,
-   "utc": "2026-11-29T17:46:08Z",
-   "why": "Game-day watch: CHI lineup changed on Daily Faceoff (Last Game (2026-11-27))",
-   "changes": [
-    "Injury list: removed Wyatt Kaiser (CHI)",
-    "Injury list: removed Seamus Casey (NJD)",
-    "Injury list: Jordan Greenway (CHI) DTD to OUT",
-    "Lines changed: CBJ, CHI, FLA, NYI, OTT, TOR"
-   ]
-  },
-  {
    "id": "2026-11-29.3",
    "date": "2026-11-29",
    "n": 3,
@@ -927,6 +914,20 @@
     "Injury list: Mason Appleton (DET) DTD to OUT",
     "Injury list: William Wallinder (DET) DTD to OUT",
     "Lines changed: CGY, NJD, OTT"
+   ]
+  },
+  {
+   "id": "2026-12-03.9",
+   "date": "2026-12-03",
+   "n": 9,
+   "utc": "2026-12-03T17:32:40Z",
+   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Likely), reported by Ben Pope; COL goalie: Mackenzie Blackwood (Likely) -> Scott Wedgewood (Confirmed), reported by Conor McGahey",
+   "changes": [
+    "Injury list: removed Conor Garland (CBJ)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Gavin Brindley (COL)",
+    "Injury list: removed Gabriel Perreault (NYR)",
+    "Injury list: removed Noah Hanifin (VGK)"
    ]
   }
  ]
