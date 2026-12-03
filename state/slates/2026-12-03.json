@@ -171,12 +171,12 @@
   },
   {
    "matchup": "MIN @ LAK",
-   "home_win_prob": 0.459,
+   "home_win_prob": 0.4584,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.439,
-    "away_prob": 0.561,
+    "home_prob": 0.4378,
+    "away_prob": 0.5622,
     "books": 6
    },
    "model_home_win_prob": 0.479,
@@ -311,7 +311,7 @@
   },
   {
    "matchup": "NYI @ PHI",
-   "home_win_prob": 0.4984,
+   "home_win_prob": 0.4951,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
@@ -319,14 +319,14 @@
     "away_prob": 0.4982,
     "books": 6
    },
-   "model_home_win_prob": 0.4949,
+   "model_home_win_prob": 0.4884,
    "home_pillars": {
     "p1_form": -8.868,
-    "p2_absence": -1.432,
+    "p2_absence": -2.433,
     "p3_motivation": 0.0,
     "p4_gvi": -4.973,
     "p5_friction": 0.555,
-    "adj_raa": 35.282
+    "adj_raa": 34.28
    },
    "away_pillars": {
     "p1_form": -5.278,

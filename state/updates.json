@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.17",
-   "date": "2026-11-28",
-   "n": 17,
-   "utc": "2026-11-29T00:16:07Z",
-   "why": "Game-day watch: NYI lineup changed on Daily Faceoff (Andrew Gross); PHI lineup changed on Daily Faceoff (Will James)",
-   "changes": [
-    "Injury list: added Matvei Michkov (PHI, OUT)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: Igor Shesterkin (NYR) IR to LTIR",
-    "Injury list: Nick Bjugstad (WPG) IR to LTIR",
-    "Lines changed: COL, NYI, PHI"
-   ]
-  },
-  {
    "id": "2026-11-28.18",
    "date": "2026-11-28",
    "n": 18,
@@ -941,6 +927,16 @@
     "Injury list: added Noah Hanifin (VGK, OUT)",
     "Injury list: removed Chris Kreider (MTL)",
     "Injury list: 19 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-03.5",
+   "date": "2026-12-03",
+   "n": 5,
+   "utc": "2026-12-03T16:16:32Z",
+   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (Likely) -> Alex Nedeljkovic (no report)",
+   "changes": [
+    "Lines changed: SJS"
    ]
   }
  ]

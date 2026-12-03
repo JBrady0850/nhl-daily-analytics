@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-03",
-"count": 805,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -4114,6 +4114,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 27
+},
+{
+"team": "PHI",
+"name": "Cole Knuble",
+"player_id": "8483787",
+"position": "R",
+"role": "skater",
+"jersey": 54
 },
 {
 "team": "PHI",
