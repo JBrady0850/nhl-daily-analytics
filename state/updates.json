@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.12",
-   "date": "2026-11-28",
-   "n": 12,
-   "utc": "2026-11-28T22:01:28Z",
-   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Confirmed), reported by Curtis Pashelka; TBL lineup changed on Daily Faceoff (Last Game (2026-11-27))",
-   "changes": [
-    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
-    "Injury list: added Brandon Hagel (TBL, OUT)",
-    "Injury list: Rickard Rakell (PIT) DTD to OUT",
-    "Injury list: Victor Hedman (TBL) DTD to OUT",
-    "Injury list: Erik Cernak (TBL) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-11-28.13",
    "date": "2026-11-28",
    "n": 13,
@@ -933,6 +919,22 @@
    "why": "Scheduled update (4:45 PM Central)",
    "changes": [
     "Injury list: Erik Cernak (TBL) OUT to IR"
+   ]
+  },
+  {
+   "id": "2026-12-02.10",
+   "date": "2026-12-02",
+   "n": 10,
+   "utc": "2026-12-03T02:17:29Z",
+   "why": "Game-day watch: WPG goalie: Stuart Skinner (Likely) -> Stuart Skinner (Confirmed), reported by Mike McIntrye",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Josh Manson (COL, LTIR)",
+    "Injury list: added Matt Duchene (DAL, LTIR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: 17 more changes"
    ]
   }
  ]
