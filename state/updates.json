@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-29.4",
-   "date": "2026-11-29",
-   "n": 4,
-   "utc": "2026-11-29T20:31:18Z",
-   "why": "Game-day watch: BOS lineup changed on Daily Faceoff (Jack Studley)",
-   "changes": [
-    "Injury list: added Danila Yurov (MIN, OUT)",
-    "Injury list: removed Jonathan Huberdeau (CGY)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Nick Bjugstad (WPG)",
-    "Injury list: Filip Chytil (VAN) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-11-29.5",
    "date": "2026-11-29",
    "n": 5,
@@ -926,6 +911,25 @@
     "Injury list: added Gavin Brindley (COL, DTD)",
     "Injury list: added Gabriel Perreault (NYR, IR)",
     "Injury list: added Noah Hanifin (VGK, OUT)"
+   ]
+  },
+  {
+   "id": "2026-12-03.11",
+   "date": "2026-12-03",
+   "n": 11,
+   "utc": "2026-12-03T18:01:50Z",
+   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Florida Panthers; BUF goalie: Alex Lyon (no report) -> Ukko-Pekka Luukkonen (Likely), reported by Mike Harrington",
+   "changes": [
+    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
+    "BUF goalie: Alex Lyon (projected) to Ukko-Pekka Luukkonen (projected)",
+    "Injury list: added Mackenzie Blackwood (COL, DTD)",
+    "Injury list: added Fedor Svechkov (COL, OUT)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Nick Robertson (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 16 more changes",
+    "Lines changed: CGY, CHI, COL, EDM, NYI"
    ]
   }
  ]
