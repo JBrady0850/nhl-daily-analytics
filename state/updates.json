@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.1",
-   "date": "2026-11-30",
-   "n": 1,
-   "utc": "2026-11-30T15:01:29Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Mon, Nov 30: 6 games",
-    "New Game Score (latest finished game): BOS, VAN",
-    "Game Score rescored with newer inputs: CHI, MIN",
-    "Season record: 2 more games settled (429 in all)",
-    "Injury list: added Elias Lindholm (BOS, DTD)",
-    "Injury list: added Conor Garland (CBJ, IR)",
-    "Injury list: added Mathieu Olivier (CBJ, OUT)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: added Dakota Joshua (TOR, DTD)",
-    "Injury list: 23 more changes",
-    "Lines changed: CBJ, NYI"
-   ]
-  },
-  {
    "id": "2026-11-30.2",
    "date": "2026-11-30",
    "n": 2,
@@ -948,6 +927,25 @@
     "Injury list: added Tyler Tucker (STL, IR)",
     "Injury list: 17 more changes",
     "Lines changed: MIN, SEA, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-03.15",
+   "date": "2026-12-03",
+   "n": 15,
+   "utc": "2026-12-03T20:01:56Z",
+   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Casey DeSmith (Likely), reported by Robert Tiffin; CHI goalie: Spencer Knight (Likely) -> Spencer Knight (Confirmed), reported by Vinnie Parise; VGK goalie: Adin Hill (no report) -> Adin Hill (Confirmed), reported by Jesse Granger",
+   "changes": [
+    "DAL goalie: Jake Oettinger (projected) to Casey DeSmith (projected)",
+    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
+    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Nick Robertson (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Dillon Dube (STL)",
+    "Injury list: removed Tyler Tucker (STL)",
+    "Injury list: 16 more changes"
    ]
   }
  ]
