@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-29.1",
-   "date": "2026-11-29",
-   "n": 1,
-   "utc": "2026-11-29T15:01:14Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Sun, Nov 29: 2 games",
-    "New Game Score (latest finished game): ANA, COL, DAL, EDM, LAK, NYI, PHI, PIT, SEA, SJS, TOR, UTA",
-    "Game Score rescored with newer inputs: CAR, CGY, DET, FLA, MTL, NJD, NSH, NYR, OTT, STL, TBL, VGK, WPG, WSH",
-    "Season record: 13 more games settled (427 in all)",
-    "Model learning cycle 38 run",
-    "Injury list: added Wyatt Kaiser (CHI, OUT)",
-    "Injury list: added Roope Hintz (DAL, DTD)",
-    "Injury list: added Bobby McMann (SEA, DTD)",
-    "Injury list: added Berkly Catton (SEA, DTD)",
-    "Injury list: added Mikhail Sergachev (UTA, DTD)",
-    "Injury list: removed Jonathan Huberdeau (CGY)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-11-29.2",
    "date": "2026-11-29",
    "n": 2,
@@ -928,6 +907,26 @@
     "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
     "DET goalie: Daniil Tarasov (projected) to Daniil Tarasov (confirmed)",
     "Lines changed: CAR"
+   ]
+  },
+  {
+   "id": "2026-12-03.8",
+   "date": "2026-12-03",
+   "n": 8,
+   "utc": "2026-12-03T17:11:00Z",
+   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Jet Greaves (Confirmed), reported by Dave Maetzold; NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by Brooks Bratten; COL goalie: Mackenzie Blackwood (no report) -> Mackenzie Blackwood (Likely), reported by Aarif Deen...",
+   "changes": [
+    "CBJ goalie: Cam Talbot (projected) to Jet Greaves (confirmed)",
+    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
+    "NYI goalie: Semyon Varlamov (projected) to Ilya Sorokin (confirmed)",
+    "NJD @ OTT pick: NJD 51.4% to OTT 50.2%",
+    "Injury list: added Taylor Hall (CAR, DTD)",
+    "Injury list: added Andrei Svechnikov (CAR, DTD)",
+    "Injury list: removed Warren Foegele (OTT)",
+    "Injury list: Nikolaj Ehlers (CAR) DTD to OUT",
+    "Injury list: Mason Appleton (DET) DTD to OUT",
+    "Injury list: William Wallinder (DET) DTD to OUT",
+    "Lines changed: CGY, NJD, OTT"
    ]
   }
  ]
