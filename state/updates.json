@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.3",
-   "date": "2026-11-30",
-   "n": 3,
-   "utc": "2026-11-30T15:46:23Z",
-   "why": "Game-day watch: TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Likely), reported by Andre Leal",
-   "changes": [
-    "Injury list: removed Dakota Joshua (TOR)",
-    "Injury list: Kaiden Guhle (MTL) DTD to OUT",
-    "Lines changed: NYR, TOR"
-   ]
-  },
-  {
    "id": "2026-11-30.4",
    "date": "2026-11-30",
    "n": 4,
@@ -950,6 +938,24 @@
     "Injury list: added Dillon Dube (STL, IR)",
     "Injury list: added Tyler Tucker (STL, IR)",
     "Injury list: 20 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-03.17",
+   "date": "2026-12-03",
+   "n": 17,
+   "utc": "2026-12-03T20:31:43Z",
+   "why": "Game-day watch: DAL goalie: Casey DeSmith (Likely) -> Casey DeSmith (Confirmed), reported by Mike Heika; LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
+   "changes": [
+    "DAL goalie: Casey DeSmith (projected) to Casey DeSmith (confirmed)",
+    "Injury list: added Conor Garland (CBJ, IR)",
+    "Injury list: added Mathieu Olivier (CBJ, OUT)",
+    "Injury list: added Gavin Brindley (COL, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: added Mark Stone (VGK, DTD)",
+    "Injury list: added Noah Hanifin (VGK, OUT)",
+    "Injury list: 20 more changes",
+    "Lines changed: DAL"
    ]
   }
  ]
