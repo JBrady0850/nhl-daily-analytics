@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.14",
-   "date": "2026-11-28",
-   "n": 14,
-   "utc": "2026-11-28T22:46:58Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: Filip Hallander (EDM) OUT to IR",
-    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
-    "Injury list: Nick Bjugstad (WPG) LTIR to IR",
-    "Lines changed: FLA, TBL"
-   ]
-  },
-  {
    "id": "2026-11-28.15",
    "date": "2026-11-28",
    "n": 15,
@@ -939,6 +925,27 @@
     "Injury list: Kaiden Guhle (MTL) OUT to DTD",
     "Injury list: Zack Bolduc (MTL) OUT to DTD",
     "Injury list: 3 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-03.2",
+   "date": "2026-12-03",
+   "n": 2,
+   "utc": "2026-12-03T15:31:33Z",
+   "why": "Game-day watch: CBJ goalie: nothing saved -> Cam Talbot (no report); CAR goalie: nothing saved -> Pyotr Kochetkov (no report); CHI goalie: nothing saved -> Spencer Knight (no report); NSH goalie: nothing saved -> Juuse Saros (no report); DAL goalie: nothing saved -> Jake Oettinger (no report); SE...",
+   "changes": [
+    "CBJ goalie: Cam Talbot (rotation guess) to Cam Talbot (projected)",
+    "CAR goalie: Brandon Bussi (rotation guess) to Pyotr Kochetkov (projected)",
+    "CBJ @ CAR: CAR win chance 70.7% to 68.5%",
+    "CHI goalie: Drew Commesso (rotation guess) to Spencer Knight (projected)",
+    "NSH goalie: Juuse Saros (rotation guess) to Juuse Saros (projected)",
+    "DAL goalie: Jake Oettinger (rotation guess) to Jake Oettinger (projected)",
+    "SEA goalie: Joey Daccord (rotation guess) to Joey Daccord (projected)",
+    "UTA goalie: Sebastian Cossa (rotation guess) to Sebastian Cossa (projected)",
+    "VGK goalie: Carter Hart (rotation guess) to Adin Hill (projected)",
+    "SJS goalie: Yaroslav Askarov (rotation guess) to Yaroslav Askarov (projected)",
+    "NYR goalie: Joonas Korpisalo (rotation guess) to Dylan Garand (projected)",
+    "22 more changes"
    ]
   }
  ]
