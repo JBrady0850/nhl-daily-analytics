@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-29.5",
-   "date": "2026-11-29",
-   "n": 5,
-   "utc": "2026-11-29T21:38:46Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Confirmed), reported by Scott Powers",
-   "changes": [
-    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
-    "Final: MIN 2, CHI 3, the pick lost",
-    "New Game Score (latest finished game): CHI, MIN",
-    "Injury list: removed James Hagens (BOS)"
-   ]
-  },
-  {
    "id": "2026-11-29.6",
    "date": "2026-11-29",
    "n": 6,
@@ -930,6 +917,23 @@
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 16 more changes",
     "Lines changed: CGY, CHI, COL, EDM, NYI"
+   ]
+  },
+  {
+   "id": "2026-12-03.12",
+   "date": "2026-12-03",
+   "n": 12,
+   "utc": "2026-12-03T18:21:20Z",
+   "why": "Game-day watch: SEA goalie: Joey Daccord (no report) -> Nikke Kokko (Likely), reported by Mike Harrington",
+   "changes": [
+    "SEA goalie: Joey Daccord (projected) to Nikke Kokko (projected)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Dillon Dube (STL, IR)",
+    "Injury list: added Tyler Tucker (STL, IR)",
+    "Injury list: 14 more changes"
    ]
   }
  ]
