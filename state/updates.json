@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.15",
-   "date": "2026-11-28",
-   "n": 15,
-   "utc": "2026-11-28T23:47:37Z",
-   "why": "Game-day watch: OTT goalie: Samuel Ersson (no report) -> Samuel Ersson (Confirmed), reported by Ryan Henkel; CAR lineup changed on Daily Faceoff (Ryan Henkel); WPG lineup changed on Daily Faceoff (Mitchell Clinton); CGY goalie: Dustin Wolf (no report) -> Dustin Wolf (Confirmed), reported by Jonny...",
-   "changes": [
-    "WSH goalie: Charlie Lindgren (rotation guess) to Clay Stevenson (confirmed)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: removed Ryan Poehling (ANA)",
-    "Injury list: removed Matthew Savoie (EDM)",
-    "Injury list: removed Declan Chisholm (NJD)",
-    "Injury list: removed William Trudeau (NSH)",
-    "Injury list: removed Gabriel Perreault (NYR)",
-    "Injury list: 7 more changes"
-   ]
-  },
-  {
    "id": "2026-11-28.16",
    "date": "2026-11-28",
    "n": 16,
@@ -946,6 +929,20 @@
     "SJS goalie: Yaroslav Askarov (rotation guess) to Yaroslav Askarov (projected)",
     "NYR goalie: Joonas Korpisalo (rotation guess) to Dylan Garand (projected)",
     "22 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-03.3",
+   "date": "2026-12-03",
+   "n": 3,
+   "utc": "2026-12-03T15:47:39Z",
+   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Likely), reported by Walt Ruff",
+   "changes": [
+    "Injury list: removed Conor Garland (CBJ)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Gavin Brindley (COL)",
+    "Injury list: removed Gabriel Perreault (NYR)",
+    "Injury list: removed Noah Hanifin (VGK)"
    ]
   }
  ]
