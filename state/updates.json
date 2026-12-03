@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-28.13",
-   "date": "2026-11-28",
-   "n": 13,
-   "utc": "2026-11-28T22:15:54Z",
-   "why": "Game-day watch: WSH goalie: Charlie Lindgren (no report) -> Clay Stevenson (Confirmed), reported by Mike Vogel; PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Josh Getzoff; TBL lineup changed on Daily Faceoff (Projected)",
-   "changes": [
-    "WSH goalie: Charlie Lindgren (projected) to Charlie Lindgren (rotation guess)",
-    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: Igor Shesterkin (NYR) IR to LTIR",
-    "Injury list: Nick Bjugstad (WPG) IR to LTIR",
-    "Lines changed: TBL"
-   ]
-  },
-  {
    "id": "2026-11-28.14",
    "date": "2026-11-28",
    "n": 14,
@@ -935,6 +920,25 @@
     "Injury list: added Chris Kreider (MTL, IR)",
     "Injury list: added Anthony Mantha (NJD, LTIR)",
     "Injury list: 17 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-03.1",
+   "date": "2026-12-03",
+   "n": 1,
+   "utc": "2026-12-03T15:02:38Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Thu, Dec 3: 12 games",
+    "New Game Score (latest finished game): MTL, PIT, STL, TBL, UTA, WPG",
+    "Season record: 3 more games settled (447 in all)",
+    "Injury list: added Connor Dewar (PIT, DTD)",
+    "Injury list: added Sam O'Reilly (TBL, DTD)",
+    "Injury list: removed Logan Cooley (UTA)",
+    "Injury list: Zach Hyman (EDM) DTD to OUT",
+    "Injury list: Kaiden Guhle (MTL) OUT to DTD",
+    "Injury list: Zack Bolduc (MTL) OUT to DTD",
+    "Injury list: 3 more changes"
    ]
   }
  ]

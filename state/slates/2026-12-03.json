@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-03",
+ "games": [
+  {
+   "matchup": "CBJ @ CAR",
+   "home_win_prob": 0.7067,
+   "tier": "HIGH",
+   "gate_cleared": true,
+   "market": {
+    "home_prob": 0.7258,
+    "away_prob": 0.2742,
+    "books": 6
+   },
+   "model_home_win_prob": 0.6877,
+   "home_pillars": {
+    "p1_form": 20.0,
+    "p2_absence": -3.49,
+    "p3_motivation": 0.0,
+    "p4_gvi": 4.792,
+    "p5_friction": 0.0,
+    "adj_raa": 71.302
+   },
+   "away_pillars": {
+    "p1_form": -2.628,
+    "p2_absence": -5.3,
+    "p3_motivation": 0.0,
+    "p4_gvi": 0.052,
+    "p5_friction": 0.0,
+    "adj_raa": 42.124
+   }
+  },
+  {
+   "matchup": "CHI @ NSH",
+   "home_win_prob": 0.6479,
+   "tier": "HIGH",
+   "gate_cleared": true,
+   "market": {
+    "home_prob": 0.6578,
+    "away_prob": 0.3422,
+    "books": 6
+   },
+   "model_home_win_prob": 0.6379,
+   "home_pillars": {
+    "p1_form": -5.811,
+    "p2_absence": -0.926,
+    "p3_motivation": 0.0,
+    "p4_gvi": 0.269,
+    "p5_friction": 0.0,
+    "adj_raa": 43.533
+   },
+   "away_pillars": {
+    "p1_form": -17.017,
+    "p2_absence": -8.391,
+    "p3_motivation": 0.0,
+    "p4_gvi": -1.682,
+    "p5_friction": 0.0,
+    "adj_raa": 22.91
+   }
+  },
+  {
+   "matchup": "DAL @ SEA",
+   "home_win_prob": 0.3803,
+   "tier": "HIGH",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.3638,
+    "away_prob": 0.6362,
+    "books": 6
+   },
+   "model_home_win_prob": 0.3968,
+   "home_pillars": {
+    "p1_form": -6.76,
+    "p2_absence": -6.598,
+    "p3_motivation": 0.0,
+    "p4_gvi": -2.336,
+    "p5_friction": 0.0,
+    "adj_raa": 34.305
+   },
+   "away_pillars": {
+    "p1_form": 1.964,
+    "p2_absence": -3.474,
+    "p3_motivation": 0.0,
+    "p4_gvi": 2.933,
+    "p5_friction": 0.0,
+    "adj_raa": 51.423
+   }
+  },
+  {
+   "matchup": "SJS @ NYR",
+   "home_win_prob": 0.6092,
+   "tier": "HIGH",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.6118,
+    "away_prob": 0.3882,
+    "books": 6
+   },
+   "model_home_win_prob": 0.6065,
+   "home_pillars": {
+    "p1_form": -0.031,
+    "p2_absence": -4.634,
+    "p3_motivation": 0.0,
+    "p4_gvi": 2.626,
+    "p5_friction": 0.555,
+    "adj_raa": 48.516
+   },
+   "away_pillars": {
+    "p1_form": -8.887,
+    "p2_absence": -5.87,
+    "p3_motivation": 0.055,
+    "p4_gvi": -1.73,
+    "p5_friction": -0.555,
+    "adj_raa": 33.013
+   }
+  },
+  {
+   "matchup": "UTA @ VGK",
+   "home_win_prob": 0.5889,
+   "tier": "HIGH",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.6225,
+    "away_prob": 0.3775,
+    "books": 5
+   },
+   "model_home_win_prob": 0.5552,
+   "home_pillars": {
+    "p1_form": 2.573,
+    "p2_absence": -4.64,
+    "p3_motivation": 0.0,
+    "p4_gvi": -3.783,
+    "p5_friction": 2.841,
+    "adj_raa": 46.991
+   },
+   "away_pillars": {
+    "p1_form": 6.764,
+    "p2_absence": -9.446,
+    "p3_motivation": 0.055,
+    "p4_gvi": -4.966,
+    "p5_friction": -2.841,
+    "adj_raa": 39.566
+   }
+  },
+  {
+   "matchup": "FLA @ TOR",
+   "home_win_prob": 0.4294,
+   "tier": "MODERATE",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.4184,
+    "away_prob": 0.5816,
+    "books": 6
+   },
+   "model_home_win_prob": 0.4403,
+   "home_pillars": {
+    "p1_form": -6.968,
+    "p2_absence": -1.889,
+    "p3_motivation": 0.0,
+    "p4_gvi": 1.097,
+    "p5_friction": 0.555,
+    "adj_raa": 42.795
+   },
+   "away_pillars": {
+    "p1_form": 7.712,
+    "p2_absence": 0.733,
+    "p3_motivation": 0.0,
+    "p4_gvi": -4.825,
+    "p5_friction": -0.555,
+    "adj_raa": 53.064
+   }
+  },
+  {
+   "matchup": "MIN @ LAK",
+   "home_win_prob": 0.4586,
+   "tier": "MODERATE",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.4381,
+    "away_prob": 0.5619,
+    "books": 6
+   },
+   "model_home_win_prob": 0.479,
+   "home_pillars": {
+    "p1_form": -5.052,
+    "p2_absence": -2.594,
+    "p3_motivation": 0.0,
+    "p4_gvi": 2.73,
+    "p5_friction": 0.0,
+    "adj_raa": 45.084
+   },
+   "away_pillars": {
+    "p1_form": 6.482,
+    "p2_absence": -4.779,
+    "p3_motivation": 0.055,
+    "p4_gvi": -2.39,
+    "p5_friction": 0.0,
+    "adj_raa": 49.368
+   }
+  },
+  {
+   "matchup": "COL @ DET",
+   "home_win_prob": 0.4629,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.424,
+    "away_prob": 0.576,
+    "books": 6
+   },
+   "model_home_win_prob": 0.5018,
+   "home_pillars": {
+    "p1_form": 7.995,
+    "p2_absence": -1.44,
+    "p3_motivation": 0.0,
+    "p4_gvi": 2.233,
+    "p5_friction": 0.0,
+    "adj_raa": 58.787
+   },
+   "away_pillars": {
+    "p1_form": 12.564,
+    "p2_absence": -5.0,
+    "p3_motivation": 0.0,
+    "p4_gvi": 2.015,
+    "p5_friction": 0.0,
+    "adj_raa": 59.58
+   }
+  },
+  {
+   "matchup": "BUF @ CGY",
+   "home_win_prob": 0.4778,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.4184,
+    "away_prob": 0.5816,
+    "books": 6
+   },
+   "model_home_win_prob": 0.5373,
+   "home_pillars": {
+    "p1_form": -6.877,
+    "p2_absence": -1.156,
+    "p3_motivation": 0.0,
+    "p4_gvi": 0.881,
+    "p5_friction": 0.0,
+    "adj_raa": 42.848
+   },
+   "away_pillars": {
+    "p1_form": -4.355,
+    "p2_absence": -7.675,
+    "p3_motivation": 0.0,
+    "p4_gvi": 0.224,
+    "p5_friction": 0.0,
+    "adj_raa": 38.194
+   }
+  },
+  {
+   "matchup": "WSH @ EDM",
+   "home_win_prob": 0.4882,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.5229,
+    "away_prob": 0.4771,
+    "books": 6
+   },
+   "model_home_win_prob": 0.4535,
+   "home_pillars": {
+    "p1_form": -0.836,
+    "p2_absence": -2.78,
+    "p3_motivation": 0.055,
+    "p4_gvi": -2.562,
+    "p5_friction": 0.0,
+    "adj_raa": 43.876
+   },
+   "away_pillars": {
+    "p1_form": 9.498,
+    "p2_absence": -6.09,
+    "p3_motivation": 0.0,
+    "p4_gvi": -1.318,
+    "p5_friction": 0.0,
+    "adj_raa": 52.089
+   }
+  },
+  {
+   "matchup": "NJD @ OTT",
+   "home_win_prob": 0.4955,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.5499,
+    "away_prob": 0.4501,
+    "books": 6
+   },
+   "model_home_win_prob": 0.4411,
+   "home_pillars": {
+    "p1_form": -2.302,
+    "p2_absence": -0.76,
+    "p3_motivation": 0.0,
+    "p4_gvi": 1.813,
+    "p5_friction": 0.555,
+    "adj_raa": 49.306
+   },
+   "away_pillars": {
+    "p1_form": 11.188,
+    "p2_absence": -3.335,
+    "p3_motivation": 0.0,
+    "p4_gvi": 2.142,
+    "p5_friction": -0.555,
+    "adj_raa": 59.44
+   }
+  },
+  {
+   "matchup": "NYI @ PHI",
+   "home_win_prob": 0.5012,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.5046,
+    "away_prob": 0.4954,
+    "books": 6
+   },
+   "model_home_win_prob": 0.4978,
+   "home_pillars": {
+    "p1_form": -8.868,
+    "p2_absence": -1.432,
+    "p3_motivation": 0.0,
+    "p4_gvi": -2.82,
+    "p5_friction": 0.555,
+    "adj_raa": 37.435
+   },
+   "away_pillars": {
+    "p1_form": -5.278,
+    "p2_absence": -5.087,
+    "p3_motivation": 0.0,
+    "p4_gvi": -0.235,
+    "p5_friction": -0.555,
+    "adj_raa": 38.845
+   }
+  }
+ ]
+}
