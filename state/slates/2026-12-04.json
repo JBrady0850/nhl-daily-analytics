@@ -91,11 +91,11 @@
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6048,
-    "away_prob": 0.3952,
+    "home_prob": 0.6035,
+    "away_prob": 0.3965,
     "books": 6
    },
-   "model_home_win_prob": 0.5178,
+   "model_home_win_prob": 0.5191,
    "home_pillars": {
     "p1_form": -6.428,
     "p2_absence": -4.915,
@@ -105,12 +105,12 @@
     "adj_raa": 36.709
    },
    "away_pillars": {
-    "p1_form": -8.655,
+    "p1_form": -8.855,
     "p2_absence": -4.654,
     "p3_motivation": 0.088,
     "p4_gvi": -1.73,
     "p5_friction": 0.0,
-    "adj_raa": 35.048
+    "adj_raa": 34.848
    }
   }
  ]

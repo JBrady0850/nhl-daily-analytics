@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.11",
-   "date": "2026-11-30",
-   "n": 11,
-   "utc": "2026-11-30T18:31:29Z",
-   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Likely), reported by Cole Bagley",
-   "changes": [
-    "Injury list: added Conor Garland (CBJ, IR)",
-    "Injury list: added Mathieu Olivier (CBJ, OUT)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: added Artem Duda (UTA, IR)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: 17 more changes",
-    "Lines changed: BOS, BUF, NJD, NSH, NYI, OTT, SJS, WSH"
-   ]
-  },
-  {
    "id": "2026-11-30.12",
    "date": "2026-11-30",
    "n": 12,
@@ -975,6 +958,23 @@
    "changes": [
     "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
     "Lines changed: SEA, STL, UTA"
+   ]
+  },
+  {
+   "id": "2026-12-04.4",
+   "date": "2026-12-04",
+   "n": 4,
+   "utc": "2026-12-04T17:31:26Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Jeff Paterson",
+   "changes": [
+    "Injury list: added Adam Fox (NYR, DTD)",
+    "Injury list: removed Josh Manson (COL)",
+    "Injury list: removed Matt Duchene (DAL)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Brenden Dillon (NJD)",
+    "Injury list: 17 more changes",
+    "Lines changed: DET, NYR"
    ]
   }
  ]

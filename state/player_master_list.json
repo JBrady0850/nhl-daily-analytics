@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-04",
-"count": 805,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -1114,6 +1114,14 @@
 "position": "G",
 "role": "goalie",
 "jersey": 32
+},
+{
+"team": "CGY",
+"name": "Alex Nylander",
+"player_id": "8479423",
+"position": "L",
+"role": "skater",
+"jersey": 93
 },
 {
 "team": "CGY",
