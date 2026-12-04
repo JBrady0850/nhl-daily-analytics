@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-04",
-"count": 806,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -4330,6 +4330,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 14
+},
+{
+"team": "PIT",
+"name": "Avery Hayes",
+"player_id": "8482993",
+"position": "R",
+"role": "skater",
+"jersey": 85
 },
 {
 "team": "PIT",
