@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.8",
-   "date": "2026-11-30",
-   "n": 8,
-   "utc": "2026-11-30T17:01:21Z",
-   "why": "Game-day watch: NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Confirmed), reported by Mollie Walker",
-   "changes": [
-    "NYR goalie: Joonas Korpisalo (projected) to Joonas Korpisalo (confirmed)",
-    "Injury list: removed Josh Morrissey (WPG)"
-   ]
-  },
-  {
    "id": "2026-11-30.9",
    "date": "2026-11-30",
    "n": 9,
@@ -968,6 +957,27 @@
     "Injury list: added Chris Kreider (MTL, IR)",
     "Injury list: added Ryan Graves (PIT, IR)",
     "5 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-04.1",
+   "date": "2026-12-04",
+   "n": 1,
+   "utc": "2026-12-04T15:01:28Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Fri, Dec 4: 4 games",
+    "New Game Score (latest finished game): BUF, CAR, CBJ, CGY, CHI, DAL, EDM, LAK, MIN, NSH, NYI, NYR, PHI, SEA, SJS, UTA, VGK, WSH",
+    "Game Score rescored with newer inputs: COL, DET, FLA, NJD, OTT, TOR",
+    "Season record: 12 more games settled (459 in all)",
+    "Model learning cycle 41 run",
+    "Injury list: added Amadeus Lombardi (NJD, OUT)",
+    "Injury list: added Kailer Yamamoto (UTA, DTD)",
+    "Injury list: removed Conor Garland (CBJ)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Josh Manson (COL)",
+    "Injury list: removed Gavin Brindley (COL)",
+    "2 more changes"
    ]
   }
  ]
