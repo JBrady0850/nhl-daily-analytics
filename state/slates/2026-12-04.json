@@ -59,12 +59,12 @@
   },
   {
    "matchup": "SEA @ ANA",
-   "home_win_prob": 0.614,
+   "home_win_prob": 0.6149,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6385,
-    "away_prob": 0.3615,
+    "home_prob": 0.6403,
+    "away_prob": 0.3597,
     "books": 6
    },
    "model_home_win_prob": 0.5896,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "SJS @ NYI",
-   "home_win_prob": 0.5552,
+   "home_win_prob": 0.5544,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5939,
-    "away_prob": 0.4061,
+    "home_prob": 0.5923,
+    "away_prob": 0.4077,
     "books": 6
    },
    "model_home_win_prob": 0.5165,

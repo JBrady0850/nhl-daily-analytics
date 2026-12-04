@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.14",
-   "date": "2026-11-30",
-   "n": 14,
-   "utc": "2026-12-01T00:16:02Z",
-   "why": "Game-day watch: TOR goalie: Anthony Stolarz (Likely) -> Anthony Stolarz (Confirmed), reported by David Alter",
-   "changes": [
-    "CHI goalie: Drew Commesso (projected) to Drew Commesso (confirmed)",
-    "TOR goalie: Anthony Stolarz (projected) to Anthony Stolarz (confirmed)",
-    "Injury list: removed Rickard Rakell (PIT)",
-    "Injury list: Nikolaj Ehlers (CAR) DTD to OUT",
-    "Injury list: Logan Stankoven (CAR) DTD to OUT",
-    "Injury list: Mikhail Sergachev (UTA) OUT to IR",
-    "Lines changed: CAR, NYR, PIT"
-   ]
-  },
-  {
    "id": "2026-11-30.15",
    "date": "2026-11-30",
    "n": 15,
@@ -968,6 +952,16 @@
     "Injury list: removed Kiefer Sherwood (SJS)",
     "Injury list: Mark Stone (VGK) DTD to OUT",
     "Lines changed: ANA, SJS"
+   ]
+  },
+  {
+   "id": "2026-12-04.7",
+   "date": "2026-12-04",
+   "n": 7,
+   "utc": "2026-12-04T22:31:31Z",
+   "why": "Game-day watch: SJS lineup changed on Daily Faceoff (Projected)",
+   "changes": [
+    "Lines changed: SJS"
    ]
   }
  ]
