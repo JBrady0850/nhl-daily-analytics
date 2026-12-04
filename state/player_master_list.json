@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-04",
-"count": 806,
+"count": 804,
 "players": [
 {
 "team": "ANA",
@@ -1882,14 +1882,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 8
-},
-{
-"team": "DET",
-"name": "Jacob Bryson",
-"player_id": "8480196",
-"position": "D",
-"role": "skater",
-"jersey": 78
 },
 {
 "team": "DET",
@@ -4690,14 +4682,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 9
-},
-{
-"team": "SJS",
-"name": "Eric Pohlkamp",
-"player_id": "8484421",
-"position": "D",
-"role": "skater",
-"jersey": 48
 },
 {
 "team": "SJS",

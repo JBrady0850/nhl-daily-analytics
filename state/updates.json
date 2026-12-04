@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.12",
-   "date": "2026-11-30",
-   "n": 12,
-   "utc": "2026-11-30T20:01:39Z",
-   "why": "Game-day watch: CHI goalie: Drew Commesso (no report) -> Drew Commesso (Likely), reported by Vinnie Parise",
-   "changes": [
-    "MTL @ UTA pick: UTA 51.7% to MTL 50.4%",
-    "Injury list: added Laurent Brossoit (ANA, DTD)",
-    "Injury list: added Zack Bolduc (MTL, OUT)",
-    "Injury list: added Logan Cooley (UTA, OUT)",
-    "Injury list: added Daniil But (UTA, OUT)",
-    "Injury list: removed Ivan Demidov (MTL)",
-    "Injury list: Bobby McMann (SEA) DTD to IR",
-    "Injury list: 2 more changes",
-    "Lines changed: CHI, MTL, UTA"
-   ]
-  },
-  {
    "id": "2026-11-30.13",
    "date": "2026-11-30",
    "n": 13,
@@ -975,6 +957,22 @@
     "Injury list: removed Brenden Dillon (NJD)",
     "Injury list: 17 more changes",
     "Lines changed: DET, NYR"
+   ]
+  },
+  {
+   "id": "2026-12-04.5",
+   "date": "2026-12-04",
+   "n": 5,
+   "utc": "2026-12-04T19:31:36Z",
+   "why": "Game-day watch: BUF goalie: Alex Lyon (no report) -> Colten Ellis (Likely), reported by Kevin Woodley; ANA goalie: Lukas Dostal (no report) -> Lukas Dostal (Confirmed), reported by Derek Lee",
+   "changes": [
+    "BUF goalie: Alex Lyon (projected) to Colten Ellis (projected)",
+    "ANA goalie: Lukas Dostal (projected) to Lukas Dostal (confirmed)",
+    "Injury list: removed Leo Carlsson (ANA)",
+    "Injury list: removed Connor Dewar (PIT)",
+    "Injury list: Michael Rasmussen (DET) DTD to OUT",
+    "Injury list: Kaiden Guhle (MTL) DTD to OUT",
+    "Lines changed: ANA, BOS, TOR"
    ]
   }
  ]
