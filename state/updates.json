@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.6",
-   "date": "2026-11-30",
-   "n": 6,
-   "utc": "2026-11-30T16:31:08Z",
-   "why": "Game-day watch: PIT goalie: Sergei Murashov (Likely) -> Sergei Murashov (Confirmed), reported by Dan Potash",
-   "changes": [
-    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
-    "Injury list: Danila Yurov (MIN) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-11-30.7",
    "date": "2026-11-30",
    "n": 7,
@@ -960,6 +949,21 @@
     "Injury list: removed Dillon Dube (STL)",
     "Injury list: 16 more changes",
     "Lines changed: CAR, DET, NYR, TOR"
+   ]
+  },
+  {
+   "id": "2026-12-03.20",
+   "date": "2026-12-03",
+   "n": 20,
+   "utc": "2026-12-04T00:55:40Z",
+   "why": "Game-day watch: BUF goalie: Ukko-Pekka Luukkonen (Likely) -> Ukko-Pekka Luukkonen (Confirmed), reported by Matthew Fairburn; BUF lineup changed on Daily Faceoff (Matthew Fairburn)",
+   "changes": [
+    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
+    "Injury list: removed Zach Benson (BUF)",
+    "Injury list: removed Taylor Hall (CAR)",
+    "Injury list: removed Mackenzie Blackwood (COL)",
+    "Injury list: Brennan Othmann (CGY) DTD to OUT",
+    "Lines changed: BUF, PHI"
    ]
   }
  ]

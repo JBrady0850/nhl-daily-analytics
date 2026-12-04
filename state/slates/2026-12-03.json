@@ -31,12 +31,12 @@
   },
   {
    "matchup": "DAL @ SEA",
-   "home_win_prob": 0.376,
+   "home_win_prob": 0.377,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3394,
-    "away_prob": 0.6606,
+    "home_prob": 0.3413,
+    "away_prob": 0.6587,
     "books": 6
    },
    "model_home_win_prob": 0.4126,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "CHI @ NSH",
-   "home_win_prob": 0.6215,
+   "home_win_prob": 0.6205,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6393,
-    "away_prob": 0.3607,
+    "home_prob": 0.6373,
+    "away_prob": 0.3627,
     "books": 6
    },
    "model_home_win_prob": 0.6037,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "BUF @ CGY",
-   "home_win_prob": 0.4787,
+   "home_win_prob": 0.4779,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4191,
-    "away_prob": 0.5809,
+    "home_prob": 0.4175,
+    "away_prob": 0.5825,
     "books": 6
    },
    "model_home_win_prob": 0.5383,
