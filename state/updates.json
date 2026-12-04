@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.10",
-   "date": "2026-11-30",
-   "n": 10,
-   "utc": "2026-11-30T18:17:33Z",
-   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Likely), reported by Cole Bagley",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonathan Huberdeau (CGY, IR)",
-    "Injury list: added Josh Manson (COL, LTIR)",
-    "Injury list: added Frederik Andersen (EDM, IR-NR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: 16 more changes"
-   ]
-  },
-  {
    "id": "2026-11-30.11",
    "date": "2026-11-30",
    "n": 11,
@@ -980,6 +964,17 @@
     "Injury list: added Johnathan Kovacevic (NJD, IR)",
     "Injury list: 14 more changes",
     "Lines changed: CHI, COL, DET"
+   ]
+  },
+  {
+   "id": "2026-12-04.3",
+   "date": "2026-12-04",
+   "n": 3,
+   "utc": "2026-12-04T17:01:13Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by Jeremy Rutherford",
+   "changes": [
+    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
+    "Lines changed: SEA, STL, UTA"
    ]
   }
  ]

@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CHI @ STL",
-   "home_win_prob": 0.6681,
+   "home_win_prob": 0.6682,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7052,
-    "away_prob": 0.2948,
+    "home_prob": 0.7053,
+    "away_prob": 0.2947,
     "books": 6
    },
    "model_home_win_prob": 0.631,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "BUF @ VAN",
-   "home_win_prob": 0.3793,
+   "home_win_prob": 0.3792,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3508,
-    "away_prob": 0.6492,
+    "home_prob": 0.3506,
+    "away_prob": 0.6494,
     "books": 6
    },
    "model_home_win_prob": 0.4078,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "SJS @ NYI",
-   "home_win_prob": 0.5623,
+   "home_win_prob": 0.5613,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6067,
-    "away_prob": 0.3933,
+    "home_prob": 0.6048,
+    "away_prob": 0.3952,
     "books": 6
    },
    "model_home_win_prob": 0.5178,

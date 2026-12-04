@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-04",
-"count": 807,
+"count": 805,
 "players": [
 {
 "team": "ANA",
@@ -234,14 +234,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 93
-},
-{
-"team": "BOS",
-"name": "Ivan Ivan",
-"player_id": "8483930",
-"position": "C",
-"role": "skater",
-"jersey": 49
 },
 {
 "team": "BOS",
@@ -2034,14 +2026,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 29
-},
-{
-"team": "EDM",
-"name": "Matt Savoie",
-"player_id": "8483512",
-"position": "C",
-"role": "skater",
-"jersey": 22
 },
 {
 "team": "EDM",
