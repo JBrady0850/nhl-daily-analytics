@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-11-30.13",
-   "date": "2026-11-30",
-   "n": 13,
-   "utc": "2026-11-30T22:46:05Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Final: OTT 3, NSH 2, the pick won",
-    "New Game Score (latest finished game): NSH, OTT",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonathan Huberdeau (CGY, IR)",
-    "Injury list: added Josh Manson (COL, LTIR)",
-    "Injury list: added Simon Edvinsson (DET, IR-NR)",
-    "Injury list: added Frederik Andersen (EDM, IR-NR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: 15 more changes"
-   ]
-  },
-  {
    "id": "2026-11-30.14",
    "date": "2026-11-30",
    "n": 14,
@@ -973,6 +955,19 @@
     "Injury list: Michael Rasmussen (DET) DTD to OUT",
     "Injury list: Kaiden Guhle (MTL) DTD to OUT",
     "Lines changed: ANA, BOS, TOR"
+   ]
+  },
+  {
+   "id": "2026-12-04.6",
+   "date": "2026-12-04",
+   "n": 6,
+   "utc": "2026-12-04T21:46:38Z",
+   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng",
+   "changes": [
+    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
+    "Injury list: removed Kiefer Sherwood (SJS)",
+    "Injury list: Mark Stone (VGK) DTD to OUT",
+    "Lines changed: ANA, SJS"
    ]
   }
  ]
