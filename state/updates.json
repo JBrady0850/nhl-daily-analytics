@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.13",
-   "date": "2026-12-01",
-   "n": 13,
-   "utc": "2026-12-01T19:46:21Z",
-   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Robert Tiffin",
-   "changes": [
-    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Warren Foegele (OTT, IR)",
-    "Injury list: added William Eklund (OTT, IR)",
-    "Injury list: 13 more changes",
-    "Lines changed: DAL, LAK"
-   ]
-  },
-  {
    "id": "2026-12-01.14",
    "date": "2026-12-01",
    "n": 14,
@@ -969,6 +951,26 @@
     "Injury list: added Jared McCann (SEA, IR)",
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 13 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-05.10",
+   "date": "2026-12-05",
+   "n": 10,
+   "utc": "2026-12-05T19:16:32Z",
+   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (no report) -> Jake Allen (Confirmed), reported by Amanda Stein; NJD lineup changed on Daily Faceoff (DFO Projections); LAK goalie: Darcy Kuemper (no report) -> Anton Forsberg (Confirmed), reported by Zach Dooley",
+   "changes": [
+    "LAK goalie: Darcy Kuemper (projected) to Anton Forsberg (confirmed)",
+    "NJD goalie: Connor Hellebuyck (projected) to Jake Allen (confirmed)",
+    "NJD @ PIT: NJD win chance 54.1% to 50.9%",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Brenden Dillon (NJD)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Nick Robertson (PIT)",
+    "Injury list: removed Jared McCann (SEA)",
+    "Injury list: 14 more changes",
+    "Lines changed: LAK, NJD"
    ]
   }
  ]
