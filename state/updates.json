@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.3",
-   "date": "2026-12-01",
-   "n": 3,
-   "utc": "2026-12-01T15:46:16Z",
-   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Likely), reported by Sammi Silber; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; NYI goalie: Ilya Sorokin (no report) -> Ilya Sorokin (Confirmed), reported by Stefen Rosner",
-   "changes": [
-    "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Warren Foegele (OTT, IR)",
-    "Injury list: added William Eklund (OTT, IR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: 11 more changes"
-   ]
-  },
-  {
    "id": "2026-12-01.4",
    "date": "2026-12-01",
    "n": 4,
@@ -954,6 +937,26 @@
     "Injury list: added Oliver Bjorkstrand (NYR, IR)",
     "Injury list: 13 more changes",
     "Lines changed: CHI"
+   ]
+  },
+  {
+   "id": "2026-12-04.11",
+   "date": "2026-12-04",
+   "n": 11,
+   "utc": "2026-12-05T02:46:17Z",
+   "why": "Game-day watch: SEA goalie: Joey Daccord (Likely) -> Joey Daccord (Confirmed), reported by Phil Hulett",
+   "changes": [
+    "SEA goalie: Joey Daccord (projected) to Joey Daccord (confirmed)",
+    "Final: SJS 3, NYI 2, the pick lost",
+    "New Game Score (latest finished game): NYI, SJS",
+    "Injury list: removed Josh Manson (COL)",
+    "Injury list: removed Matt Duchene (DAL)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Anthony Mantha (NJD)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: 14 more changes",
+    "Lines changed: BUF, DET, NYR"
    ]
   }
  ]
