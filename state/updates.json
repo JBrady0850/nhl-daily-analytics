@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.20",
-   "date": "2026-12-01",
-   "n": 20,
-   "utc": "2026-12-02T02:31:07Z",
-   "why": "Game-day watch: SEA goalie: Joey Daccord (Likely) -> Joey Daccord (Confirmed), reported by @CirclingSports",
-   "changes": [
-    "SEA goalie: Joey Daccord (projected) to Joey Daccord (confirmed)",
-    "Injury list: added Casey Mittelstadt (BOS, DTD)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Warren Foegele (OTT, IR)",
-    "Injury list: 13 more changes"
-   ]
-  },
-  {
    "id": "2026-12-01.21",
    "date": "2026-12-01",
    "n": 21,
@@ -974,6 +957,22 @@
     "Final: NJD 7, PIT 4, the pick won",
     "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
     "New Game Score (latest finished game): CGY, NJD, PIT, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-05.17",
+   "date": "2026-12-05",
+   "n": 17,
+   "utc": "2026-12-05T23:47:36Z",
+   "why": "Game-day watch: CAR goalie: Brandon Bussi (Likely) -> Brandon Bussi (Confirmed), reported by Ryan Henkel; NYR lineup changed on Daily Faceoff (Vince Mercogliano); WPG goalie: Stuart Skinner (no report) -> Nico Daws (Confirmed), reported by Hannah Kirkell; VGK goalie: Carter Hart (no report) -> Ca...",
+   "changes": [
+    "Injury list: added Brett Pesce (NJD, DTD)",
+    "Injury list: added Nic Dowd (VGK, OUT)",
+    "Injury list: removed Conor Garland (CBJ)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Gavin Brindley (COL)",
+    "Injury list: removed Gabriel Perreault (NYR)",
+    "Injury list: 5 more changes"
    ]
   }
  ]
