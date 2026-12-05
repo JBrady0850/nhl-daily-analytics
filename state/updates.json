@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.17",
-   "date": "2026-12-01",
-   "n": 17,
-   "utc": "2026-12-01T23:32:46Z",
-   "why": "Game-day watch: SJS lineup changed on Daily Faceoff (Sheng Peng)",
-   "changes": [
-    "Injury list: removed Gavin Brindley (COL)",
-    "Injury list: removed Mark Stone (VGK)",
-    "Injury list: removed Noah Hanifin (VGK)"
-   ]
-  },
-  {
    "id": "2026-12-01.18",
    "date": "2026-12-01",
    "n": 18,
@@ -974,6 +962,19 @@
     "Injury list: removed Jared McCann (SEA)",
     "Injury list: removed Torey Krug (STL)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-05.14",
+   "date": "2026-12-05",
+   "n": 14,
+   "utc": "2026-12-05T22:16:18Z",
+   "why": "Game-day watch: COL goalie: Scott Wedgewood (no report) -> Scott Wedgewood (Confirmed), reported by Corey Masisak",
+   "changes": [
+    "COL goalie: Scott Wedgewood (projected) to Scott Wedgewood (confirmed)",
+    "Injury list: added Mackenzie Blackwood (COL, OUT)",
+    "Injury list: removed Martin Necas (COL)",
+    "Lines changed: COL"
    ]
   }
  ]
