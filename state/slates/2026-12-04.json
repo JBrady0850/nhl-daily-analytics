@@ -3,22 +3,22 @@
  "games": [
   {
    "matchup": "CHI @ STL",
-   "home_win_prob": 0.6713,
+   "home_win_prob": 0.6641,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7115,
-    "away_prob": 0.2885,
+    "home_prob": 0.7121,
+    "away_prob": 0.2879,
     "books": 6
    },
-   "model_home_win_prob": 0.631,
+   "model_home_win_prob": 0.6161,
    "home_pillars": {
     "p1_form": -11.777,
-    "p2_absence": -1.559,
+    "p2_absence": -3.995,
     "p3_motivation": 0.0,
     "p4_gvi": 0.466,
     "p5_friction": 2.841,
-    "adj_raa": 39.97
+    "adj_raa": 37.535
    },
    "away_pillars": {
     "p1_form": -20.0,
@@ -63,8 +63,8 @@
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6403,
-    "away_prob": 0.3597,
+    "home_prob": 0.6401,
+    "away_prob": 0.3599,
     "books": 6
    },
    "model_home_win_prob": 0.5896,
