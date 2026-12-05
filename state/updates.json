@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.7",
-   "date": "2026-12-01",
-   "n": 7,
-   "utc": "2026-12-01T17:31:00Z",
-   "why": "Game-day watch: COL goalie: Mackenzie Blackwood (no report) -> Mackenzie Blackwood (Confirmed), reported by Corey Masisak",
-   "changes": [
-    "COL goalie: Mackenzie Blackwood (projected) to Mackenzie Blackwood (confirmed)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Warren Foegele (OTT, IR)",
-    "Injury list: added William Eklund (OTT, IR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: 10 more changes"
-   ]
-  },
-  {
    "id": "2026-12-01.8",
    "date": "2026-12-01",
    "n": 8,
@@ -970,6 +953,24 @@
     "Injury list: Andrei Svechnikov (CAR) DTD to OUT",
     "Injury list: Zach Hyman (EDM) OUT to IR",
     "Injury list: Brandon Hagel (TBL) DTD to IR"
+   ]
+  },
+  {
+   "id": "2026-12-05.4",
+   "date": "2026-12-05",
+   "n": 4,
+   "utc": "2026-12-05T17:01:27Z",
+   "why": "Game-day watch: TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Confirmed), reported by Cory Lavalette",
+   "changes": [
+    "TOR goalie: Anthony Stolarz (projected) to Anthony Stolarz (confirmed)",
+    "Injury list: removed Roger McQueen (ANA)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Nick Robertson (PIT)",
+    "Injury list: removed Jared McCann (SEA)",
+    "Injury list: 14 more changes",
+    "Lines changed: TBL"
    ]
   }
  ]
