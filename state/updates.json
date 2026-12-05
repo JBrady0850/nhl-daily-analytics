@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.4",
-   "date": "2026-12-01",
-   "n": 4,
-   "utc": "2026-12-01T16:31:44Z",
-   "why": "Game-day watch: WSH goalie: Logan Thompson (Likely) -> Logan Thompson (Confirmed), reported by Tom Gulitti; BOS goalie: Jeremy Swayman (no report) -> Jeremy Swayman (Confirmed), reported by Andrew Fantucchio",
-   "changes": [
-    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
-    "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Warren Foegele (OTT)",
-    "Injury list: removed William Eklund (OTT)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: 14 more changes"
-   ]
-  },
-  {
    "id": "2026-12-01.5",
    "date": "2026-12-01",
    "n": 5,
@@ -957,6 +939,27 @@
     "Injury list: removed Oliver Bjorkstrand (NYR)",
     "Injury list: 14 more changes",
     "Lines changed: BUF, DET, NYR"
+   ]
+  },
+  {
+   "id": "2026-12-05.1",
+   "date": "2026-12-05",
+   "n": 1,
+   "utc": "2026-12-05T15:01:26Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Sat, Dec 5: 12 games",
+    "New Game Score (latest finished game): ANA, BUF, CHI, SEA, STL, VAN",
+    "Game Score rescored with newer inputs: NYI, SJS",
+    "Season record: 4 more games settled (463 in all)",
+    "Model learning cycle 42 run",
+    "Injury list: added Conor Garland (CBJ, IR)",
+    "Injury list: added Mathieu Olivier (CBJ, OUT)",
+    "Injury list: added Kevin Korchinski (CHI, OUT)",
+    "Injury list: added Josh Manson (COL, IR)",
+    "Injury list: added Gavin Brindley (COL, DTD)",
+    "Injury list: added Matt Duchene (DAL, IR)",
+    "2 more changes"
    ]
   }
  ]

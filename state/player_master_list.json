@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-05",
-"count": 804,
+"count": 803,
 "players": [
 {
 "team": "ANA",
@@ -4418,14 +4418,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 89
-},
-{
-"team": "SEA",
-"name": "Jake O'Brien",
-"player_id": "8485383",
-"position": "C",
-"role": "skater",
-"jersey": 44
 },
 {
 "team": "SEA",
