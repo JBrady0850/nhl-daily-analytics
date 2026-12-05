@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-05",
-"count": 803,
+"count": 805,
 "players": [
 {
 "team": "ANA",
@@ -1517,6 +1517,14 @@
 },
 {
 "team": "COL",
+"name": "Ilya Nabokov",
+"player_id": "8484996",
+"position": "G",
+"role": "goalie",
+"jersey": 30
+},
+{
+"team": "COL",
 "name": "Mackenzie Blackwood",
 "player_id": "8478406",
 "position": "G",
@@ -1850,6 +1858,14 @@
 "position": "C",
 "role": "skater",
 "jersey": 27
+},
+{
+"team": "DET",
+"name": "Nate Danielson",
+"player_id": "8484160",
+"position": "C",
+"role": "skater",
+"jersey": 29
 },
 {
 "team": "DET",
@@ -3269,14 +3285,6 @@
 },
 {
 "team": "NSH",
-"name": "Ilya Lyubushkin",
-"player_id": "8480950",
-"position": "D",
-"role": "skater",
-"jersey": 46
-},
-{
-"team": "NSH",
 "name": "Jayden Struble",
 "player_id": "8481593",
 "position": "D",
@@ -3346,6 +3354,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 49
+},
+{
+"team": "NSH",
+"name": "Nino Niederreiter",
+"player_id": "8475799",
+"position": "R",
+"role": "skater",
+"jersey": 22
 },
 {
 "team": "NYI",
@@ -6133,6 +6149,14 @@
 },
 {
 "team": "WPG",
+"name": "Ilya Lyubushkin",
+"player_id": "8480950",
+"position": "D",
+"role": "skater",
+"jersey": null
+},
+{
+"team": "WPG",
 "name": "Josh Morrissey",
 "player_id": "8477504",
 "position": "D",
@@ -6210,14 +6234,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 27
-},
-{
-"team": "WPG",
-"name": "Nino Niederreiter",
-"player_id": "8475799",
-"position": "R",
-"role": "skater",
-"jersey": 62
 },
 {
 "team": "WSH",

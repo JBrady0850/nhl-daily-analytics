@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.5",
-   "date": "2026-12-01",
-   "n": 5,
-   "utc": "2026-12-01T16:46:23Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Kevin Lankinen (Likely), reported by Thomas Drance",
-   "changes": [
-    "VAN goalie: Leevi Meril\u00e4inen (projected) to Kevin Lankinen (projected)",
-    "Lines changed: NYI"
-   ]
-  },
-  {
    "id": "2026-12-01.6",
    "date": "2026-12-01",
    "n": 6,
@@ -960,6 +949,24 @@
     "Injury list: added Gavin Brindley (COL, DTD)",
     "Injury list: added Matt Duchene (DAL, IR)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-05.2",
+   "date": "2026-12-05",
+   "n": 2,
+   "utc": "2026-12-05T15:46:05Z",
+   "why": "Game-day watch: CAR goalie: Brandon Bussi (no report) -> Brandon Bussi (Likely), reported by Cory Lavalette; FLA goalie: Jacob Markstrom (no report) -> Akira Schmid (Confirmed), reported by Doug Plagens",
+   "changes": [
+    "FLA goalie: Jacob Markstrom (projected) to Akira Schmid (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 15 more changes",
+    "Lines changed: OTT"
    ]
   }
  ]
