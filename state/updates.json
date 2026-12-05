@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.18",
-   "date": "2026-12-01",
-   "n": 18,
-   "utc": "2026-12-02T00:01:32Z",
-   "why": "Game-day watch: SJS lineup changed on Daily Faceoff (Sheng Peng)",
-   "changes": [
-    "Injury list: added Gavin Brindley (COL, DTD)",
-    "Injury list: added Zeev Buium (VAN, OUT)",
-    "Injury list: added Elias Nils Pettersson (VAN, DTD)",
-    "Injury list: added Mark Stone (VGK, DTD)",
-    "Injury list: added Noah Hanifin (VGK, OUT)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: 18 more changes",
-    "Lines changed: CGY, FLA, SJS, VAN, WSH"
-   ]
-  },
-  {
    "id": "2026-12-01.19",
    "date": "2026-12-01",
    "n": 19,
@@ -975,6 +958,22 @@
     "Injury list: added Mackenzie Blackwood (COL, OUT)",
     "Injury list: removed Martin Necas (COL)",
     "Lines changed: COL"
+   ]
+  },
+  {
+   "id": "2026-12-05.15",
+   "date": "2026-12-05",
+   "n": 15,
+   "utc": "2026-12-05T22:46:05Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Dan Vladar (PHI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: 15 more changes"
    ]
   }
  ]

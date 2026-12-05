@@ -143,12 +143,12 @@
   },
   {
    "matchup": "COL @ NYR",
-   "home_win_prob": 0.4403,
+   "home_win_prob": 0.4394,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4166,
-    "away_prob": 0.5834,
+    "home_prob": 0.4147,
+    "away_prob": 0.5853,
     "books": 6
    },
    "model_home_win_prob": 0.464,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "WPG @ VGK",
-   "home_win_prob": 0.5526,
+   "home_win_prob": 0.5527,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5937,
-    "away_prob": 0.4063,
+    "home_prob": 0.5939,
+    "away_prob": 0.4061,
     "books": 6
    },
    "model_home_win_prob": 0.5115,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "TBL @ OTT",
-   "home_win_prob": 0.5187,
+   "home_win_prob": 0.5213,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.585,
-    "away_prob": 0.415,
+    "home_prob": 0.5903,
+    "away_prob": 0.4097,
     "books": 6
    },
    "model_home_win_prob": 0.4524,
