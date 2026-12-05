@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.11",
-   "date": "2026-12-01",
-   "n": 11,
-   "utc": "2026-12-01T19:01:39Z",
-   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng; ANA goalie: Lukas Dostal (no report) -> Laurent Brossoit (Confirmed), reported by Derek Lee; LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
-   "changes": [
-    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
-    "ANA goalie: Lukas Dostal (projected) to Laurent Brossoit (confirmed)",
-    "Injury list: added Roger McQueen (ANA, DTD)",
-    "Injury list: added Gavin Brindley (COL, DTD)",
-    "Injury list: added Mark Stone (VGK, DTD)",
-    "Injury list: added Noah Hanifin (VGK, OUT)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: 15 more changes",
-    "Lines changed: ANA, COL"
-   ]
-  },
-  {
    "id": "2026-12-01.12",
    "date": "2026-12-01",
    "n": 12,
@@ -970,6 +951,20 @@
     "Injury list: added Nicholas Robertson (PIT, IR)",
     "Injury list: 22 more changes",
     "Lines changed: CBJ, CGY, DET, MTL, PHI, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-05.8",
+   "date": "2026-12-05",
+   "n": 8,
+   "utc": "2026-12-05T18:31:35Z",
+   "why": "Game-day watch: NJD lineup changed on Daily Faceoff (Amanda Stein); PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Pens Inside Scoop",
+   "changes": [
+    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)",
+    "Injury list: William Wallinder (DET) DTD to OUT",
+    "Injury list: Zack Bolduc (MTL) DTD to OUT",
+    "Injury list: Pavel Dorofeyev (NYR) DTD to IR",
+    "Lines changed: DET, NJD"
    ]
   }
  ]
