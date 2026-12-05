@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.2",
-   "date": "2026-12-01",
-   "n": 2,
-   "utc": "2026-12-01T15:31:41Z",
-   "why": "Game-day watch: VAN goalie: nothing saved -> Leevi Merilainen (no report); WSH goalie: nothing saved -> Logan Thompson (no report); SJS goalie: nothing saved -> Yaroslav Askarov (no report); NJD goalie: nothing saved -> Connor Hellebuyck (no report); FLA goalie: nothing saved -> Jacob Markstrom (...",
-   "changes": [
-    "VAN goalie: Leevi Meril\u00e4inen (rotation guess) to Leevi Meril\u00e4inen (projected)",
-    "WSH goalie: Clay Stevenson (rotation guess) to Logan Thompson (projected)",
-    "SJS goalie: Alex Nedeljkovic (rotation guess) to Yaroslav Askarov (projected)",
-    "NJD goalie: Connor Hellebuyck (rotation guess) to Connor Hellebuyck (projected)",
-    "BUF goalie: Alex Lyon (rotation guess) to Colten Ellis (projected)",
-    "EDM goalie: Devon Levi (rotation guess) to Devon Levi (confirmed)",
-    "CGY goalie: Dustin Wolf (rotation guess) to Dustin Wolf (projected)",
-    "DET goalie: John Gibson (rotation guess) to Daniil Tarasov (confirmed)",
-    "DAL goalie: Jake Oettinger (rotation guess) to Jake Oettinger (projected)",
-    "SEA goalie: Joey Daccord (rotation guess) to Joey Daccord (projected)",
-    "COL goalie: Scott Wedgewood (rotation guess) to Mackenzie Blackwood (projected)",
-    "16 more changes"
-   ]
-  },
-  {
    "id": "2026-12-01.3",
    "date": "2026-12-01",
    "n": 3,
@@ -956,6 +935,25 @@
     "Injury list: removed Chris Kreider (MTL)",
     "Injury list: 14 more changes",
     "Lines changed: NYI, STL"
+   ]
+  },
+  {
+   "id": "2026-12-04.10",
+   "date": "2026-12-04",
+   "n": 10,
+   "utc": "2026-12-05T01:45:58Z",
+   "why": "Game-day watch: BUF goalie: Colten Ellis (Likely) -> Colten Ellis (Confirmed), reported by Mike Harrington; VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Jeff Paterson",
+   "changes": [
+    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
+    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
+    "Injury list: added Josh Manson (COL, LTIR)",
+    "Injury list: added Matt Duchene (DAL, LTIR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: 13 more changes",
+    "Lines changed: CHI"
    ]
   }
  ]
