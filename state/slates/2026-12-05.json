@@ -31,12 +31,12 @@
   },
   {
    "matchup": "TOR @ CAR",
-   "home_win_prob": 0.6925,
+   "home_win_prob": 0.6924,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.7091,
-    "away_prob": 0.2909,
+    "home_prob": 0.7088,
+    "away_prob": 0.2912,
     "books": 6
    },
    "model_home_win_prob": 0.676,
@@ -114,6 +114,34 @@
    }
   },
   {
+   "matchup": "WSH @ CGY",
+   "home_win_prob": 0.4312,
+   "tier": "MODERATE",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.4079,
+    "away_prob": 0.5921,
+    "books": 6
+   },
+   "model_home_win_prob": 0.4544,
+   "home_pillars": {
+    "p1_form": -4.974,
+    "p2_absence": -2.759,
+    "p3_motivation": 0.033,
+    "p4_gvi": 0.881,
+    "p5_friction": 0.0,
+    "adj_raa": 43.182
+   },
+   "away_pillars": {
+    "p1_form": 6.645,
+    "p2_absence": -5.077,
+    "p3_motivation": 0.0,
+    "p4_gvi": -0.31,
+    "p5_friction": 0.0,
+    "adj_raa": 51.258
+   }
+  },
+  {
    "matchup": "COL @ NYR",
    "home_win_prob": 0.4312,
    "tier": "MODERATE",
@@ -139,34 +167,6 @@
     "p4_gvi": 1.553,
     "p5_friction": 0.0,
     "adj_raa": 57.826
-   }
-  },
-  {
-   "matchup": "WSH @ CGY",
-   "home_win_prob": 0.4314,
-   "tier": "MODERATE",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.4084,
-    "away_prob": 0.5916,
-    "books": 6
-   },
-   "model_home_win_prob": 0.4544,
-   "home_pillars": {
-    "p1_form": -4.974,
-    "p2_absence": -2.759,
-    "p3_motivation": 0.033,
-    "p4_gvi": 0.881,
-    "p5_friction": 0.0,
-    "adj_raa": 43.182
-   },
-   "away_pillars": {
-    "p1_form": 6.645,
-    "p2_absence": -5.077,
-    "p3_motivation": 0.0,
-    "p4_gvi": -0.31,
-    "p5_friction": 0.0,
-    "adj_raa": 51.258
    }
   },
   {
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "TBL @ OTT",
-   "home_win_prob": 0.5164,
+   "home_win_prob": 0.5166,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5803,
-    "away_prob": 0.4197,
+    "home_prob": 0.5808,
+    "away_prob": 0.4192,
     "books": 6
    },
    "model_home_win_prob": 0.4524,

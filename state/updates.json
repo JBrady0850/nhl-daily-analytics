@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.14",
-   "date": "2026-12-01",
-   "n": 14,
-   "utc": "2026-12-01T20:01:31Z",
-   "why": "Game-day watch: MIN goalie: Jesper Wallstedt (no report) -> Jesper Wallstedt (Confirmed), reported by Joe Smith",
-   "changes": [
-    "MIN goalie: Jesper Wallstedt (projected) to Jesper Wallstedt (confirmed)",
-    "Injury list: removed Roope Hintz (DAL)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Warren Foegele (OTT)",
-    "Injury list: 13 more changes",
-    "Lines changed: FLA"
-   ]
-  },
-  {
    "id": "2026-12-01.15",
    "date": "2026-12-01",
    "n": 15,
@@ -971,6 +953,22 @@
     "Injury list: removed Jared McCann (SEA)",
     "Injury list: 14 more changes",
     "Lines changed: LAK, NJD"
+   ]
+  },
+  {
+   "id": "2026-12-05.11",
+   "date": "2026-12-05",
+   "n": 11,
+   "utc": "2026-12-05T19:31:06Z",
+   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Mike Heika",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 13 more changes"
    ]
   }
  ]
