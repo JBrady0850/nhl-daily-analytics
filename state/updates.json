@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.16",
-   "date": "2026-12-01",
-   "n": 16,
-   "utc": "2026-12-01T22:46:17Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Warren Foegele (OTT, IR)",
-    "Injury list: added William Eklund (OTT, IR)",
-    "Injury list: 12 more changes"
-   ]
-  },
-  {
    "id": "2026-12-01.17",
    "date": "2026-12-01",
    "n": 17,
@@ -969,6 +953,27 @@
    "changes": [
     "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
     "Lines changed: DAL, NJD"
+   ]
+  },
+  {
+   "id": "2026-12-05.13",
+   "date": "2026-12-05",
+   "n": 13,
+   "utc": "2026-12-05T21:52:22Z",
+   "why": "Game-day watch: NYR goalie: Dylan Garand (no report) -> Joonas Korpisalo (Confirmed), reported by Mollie Walker",
+   "changes": [
+    "Final: CBJ 2, NSH 1, the pick lost",
+    "NYR goalie: Dylan Garand (projected) to Joonas Korpisalo (confirmed)",
+    "Final: DET 3, BOS 6, the pick won",
+    "Final: FLA 2, MTL 4, the pick lost",
+    "New Game Score (latest finished game): BOS, CBJ, DET, FLA, MTL, NSH",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Nick Robertson (PIT)",
+    "Injury list: removed Jared McCann (SEA)",
+    "Injury list: removed Torey Krug (STL)",
+    "2 more changes"
    ]
   }
  ]
