@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.12",
-   "date": "2026-12-01",
-   "n": 12,
-   "utc": "2026-12-01T19:31:37Z",
-   "why": "Game-day watch: VGK goalie: Adin Hill (no report) -> Carter Hart (Confirmed), reported by Hannah Kirkell",
-   "changes": [
-    "VGK goalie: Adin Hill (projected) to Carter Hart (confirmed)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: Roger McQueen (ANA) DTD to OUT",
-    "Lines changed: DAL"
-   ]
-  },
-  {
    "id": "2026-12-01.13",
    "date": "2026-12-01",
    "n": 13,
@@ -965,6 +951,24 @@
     "Injury list: Zack Bolduc (MTL) DTD to OUT",
     "Injury list: Pavel Dorofeyev (NYR) DTD to IR",
     "Lines changed: DET, NJD"
+   ]
+  },
+  {
+   "id": "2026-12-05.9",
+   "date": "2026-12-05",
+   "n": 9,
+   "utc": "2026-12-05T18:46:07Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by Brooks Bratten; NSH lineup changed on Daily Faceoff (Brooks Bratten); WSH goalie: Logan Thompson (no report) -> Logan Thompson (Confirmed), reported by Sammi Silber",
+   "changes": [
+    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
+    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 13 more changes"
    ]
   }
  ]
