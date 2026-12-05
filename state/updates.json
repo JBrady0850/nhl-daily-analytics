@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.19",
-   "date": "2026-12-01",
-   "n": 19,
-   "utc": "2026-12-02T00:46:42Z",
-   "why": "Game-day watch: BUF goalie: Colten Ellis (Likely) -> Colten Ellis (Confirmed), reported by Mike Harrington; BUF lineup changed on Daily Faceoff (Paul Hamilton); EDM lineup changed on Daily Faceoff (Bob Stauffer)",
-   "changes": [
-    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
-    "Injury list: removed Colton Dach (EDM)",
-    "Injury list: removed Jacob Trouba (SJS)",
-    "Lines changed: BUF, EDM, SJS"
-   ]
-  },
-  {
    "id": "2026-12-01.20",
    "date": "2026-12-01",
    "n": 20,
@@ -974,6 +961,19 @@
     "Injury list: added Nick Robertson (PIT, IR)",
     "Injury list: added Jared McCann (SEA, IR)",
     "Injury list: 15 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-05.16",
+   "date": "2026-12-05",
+   "n": 16,
+   "utc": "2026-12-05T23:16:09Z",
+   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Confirmed), reported by Chaase Beardsley",
+   "changes": [
+    "Final: WSH 10, CGY 3, the pick won",
+    "Final: NJD 7, PIT 4, the pick won",
+    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
+    "New Game Score (latest finished game): CGY, NJD, PIT, WSH"
    ]
   }
  ]
