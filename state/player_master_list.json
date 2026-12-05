@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-05",
-"count": 805,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -2181,6 +2181,14 @@
 },
 {
 "team": "EDM",
+"name": "Viljami Marjala",
+"player_id": "8482759",
+"position": "L",
+"role": "skater",
+"jersey": 57
+},
+{
+"team": "EDM",
 "name": "Zach Hyman",
 "player_id": "8475786",
 "position": "L",
@@ -3361,7 +3369,7 @@
 "player_id": "8475799",
 "position": "R",
 "role": "skater",
-"jersey": 22
+"jersey": 28
 },
 {
 "team": "NYI",
@@ -5154,6 +5162,22 @@
 "position": "L",
 "role": "skater",
 "jersey": 38
+},
+{
+"team": "TBL",
+"name": "Dylan Duke",
+"player_id": "8482663",
+"position": "L",
+"role": "skater",
+"jersey": 53
+},
+{
+"team": "TBL",
+"name": "Jakob Pelletier",
+"player_id": "8481592",
+"position": "L",
+"role": "skater",
+"jersey": 22
 },
 {
 "team": "TBL",

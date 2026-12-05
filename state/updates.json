@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.6",
-   "date": "2026-12-01",
-   "n": 6,
-   "utc": "2026-12-01T17:01:19Z",
-   "why": "Game-day watch: CGY goalie: Dustin Wolf (no report) -> Devin Cooley (Confirmed), reported by Derek Wills",
-   "changes": [
-    "CGY goalie: Dustin Wolf (projected) to Devin Cooley (confirmed)",
-    "Injury list: added Mason Appleton (DET, DTD)",
-    "Lines changed: DET, WSH"
-   ]
-  },
-  {
    "id": "2026-12-01.7",
    "date": "2026-12-01",
    "n": 7,
@@ -967,6 +955,21 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 15 more changes",
     "Lines changed: OTT"
+   ]
+  },
+  {
+   "id": "2026-12-05.3",
+   "date": "2026-12-05",
+   "n": 3,
+   "utc": "2026-12-05T16:46:15Z",
+   "why": "Game-day watch: OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Confirmed), reported by Bruce Garrioch",
+   "changes": [
+    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
+    "TBL @ OTT pick: TBL 50.5% to OTT 50.3%",
+    "Injury list: Nikolaj Ehlers (CAR) DTD to OUT",
+    "Injury list: Andrei Svechnikov (CAR) DTD to OUT",
+    "Injury list: Zach Hyman (EDM) OUT to IR",
+    "Injury list: Brandon Hagel (TBL) DTD to IR"
    ]
   }
  ]
