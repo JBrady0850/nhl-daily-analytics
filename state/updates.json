@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-01.15",
-   "date": "2026-12-01",
-   "n": 15,
-   "utc": "2026-12-01T22:31:57Z",
-   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Doug Plagens",
-   "changes": [
-    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
-    "Lines changed: SEA"
-   ]
-  },
-  {
    "id": "2026-12-01.16",
    "date": "2026-12-01",
    "n": 16,
@@ -969,6 +958,17 @@
     "Injury list: added Jared McCann (SEA, IR)",
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 13 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-05.12",
+   "date": "2026-12-05",
+   "n": 12,
+   "utc": "2026-12-05T19:45:59Z",
+   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Mike Heika; NJD lineup changed on Daily Faceoff (Amanda Stein)",
+   "changes": [
+    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
+    "Lines changed: DAL, NJD"
    ]
   }
  ]

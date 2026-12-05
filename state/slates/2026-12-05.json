@@ -255,12 +255,12 @@
   },
   {
    "matchup": "UTA @ LAK",
-   "home_win_prob": 0.5131,
+   "home_win_prob": 0.513,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5108,
-    "away_prob": 0.4892,
+    "home_prob": 0.5104,
+    "away_prob": 0.4896,
     "books": 5
    },
    "model_home_win_prob": 0.5155,
@@ -311,12 +311,12 @@
   },
   {
    "matchup": "NJD @ PIT",
-   "home_win_prob": 0.4908,
+   "home_win_prob": 0.4912,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.457,
-    "away_prob": 0.543,
+    "home_prob": 0.4579,
+    "away_prob": 0.5421,
     "books": 6
    },
    "model_home_win_prob": 0.5245,
