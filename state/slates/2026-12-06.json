@@ -143,7 +143,7 @@
   },
   {
    "matchup": "OTT @ MTL",
-   "home_win_prob": 0.5177,
+   "home_win_prob": 0.5151,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
@@ -151,7 +151,7 @@
     "away_prob": 0.4804,
     "books": 6
    },
-   "model_home_win_prob": 0.5159,
+   "model_home_win_prob": 0.5105,
    "home_pillars": {
     "p1_form": 3.168,
     "p2_absence": -6.057,
@@ -162,11 +162,11 @@
    },
    "away_pillars": {
     "p1_form": -2.907,
-    "p2_absence": -2.222,
+    "p2_absence": -1.394,
     "p3_motivation": 0.147,
     "p4_gvi": -4.405,
     "p5_friction": 0.0,
-    "adj_raa": 40.612
+    "adj_raa": 41.44
    }
   }
  ]
