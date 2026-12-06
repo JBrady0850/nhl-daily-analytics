@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-02.2",
-   "date": "2026-12-02",
-   "n": 2,
-   "utc": "2026-12-02T16:21:06Z",
-   "why": "Game-day watch: MTL goalie: Jacob Fowler (no report) -> Jacob Fowler (Confirmed), reported by Renaud Lavoie",
-   "changes": [
-    "MTL goalie: Jacob Fowler (projected) to Jacob Fowler (confirmed)",
-    "Game Score rescored with newer inputs: ANA, BOS, BUF, CGY, COL, DAL, DET, EDM, FLA, LAK, MIN, NJD, NYI, SEA, SJS, VAN, VGK, WSH",
-    "Injury list: removed Denton Mateychuk (CBJ)",
-    "Injury list: Victor Hedman (TBL) OUT to IR",
-    "Lines changed: ANA, CAR, COL, MIN"
-   ]
-  },
-  {
    "id": "2026-12-02.3",
    "date": "2026-12-02",
    "n": 3,
@@ -973,6 +959,27 @@
     "Injury list: added Jake DeBrusk (VAN, DTD)",
     "Injury list: removed Matt Grzelcyk (BUF)",
     "3 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-06.1",
+   "date": "2026-12-06",
+   "n": 1,
+   "utc": "2026-12-06T15:01:15Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Sun, Dec 6: 6 games",
+    "New Game Score (latest finished game): CAR, DAL, LAK, MIN, PHI, TOR, UTA, VAN",
+    "Game Score rescored with newer inputs: COL, NYR, OTT, TBL, VGK, WPG",
+    "Season record: 12 more games settled (475 in all)",
+    "Model learning cycle 43 run",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Nino Niederreiter (NSH, DTD)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: added Dillon Dube (STL, IR)",
+    "Injury list: added Tyler Tucker (STL, IR)",
+    "2 more changes"
    ]
   }
  ]
