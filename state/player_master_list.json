@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-06",
-"count": 806,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -1917,6 +1917,14 @@
 },
 {
 "team": "DET",
+"name": "Simon Edvinsson",
+"player_id": "8482762",
+"position": "D",
+"role": "skater",
+"jersey": 77
+},
+{
+"team": "DET",
 "name": "William Wallinder",
 "player_id": "8482171",
 "position": "D",
@@ -3810,6 +3818,14 @@
 "position": "R",
 "role": "skater",
 "jersey": 14
+},
+{
+"team": "NYR",
+"name": "Vladimir Tarasenko",
+"player_id": "8475765",
+"position": "R",
+"role": "skater",
+"jersey": 91
 },
 {
 "team": "OTT",

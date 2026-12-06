@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.2",
-   "date": "2026-12-03",
-   "n": 2,
-   "utc": "2026-12-03T15:31:33Z",
-   "why": "Game-day watch: CBJ goalie: nothing saved -> Cam Talbot (no report); CAR goalie: nothing saved -> Pyotr Kochetkov (no report); CHI goalie: nothing saved -> Spencer Knight (no report); NSH goalie: nothing saved -> Juuse Saros (no report); DAL goalie: nothing saved -> Jake Oettinger (no report); SE...",
-   "changes": [
-    "CBJ goalie: Cam Talbot (rotation guess) to Cam Talbot (projected)",
-    "CAR goalie: Brandon Bussi (rotation guess) to Pyotr Kochetkov (projected)",
-    "CBJ @ CAR: CAR win chance 70.7% to 68.5%",
-    "CHI goalie: Drew Commesso (rotation guess) to Spencer Knight (projected)",
-    "NSH goalie: Juuse Saros (rotation guess) to Juuse Saros (projected)",
-    "DAL goalie: Jake Oettinger (rotation guess) to Jake Oettinger (projected)",
-    "SEA goalie: Joey Daccord (rotation guess) to Joey Daccord (projected)",
-    "UTA goalie: Sebastian Cossa (rotation guess) to Sebastian Cossa (projected)",
-    "VGK goalie: Carter Hart (rotation guess) to Adin Hill (projected)",
-    "SJS goalie: Yaroslav Askarov (rotation guess) to Yaroslav Askarov (projected)",
-    "NYR goalie: Joonas Korpisalo (rotation guess) to Dylan Garand (projected)",
-    "22 more changes"
-   ]
-  },
-  {
    "id": "2026-12-03.3",
    "date": "2026-12-03",
    "n": 3,
@@ -988,6 +967,24 @@
     "Injury list: added Anthony Mantha (NJD, LTIR)",
     "Injury list: added Alexander Romanov (NYI, IR)",
     "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: 11 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-06.11",
+   "date": "2026-12-06",
+   "n": 11,
+   "utc": "2026-12-06T22:46:23Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Final: SJS 2, PIT 3 in overtime, the pick won",
+    "New Game Score (latest finished game): PIT, SJS",
+    "Injury list: removed Josh Manson (COL)",
+    "Injury list: removed Matt Duchene (DAL)",
+    "Injury list: removed Simon Edvinsson (DET)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Anthony Mantha (NJD)",
+    "Injury list: removed Alexander Romanov (NYI)",
     "Injury list: 11 more changes"
    ]
   }
