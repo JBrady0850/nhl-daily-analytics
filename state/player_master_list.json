@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-06",
-"count": 807,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -6162,14 +6162,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 8
-},
-{
-"team": "WPG",
-"name": "Ilya Lyubushkin",
-"player_id": "8480950",
-"position": "D",
-"role": "skater",
-"jersey": null
 },
 {
 "team": "WPG",
