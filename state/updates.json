@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-02.7",
-   "date": "2026-12-02",
-   "n": 7,
-   "utc": "2026-12-02T18:31:27Z",
-   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Likely), reported by Renaud Lavoie",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-12-02.8",
    "date": "2026-12-02",
    "n": 8,
@@ -983,6 +973,17 @@
     "Injury list: added Alexander Romanov (NYI, IR)",
     "Injury list: 12 more changes",
     "Lines changed: EDM, VGK"
+   ]
+  },
+  {
+   "id": "2026-12-06.6",
+   "date": "2026-12-06",
+   "n": 6,
+   "utc": "2026-12-06T18:02:32Z",
+   "why": "Game-day watch: EDM goalie: Devon Levi (Likely) -> Devon Levi (Confirmed), reported by Janson Duench; SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng",
+   "changes": [
+    "Injury list: added Logan Stanley (NYI, DTD)",
+    "Injury list: removed Nicholas Robertson (PIT)"
    ]
   }
  ]
