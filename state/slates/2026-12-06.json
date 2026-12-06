@@ -31,12 +31,12 @@
   },
   {
    "matchup": "BUF @ SEA",
-   "home_win_prob": 0.4139,
+   "home_win_prob": 0.4105,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4077,
-    "away_prob": 0.5923,
+    "home_prob": 0.4009,
+    "away_prob": 0.5991,
     "books": 6
    },
    "model_home_win_prob": 0.4201,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "WPG @ ANA",
-   "home_win_prob": 0.5439,
+   "home_win_prob": 0.5436,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5735,
-    "away_prob": 0.4265,
+    "home_prob": 0.573,
+    "away_prob": 0.427,
     "books": 6
    },
    "model_home_win_prob": 0.5143,

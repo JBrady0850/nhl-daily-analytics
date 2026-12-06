@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-02.4",
-   "date": "2026-12-02",
-   "n": 4,
-   "utc": "2026-12-02T17:10:39Z",
-   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Likely), reported by Lou Korac",
-   "changes": [
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: added Anthony Cirelli (TBL, DTD)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Josh Manson (COL)",
-    "Injury list: removed Matt Duchene (DAL)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: 18 more changes",
-    "Lines changed: MTL"
-   ]
-  },
-  {
    "id": "2026-12-02.5",
    "date": "2026-12-02",
    "n": 5,
@@ -977,6 +960,23 @@
    "changes": [
     "Injury list: removed Jakub Dvorak (LAK)",
     "Lines changed: NYR"
+   ]
+  },
+  {
+   "id": "2026-12-06.3",
+   "date": "2026-12-06",
+   "n": 3,
+   "utc": "2026-12-06T16:01:09Z",
+   "why": "Game-day watch: OTT goalie: Samuel Ersson (no report) -> Samuel Ersson (Likely), reported by Bruce Garrioch",
+   "changes": [
+    "Injury list: added Josh Manson (COL, LTIR)",
+    "Injury list: added Matt Duchene (DAL, LTIR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: 10 more changes",
+    "Lines changed: CHI, TBL, UTA"
    ]
   }
  ]
