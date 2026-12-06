@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-02.3",
-   "date": "2026-12-02",
-   "n": 3,
-   "utc": "2026-12-02T17:04:30Z",
-   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Likely), reported by Lou Korac",
-   "changes": [
-    "Injury list: removed Josh Anderson (MTL)",
-    "Injury list: removed Nicholas Robertson (PIT)",
-    "Injury list: Kaiden Guhle (MTL) DTD to OUT",
-    "Injury list: Zack Bolduc (MTL) DTD to OUT",
-    "Lines changed: WSH"
-   ]
-  },
-  {
    "id": "2026-12-02.4",
    "date": "2026-12-02",
    "n": 4,
@@ -980,6 +966,17 @@
     "Injury list: added Dillon Dube (STL, IR)",
     "Injury list: added Tyler Tucker (STL, IR)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-06.2",
+   "date": "2026-12-06",
+   "n": 2,
+   "utc": "2026-12-06T15:31:18Z",
+   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Likely), reported by CHGO Blackhawks",
+   "changes": [
+    "Injury list: removed Jakub Dvorak (LAK)",
+    "Lines changed: NYR"
    ]
   }
  ]
