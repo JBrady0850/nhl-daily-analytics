@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.4",
-   "date": "2026-12-03",
-   "n": 4,
-   "utc": "2026-12-03T16:01:43Z",
-   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Likely), reported by Walt Ruff; NYR goalie: Dylan Garand (no report) -> Dylan Garand (Confirmed), reported by Colin Stephenson; DET goalie: Daniil Tarasov (no report) -> Daniil Tarasov (Likely), reported by Ansar Khan; PH...",
-   "changes": [
-    "SJS goalie: Yaroslav Askarov (projected) to Alex Nedeljkovic (projected)",
-    "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)",
-    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
-    "Injury list: added Conor Garland (CBJ, IR)",
-    "Injury list: added Mathieu Olivier (CBJ, OUT)",
-    "Injury list: added Gavin Brindley (COL, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Noah Hanifin (VGK, OUT)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: 19 more changes"
-   ]
-  },
-  {
    "id": "2026-12-03.5",
    "date": "2026-12-03",
    "n": 5,
@@ -988,6 +969,22 @@
     "Injury list: added Alexander Romanov (NYI, IR)",
     "Injury list: added Oliver Bjorkstrand (NYR, IR)",
     "Injury list: 11 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-06.13",
+   "date": "2026-12-06",
+   "n": 13,
+   "utc": "2026-12-06T23:45:59Z",
+   "why": "Game-day watch: CHI goalie: Spencer Knight (Likely) -> Spencer Knight (Confirmed), reported by Jack Bushman; CHI lineup changed on Daily Faceoff (Mark Lazerus); WPG goalie: Stuart Skinner (no report) -> Stuart Skinner (Confirmed), reported by Ken Wiebe; OTT goalie: Samuel Ersson (Likely) -> Samue...",
+   "changes": [
+    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
+    "WPG goalie: Stuart Skinner (projected) to Stuart Skinner (confirmed)",
+    "OTT goalie: Samuel Ersson (projected) to Samuel Ersson (confirmed)",
+    "Game Score rescored with newer inputs: PIT, SJS",
+    "Injury list: added Ivan Demidov (MTL, OUT)",
+    "Injury list: added Nicholas Robertson (PIT, IR)",
+    "Lines changed: CHI, MTL, OTT"
    ]
   }
  ]
