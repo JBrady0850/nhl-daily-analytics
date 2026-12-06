@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-02.1",
-   "date": "2026-12-02",
-   "n": 1,
-   "utc": "2026-12-02T15:03:52Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Wed, Dec 2: 3 games",
-    "New Game Score (latest finished game): ANA, BOS, BUF, COL, DAL, EDM, LAK, MIN, NJD, SEA, SJS, VGK",
-    "Season record: 9 more games settled (444 in all)",
-    "Model learning cycle 40 run",
-    "Injury list: added Radek Faksa (DAL, OUT)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Jesper Bratt (NJD, OUT)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: 27 more changes",
-    "Lines changed: DET, SJS, TBL"
-   ]
-  },
-  {
    "id": "2026-12-02.2",
    "date": "2026-12-02",
    "n": 2,
@@ -973,6 +952,27 @@
     "Injury list: added Nicholas Robertson (PIT, IR)",
     "Injury list: added Noah Hanifin (VGK, OUT)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-05.19",
+   "date": "2026-12-05",
+   "n": 19,
+   "utc": "2026-12-06T02:46:31Z",
+   "why": "Game-day watch: VAN goalie: Kevin Lankinen (no report) -> Kevin Lankinen (Confirmed), reported by Jeff Paterson; VAN lineup changed on Daily Faceoff (Brendan Batchelor); UTA lineup changed on Daily Faceoff (Utah Mammoth)",
+   "changes": [
+    "VAN goalie: Kevin Lankinen (projected) to Kevin Lankinen (confirmed)",
+    "Final: COL 4, NYR 3 in overtime, the pick won",
+    "Final: WPG 2, VGK 3, the pick won",
+    "Final: TBL 0, OTT 4, the pick won",
+    "New Game Score (latest finished game): COL, NYR, OTT, TBL, VGK, WPG",
+    "Game Score rescored with newer inputs: BOS, CBJ, CGY, DET, FLA, MTL, NJD, NSH, PIT, WSH",
+    "Injury list: added Yakov Trenin (MIN, OUT)",
+    "Injury list: added Warren Foegele (OTT, DTD)",
+    "Injury list: added Emil Lilleberg (TBL, DTD)",
+    "Injury list: added Jake DeBrusk (VAN, DTD)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "3 more changes"
    ]
   }
  ]
