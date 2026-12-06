@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-02.5",
-   "date": "2026-12-02",
-   "n": 5,
-   "utc": "2026-12-02T17:54:01Z",
-   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Likely), reported by Cole Bagley",
-   "changes": [
-    "WPG goalie: Nico Daws (projected) to Stuart Skinner (projected)",
-    "Injury list: added Pavel Buchnevich (STL, DTD)",
-    "Injury list: removed Logan Stankoven (CAR)",
-    "Injury list: removed Brandon Carlo (STL)",
-    "Injury list: removed Jimmy Snuggerud (STL)",
-    "Lines changed: STL, TBL, UTA"
-   ]
-  },
-  {
    "id": "2026-12-02.6",
    "date": "2026-12-02",
    "n": 6,
@@ -977,6 +962,23 @@
     "Injury list: added Oliver Bjorkstrand (NYR, IR)",
     "Injury list: 10 more changes",
     "Lines changed: CHI, TBL, UTA"
+   ]
+  },
+  {
+   "id": "2026-12-06.4",
+   "date": "2026-12-06",
+   "n": 4,
+   "utc": "2026-12-06T16:16:14Z",
+   "why": "Game-day watch: MTL goalie: Jakub Dobes (no report) -> Jakub Dobes (Confirmed), reported by Renaud Lavoie",
+   "changes": [
+    "MTL goalie: Jakub Dobes (projected) to Jakub Dobes (confirmed)",
+    "Injury list: removed Josh Manson (COL)",
+    "Injury list: removed Matt Duchene (DAL)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Anthony Mantha (NJD)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: 10 more changes"
    ]
   }
  ]
