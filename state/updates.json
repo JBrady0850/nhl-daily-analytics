@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.1",
-   "date": "2026-12-03",
-   "n": 1,
-   "utc": "2026-12-03T15:02:38Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Thu, Dec 3: 12 games",
-    "New Game Score (latest finished game): MTL, PIT, STL, TBL, UTA, WPG",
-    "Season record: 3 more games settled (447 in all)",
-    "Injury list: added Connor Dewar (PIT, DTD)",
-    "Injury list: added Sam O'Reilly (TBL, DTD)",
-    "Injury list: removed Logan Cooley (UTA)",
-    "Injury list: Zach Hyman (EDM) DTD to OUT",
-    "Injury list: Kaiden Guhle (MTL) OUT to DTD",
-    "Injury list: Zack Bolduc (MTL) OUT to DTD",
-    "Injury list: 3 more changes"
-   ]
-  },
-  {
    "id": "2026-12-03.2",
    "date": "2026-12-03",
    "n": 2,
@@ -991,6 +972,23 @@
     "Injury list: removed A.J. Greer (ANA)",
     "Injury list: Pavel Buchnevich (STL) DTD to OUT",
     "Lines changed: PIT, SJS"
+   ]
+  },
+  {
+   "id": "2026-12-06.10",
+   "date": "2026-12-06",
+   "n": 10,
+   "utc": "2026-12-06T21:42:46Z",
+   "why": "Game-day watch: NSH goalie: Justus Annunen (no report) -> Justus Annunen (Confirmed), reported by Nashville Predators",
+   "changes": [
+    "NSH goalie: Justus Annunen (projected) to Justus Annunen (confirmed)",
+    "Injury list: added Josh Manson (COL, LTIR)",
+    "Injury list: added Matt Duchene (DAL, LTIR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: 11 more changes"
    ]
   }
  ]
