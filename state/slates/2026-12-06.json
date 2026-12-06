@@ -31,12 +31,12 @@
   },
   {
    "matchup": "BUF @ SEA",
-   "home_win_prob": 0.41,
+   "home_win_prob": 0.4095,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3999,
-    "away_prob": 0.6001,
+    "home_prob": 0.3989,
+    "away_prob": 0.6011,
     "books": 6
    },
    "model_home_win_prob": 0.4201,
@@ -55,6 +55,34 @@
     "p4_gvi": 0.93,
     "p5_friction": 0.0,
     "adj_raa": 39.322
+   }
+  },
+  {
+   "matchup": "NSH @ STL",
+   "home_win_prob": 0.5461,
+   "tier": "MODERATE",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.5918,
+    "away_prob": 0.4082,
+    "books": 6
+   },
+   "model_home_win_prob": 0.5005,
+   "home_pillars": {
+    "p1_form": -6.779,
+    "p2_absence": -4.897,
+    "p3_motivation": 0.0,
+    "p4_gvi": 1.883,
+    "p5_friction": 2.841,
+    "adj_raa": 43.047
+   },
+   "away_pillars": {
+    "p1_form": -3.485,
+    "p2_absence": -0.851,
+    "p3_motivation": 0.0,
+    "p4_gvi": 1.218,
+    "p5_friction": -2.841,
+    "adj_raa": 44.04
    }
   },
   {
@@ -86,41 +114,13 @@
    }
   },
   {
-   "matchup": "NSH @ STL",
-   "home_win_prob": 0.5427,
-   "tier": "MODERATE",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.585,
-    "away_prob": 0.415,
-    "books": 6
-   },
-   "model_home_win_prob": 0.5005,
-   "home_pillars": {
-    "p1_form": -6.779,
-    "p2_absence": -4.897,
-    "p3_motivation": 0.0,
-    "p4_gvi": 1.883,
-    "p5_friction": 2.841,
-    "adj_raa": 43.047
-   },
-   "away_pillars": {
-    "p1_form": -3.485,
-    "p2_absence": -0.851,
-    "p3_motivation": 0.0,
-    "p4_gvi": 1.218,
-    "p5_friction": -2.841,
-    "adj_raa": 44.04
-   }
-  },
-  {
    "matchup": "SJS @ PIT",
-   "home_win_prob": 0.5411,
+   "home_win_prob": 0.5409,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5553,
-    "away_prob": 0.4447,
+    "home_prob": 0.5549,
+    "away_prob": 0.4451,
     "books": 6
    },
    "model_home_win_prob": 0.5269,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "OTT @ MTL",
-   "home_win_prob": 0.5104,
+   "home_win_prob": 0.5101,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5104,
-    "away_prob": 0.4896,
+    "home_prob": 0.5097,
+    "away_prob": 0.4903,
     "books": 6
    },
    "model_home_win_prob": 0.5105,

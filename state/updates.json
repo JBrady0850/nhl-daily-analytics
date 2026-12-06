@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-02.6",
-   "date": "2026-12-02",
-   "n": 6,
-   "utc": "2026-12-02T18:11:35Z",
-   "why": "Game-day watch: PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Josh Getzoff",
-   "changes": [
-    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)",
-    "Injury list: added Denton Mateychuk (CBJ, OUT)",
-    "Injury list: added William Eklund (OTT, IR)",
-    "Lines changed: CBJ, TOR"
-   ]
-  },
-  {
    "id": "2026-12-02.7",
    "date": "2026-12-02",
    "n": 7,
@@ -979,6 +966,23 @@
     "Injury list: removed Alexander Romanov (NYI)",
     "Injury list: removed Oliver Bjorkstrand (NYR)",
     "Injury list: 10 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-06.5",
+   "date": "2026-12-06",
+   "n": 5,
+   "utc": "2026-12-06T17:16:14Z",
+   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Likely), reported by Bob Stauffer",
+   "changes": [
+    "Injury list: added Ryan Greene (CHI, OUT)",
+    "Injury list: added Josh Manson (COL, LTIR)",
+    "Injury list: added Matt Duchene (DAL, LTIR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: 12 more changes",
+    "Lines changed: EDM, VGK"
    ]
   }
  ]

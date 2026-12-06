@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-06",
-"count": 808,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -6026,14 +6026,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 95
-},
-{
-"team": "VGK",
-"name": "Alexander Holtz",
-"player_id": "8482125",
-"position": "R",
-"role": "skater",
-"jersey": 10
 },
 {
 "team": "VGK",
