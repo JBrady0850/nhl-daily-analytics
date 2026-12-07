@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.14",
-   "date": "2026-12-03",
-   "n": 14,
-   "utc": "2026-12-03T19:31:22Z",
-   "why": "Game-day watch: MIN goalie: Jesper Wallstedt (no report) -> Jesper Wallstedt (Confirmed), reported by Joe Smith",
-   "changes": [
-    "MIN goalie: Jesper Wallstedt (projected) to Jesper Wallstedt (confirmed)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Dillon Dube (STL, IR)",
-    "Injury list: added Tyler Tucker (STL, IR)",
-    "Injury list: 17 more changes",
-    "Lines changed: MIN, SEA, WSH"
-   ]
-  },
-  {
    "id": "2026-12-03.15",
    "date": "2026-12-03",
    "n": 15,
@@ -985,6 +967,26 @@
    "changes": [
     "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
     "Lines changed: DET"
+   ]
+  },
+  {
+   "id": "2026-12-07.9",
+   "date": "2026-12-07",
+   "n": 9,
+   "utc": "2026-12-07T22:16:23Z",
+   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Confirmed), reported by Mike Vogel",
+   "changes": [
+    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
+    "Final: COL 2, NYI 1 in a shootout, the pick won",
+    "New Game Score (latest finished game): COL, NYI",
+    "Injury list: added Matt Duchene (DAL, LTIR)",
+    "Injury list: added Dillon Dube (STL, IR)",
+    "Injury list: added Tyler Tucker (STL, IR)",
+    "Injury list: added Brendan Gallagher (VAN, IR)",
+    "Injury list: removed Adam Fox (NYR)",
+    "Injury list: Brennan Othmann (CGY) DTD to IR",
+    "Injury list: 2 more changes",
+    "Lines changed: NJD, VAN"
    ]
   }
  ]

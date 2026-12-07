@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-07",
-"count": 811,
+"count": 809,
 "players": [
 {
 "team": "ANA",
@@ -26,14 +26,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 13
-},
-{
-"team": "ANA",
-"name": "Roger McQueen",
-"player_id": "8485400",
-"position": "C",
-"role": "skater",
-"jersey": 95
 },
 {
 "team": "ANA",
@@ -93,14 +85,6 @@
 },
 {
 "team": "ANA",
-"name": "Travis Mitchell",
-"player_id": "8484262",
-"position": "D",
-"role": "skater",
-"jersey": 34
-},
-{
-"team": "ANA",
 "name": "Tristan Luneau",
 "player_id": "8483482",
 "position": "D",
@@ -114,14 +98,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 55
-},
-{
-"team": "ANA",
-"name": "Laurent Brossoit",
-"player_id": "8476316",
-"position": "G",
-"role": "goalie",
-"jersey": 31
 },
 {
 "team": "ANA",
@@ -1045,6 +1021,14 @@
 },
 {
 "team": "CGY",
+"name": "Andreas Englund",
+"player_id": "8477971",
+"position": "D",
+"role": "skater",
+"jersey": 8
+},
+{
+"team": "CGY",
 "name": "Brayden Pachal",
 "player_id": "8481167",
 "position": "D",
@@ -1890,14 +1874,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 20
-},
-{
-"team": "DET",
-"name": "Andreas Englund",
-"player_id": "8477971",
-"position": "D",
-"role": "skater",
-"jersey": 24
 },
 {
 "team": "DET",
@@ -5690,6 +5666,14 @@
 "position": "R",
 "role": "skater",
 "jersey": 65
+},
+{
+"team": "VAN",
+"name": "Braeden Cootes",
+"player_id": "8485385",
+"position": "C",
+"role": "skater",
+"jersey": 86
 },
 {
 "team": "VAN",
