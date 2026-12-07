@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.6",
-   "date": "2026-12-03",
-   "n": 6,
-   "utc": "2026-12-03T16:25:29Z",
-   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Dustin Wolf (Confirmed), reported by Pat Steinberg; OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Confirmed), reported by Andrew Wilimek",
-   "changes": [
-    "CGY goalie: Devin Cooley (projected) to Dustin Wolf (confirmed)",
-    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Dillon Dube (STL, IR)",
-    "Injury list: added Tyler Tucker (STL, IR)",
-    "Injury list: 15 more changes"
-   ]
-  },
-  {
    "id": "2026-12-03.7",
    "date": "2026-12-03",
    "n": 7,
@@ -988,6 +970,27 @@
     "SEA goalie: Joey Daccord (projected) to Nikke Kokko (confirmed)",
     "ANA goalie: Lukas Dostal (projected) to Lukas Dostal (confirmed)",
     "Injury list: Zack Bolduc (MTL) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-07.1",
+   "date": "2026-12-07",
+   "n": 1,
+   "utc": "2026-12-07T15:01:21Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Mon, Dec 7: 4 games",
+    "New Game Score (latest finished game): ANA, BUF, CHI, EDM, MTL, NSH, OTT, SEA, STL, WPG",
+    "Season record: 6 more games settled (481 in all)",
+    "Model learning cycle 44 run",
+    "Injury list: added Tim Washe (ANA, DTD)",
+    "Injury list: added Josh Norris (BUF, DTD)",
+    "Injury list: added Conor Garland (CBJ, DTD)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Gavin Brindley (COL, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: 30 more changes",
+    "Lines changed: NYI, SEA"
    ]
   }
  ]
