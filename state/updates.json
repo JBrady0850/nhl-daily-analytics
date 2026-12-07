@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.16",
-   "date": "2026-12-03",
-   "n": 16,
-   "utc": "2026-12-03T20:17:43Z",
-   "why": "Game-day watch: LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
-   "changes": [
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Dillon Dube (STL, IR)",
-    "Injury list: added Tyler Tucker (STL, IR)",
-    "Injury list: 20 more changes"
-   ]
-  },
-  {
    "id": "2026-12-03.17",
    "date": "2026-12-03",
    "n": 17,
@@ -985,6 +969,16 @@
     "Injury list: added Nick Robertson (PIT, IR)",
     "Injury list: 13 more changes",
     "Lines changed: CGY, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-07.11",
+   "date": "2026-12-07",
+   "n": 11,
+   "utc": "2026-12-07T23:46:17Z",
+   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (Likely) -> Andrei Vasilevskiy (Confirmed), reported by Gabby Shirley",
+   "changes": [
+    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)"
    ]
   }
  ]
