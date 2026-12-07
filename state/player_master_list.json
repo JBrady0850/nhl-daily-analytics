@@ -5205,6 +5205,14 @@
 },
 {
 "team": "TBL",
+"name": "Tristan Allard",
+"player_id": "8484310",
+"position": "L",
+"role": "skater",
+"jersey": 13
+},
+{
+"team": "TBL",
 "name": "Ilya Mikheyev",
 "player_id": "8481624",
 "position": "R",
@@ -5242,14 +5250,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 49
-},
-{
-"team": "TOR",
-"name": "Aatu R\u00e4ty",
-"player_id": "8482691",
-"position": "C",
-"role": "skater",
-"jersey": 26
 },
 {
 "team": "TOR",

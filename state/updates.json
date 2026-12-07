@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.7",
-   "date": "2026-12-03",
-   "n": 7,
-   "utc": "2026-12-03T16:30:29Z",
-   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Confirmed), reported by Sheng Peng; DET goalie: Daniil Tarasov (Likely) -> Daniil Tarasov (Confirmed), reported by Ansar Khan",
-   "changes": [
-    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
-    "DET goalie: Daniil Tarasov (projected) to Daniil Tarasov (confirmed)",
-    "Lines changed: CAR"
-   ]
-  },
-  {
    "id": "2026-12-03.8",
    "date": "2026-12-03",
    "n": 8,
@@ -991,6 +979,24 @@
     "Injury list: added Gabriel Perreault (NYR, IR)",
     "Injury list: 30 more changes",
     "Lines changed: NYI, SEA"
+   ]
+  },
+  {
+   "id": "2026-12-07.2",
+   "date": "2026-12-07",
+   "n": 2,
+   "utc": "2026-12-07T15:46:06Z",
+   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Confirmed), reported by Amanda Stein",
+   "changes": [
+    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Matt Duchene (DAL, LTIR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: 16 more changes",
+    "Lines changed: BUF"
    ]
   }
  ]
