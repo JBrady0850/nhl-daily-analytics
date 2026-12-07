@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.11",
-   "date": "2026-12-03",
-   "n": 11,
-   "utc": "2026-12-03T18:01:50Z",
-   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Florida Panthers; BUF goalie: Alex Lyon (no report) -> Ukko-Pekka Luukkonen (Likely), reported by Mike Harrington",
-   "changes": [
-    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
-    "BUF goalie: Alex Lyon (projected) to Ukko-Pekka Luukkonen (projected)",
-    "Injury list: added Mackenzie Blackwood (COL, DTD)",
-    "Injury list: added Fedor Svechkov (COL, OUT)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Nick Robertson (PIT)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: 16 more changes",
-    "Lines changed: CGY, CHI, COL, EDM, NYI"
-   ]
-  },
-  {
    "id": "2026-12-03.12",
    "date": "2026-12-03",
    "n": 12,
@@ -1000,6 +981,16 @@
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: added Ryan Graves (PIT, IR)",
     "Injury list: 19 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-07.6",
+   "date": "2026-12-07",
+   "n": 6,
+   "utc": "2026-12-07T17:32:26Z",
+   "why": "Game-day watch: NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Confirmed), reported by Colin Stephenson",
+   "changes": [
+    "No change to goalies, picks, results, injuries, lines or Game Scores"
    ]
   }
  ]

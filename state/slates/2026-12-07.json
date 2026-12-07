@@ -31,12 +31,12 @@
   },
   {
    "matchup": "COL @ NYI",
-   "home_win_prob": 0.4114,
+   "home_win_prob": 0.4118,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4275,
-    "away_prob": 0.5725,
+    "home_prob": 0.4282,
+    "away_prob": 0.5718,
     "books": 6
    },
    "model_home_win_prob": 0.3954,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "NJD @ NYR",
-   "home_win_prob": 0.4137,
+   "home_win_prob": 0.4135,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4297,
-    "away_prob": 0.5703,
+    "home_prob": 0.4294,
+    "away_prob": 0.5706,
     "books": 6
    },
    "model_home_win_prob": 0.3976,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "CBJ @ TBL",
-   "home_win_prob": 0.5776,
+   "home_win_prob": 0.5775,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5584,
-    "away_prob": 0.4416,
+    "home_prob": 0.5581,
+    "away_prob": 0.4419,
     "books": 6
    },
    "model_home_win_prob": 0.5969,
