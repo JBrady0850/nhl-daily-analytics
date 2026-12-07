@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.15",
-   "date": "2026-12-03",
-   "n": 15,
-   "utc": "2026-12-03T20:01:56Z",
-   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Casey DeSmith (Likely), reported by Robert Tiffin; CHI goalie: Spencer Knight (Likely) -> Spencer Knight (Confirmed), reported by Vinnie Parise; VGK goalie: Adin Hill (no report) -> Adin Hill (Confirmed), reported by Jesse Granger",
-   "changes": [
-    "DAL goalie: Jake Oettinger (projected) to Casey DeSmith (projected)",
-    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
-    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Nick Robertson (PIT)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Dillon Dube (STL)",
-    "Injury list: removed Tyler Tucker (STL)",
-    "Injury list: 16 more changes"
-   ]
-  },
-  {
    "id": "2026-12-03.16",
    "date": "2026-12-03",
    "n": 16,
@@ -987,6 +968,23 @@
     "Injury list: Brennan Othmann (CGY) DTD to IR",
     "Injury list: 2 more changes",
     "Lines changed: NJD, VAN"
+   ]
+  },
+  {
+   "id": "2026-12-07.10",
+   "date": "2026-12-07",
+   "n": 10,
+   "utc": "2026-12-07T22:46:04Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: 13 more changes",
+    "Lines changed: CGY, WSH"
    ]
   }
  ]
