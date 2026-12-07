@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "WSH @ VAN",
-   "home_win_prob": 0.2759,
+   "home_win_prob": 0.2763,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.2848,
-    "away_prob": 0.7152,
+    "home_prob": 0.2857,
+    "away_prob": 0.7143,
     "books": 6
    },
    "model_home_win_prob": 0.2669,
@@ -31,22 +31,22 @@
   },
   {
    "matchup": "COL @ NYI",
-   "home_win_prob": 0.4119,
+   "home_win_prob": 0.4114,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4153,
-    "away_prob": 0.5847,
+    "home_prob": 0.4275,
+    "away_prob": 0.5725,
     "books": 6
    },
-   "model_home_win_prob": 0.4085,
+   "model_home_win_prob": 0.3954,
    "home_pillars": {
     "p1_form": -7.829,
-    "p2_absence": -6.717,
+    "p2_absence": -8.806,
     "p3_motivation": 0.0,
     "p4_gvi": 0.779,
     "p5_friction": 0.555,
-    "adj_raa": 36.788
+    "adj_raa": 34.699
    },
    "away_pillars": {
     "p1_form": 14.088,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "NJD @ NYR",
-   "home_win_prob": 0.4127,
+   "home_win_prob": 0.4137,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4278,
-    "away_prob": 0.5722,
+    "home_prob": 0.4297,
+    "away_prob": 0.5703,
     "books": 6
    },
    "model_home_win_prob": 0.3976,
@@ -87,15 +87,15 @@
   },
   {
    "matchup": "CBJ @ TBL",
-   "home_win_prob": 0.5764,
+   "home_win_prob": 0.5776,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5571,
-    "away_prob": 0.4429,
+    "home_prob": 0.5584,
+    "away_prob": 0.4416,
     "books": 6
    },
-   "model_home_win_prob": 0.5957,
+   "model_home_win_prob": 0.5969,
    "home_pillars": {
     "p1_form": 7.91,
     "p2_absence": -5.0,
@@ -105,12 +105,12 @@
     "adj_raa": 55.053
    },
    "away_pillars": {
-    "p1_form": -5.079,
+    "p1_form": -5.328,
     "p2_absence": -4.463,
     "p3_motivation": 0.0,
-    "p4_gvi": 0.821,
+    "p4_gvi": 0.873,
     "p5_friction": 0.0,
-    "adj_raa": 41.279
+    "adj_raa": 41.082
    }
   }
  ]

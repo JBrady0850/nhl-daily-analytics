@@ -237,6 +237,14 @@
 },
 {
 "team": "BOS",
+"name": "Ivan Ivan",
+"player_id": "8483930",
+"position": "C",
+"role": "skater",
+"jersey": 49
+},
+{
+"team": "BOS",
 "name": "James Hagens",
 "player_id": "8485395",
 "position": "C",
@@ -1281,7 +1289,7 @@
 "player_id": "8482067",
 "position": "D",
 "role": "skater",
-"jersey": null
+"jersey": 15
 },
 {
 "team": "CHI",
@@ -4893,19 +4901,19 @@
 },
 {
 "team": "STL",
-"name": "Adam Jiricek",
-"player_id": "8484790",
-"position": "D",
-"role": "skater",
-"jersey": 36
-},
-{
-"team": "STL",
 "name": "Brandon Carlo",
 "player_id": "8478443",
 "position": "D",
 "role": "skater",
 "jersey": 25
+},
+{
+"team": "STL",
+"name": "Calle Rosen",
+"player_id": "8480157",
+"position": "D",
+"role": "skater",
+"jersey": 43
 },
 {
 "team": "STL",
@@ -5018,14 +5026,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 13
-},
-{
-"team": "STL",
-"name": "Dalibor Dvorsky",
-"player_id": "8484164",
-"position": "R",
-"role": "skater",
-"jersey": 15
 },
 {
 "team": "STL",
