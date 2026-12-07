@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.13",
-   "date": "2026-12-03",
-   "n": 13,
-   "utc": "2026-12-03T18:31:36Z",
-   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Confirmed), reported by Jason Gregor; EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Janson Duench",
-   "changes": [
-    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
-    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Nick Robertson (PIT)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Dillon Dube (STL)",
-    "Injury list: removed Tyler Tucker (STL)",
-    "Injury list: 14 more changes",
-    "Lines changed: COL, TBL, VAN"
-   ]
-  },
-  {
    "id": "2026-12-03.14",
    "date": "2026-12-03",
    "n": 14,
@@ -993,6 +974,17 @@
     "Injury list: removed Jonah Gadjovich (FLA)",
     "Injury list: 20 more changes",
     "Lines changed: CBJ, NYI"
+   ]
+  },
+  {
+   "id": "2026-12-07.8",
+   "date": "2026-12-07",
+   "n": 8,
+   "utc": "2026-12-07T18:16:25Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Brendan Batchelor",
+   "changes": [
+    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
+    "Lines changed: DET"
    ]
   }
  ]
