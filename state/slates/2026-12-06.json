@@ -31,22 +31,22 @@
   },
   {
    "matchup": "BUF @ SEA",
-   "home_win_prob": 0.4095,
+   "home_win_prob": 0.4105,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3989,
-    "away_prob": 0.6011,
+    "home_prob": 0.4006,
+    "away_prob": 0.5994,
     "books": 6
    },
-   "model_home_win_prob": 0.4201,
+   "model_home_win_prob": 0.4204,
    "home_pillars": {
     "p1_form": -14.786,
     "p2_absence": -5.596,
     "p3_motivation": 0.0,
-    "p4_gvi": -3.719,
+    "p4_gvi": -3.667,
     "p5_friction": 0.0,
-    "adj_raa": 25.899
+    "adj_raa": 25.95
    },
    "away_pillars": {
     "p1_form": -5.571,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "WPG @ ANA",
-   "home_win_prob": 0.5458,
+   "home_win_prob": 0.5464,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5774,
-    "away_prob": 0.4226,
+    "home_prob": 0.5785,
+    "away_prob": 0.4215,
     "books": 6
    },
    "model_home_win_prob": 0.5143,

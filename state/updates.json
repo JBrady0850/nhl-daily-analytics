@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.5",
-   "date": "2026-12-03",
-   "n": 5,
-   "utc": "2026-12-03T16:16:32Z",
-   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (Likely) -> Alex Nedeljkovic (no report)",
-   "changes": [
-    "Lines changed: SJS"
-   ]
-  },
-  {
    "id": "2026-12-03.6",
    "date": "2026-12-03",
    "n": 6,
@@ -985,6 +975,19 @@
     "Injury list: added Ivan Demidov (MTL, OUT)",
     "Injury list: added Nicholas Robertson (PIT, IR)",
     "Lines changed: CHI, MTL, OTT"
+   ]
+  },
+  {
+   "id": "2026-12-06.14",
+   "date": "2026-12-06",
+   "n": 14,
+   "utc": "2026-12-07T00:46:01Z",
+   "why": "Game-day watch: BUF goalie: Ukko-Pekka Luukkonen (no report) -> Ukko-Pekka Luukkonen (Confirmed), reported by Mike Harrington; SEA goalie: Joey Daccord (no report) -> Nikke Kokko (Confirmed), reported by Mike Harrington; ANA goalie: Lukas Dostal (no report) -> Lukas Dostal (Confirmed), reported b...",
+   "changes": [
+    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
+    "SEA goalie: Joey Daccord (projected) to Nikke Kokko (confirmed)",
+    "ANA goalie: Lukas Dostal (projected) to Lukas Dostal (confirmed)",
+    "Injury list: Zack Bolduc (MTL) DTD to OUT"
    ]
   }
  ]
