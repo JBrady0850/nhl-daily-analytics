@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-07",
-"count": 808,
+"count": 811,
 "players": [
 {
 "team": "ANA",
@@ -1274,6 +1274,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 24
+},
+{
+"team": "CHI",
+"name": "Connor Mackey",
+"player_id": "8482067",
+"position": "D",
+"role": "skater",
+"jersey": null
 },
 {
 "team": "CHI",
@@ -3138,6 +3146,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 63
+},
+{
+"team": "NJD",
+"name": "Riley Tufte",
+"player_id": "8479362",
+"position": "L",
+"role": "skater",
+"jersey": 10
 },
 {
 "team": "NJD",
@@ -5306,6 +5322,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 8
+},
+{
+"team": "TOR",
+"name": "Cole McWard",
+"player_id": "8484287",
+"position": "D",
+"role": "skater",
+"jersey": 82
 },
 {
 "team": "TOR",
