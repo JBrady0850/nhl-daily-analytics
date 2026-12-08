@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.1",
-   "date": "2026-12-04",
-   "n": 1,
-   "utc": "2026-12-04T15:01:28Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Fri, Dec 4: 4 games",
-    "New Game Score (latest finished game): BUF, CAR, CBJ, CGY, CHI, DAL, EDM, LAK, MIN, NSH, NYI, NYR, PHI, SEA, SJS, UTA, VGK, WSH",
-    "Game Score rescored with newer inputs: COL, DET, FLA, NJD, OTT, TOR",
-    "Season record: 12 more games settled (459 in all)",
-    "Model learning cycle 41 run",
-    "Injury list: added Amadeus Lombardi (NJD, OUT)",
-    "Injury list: added Kailer Yamamoto (UTA, DTD)",
-    "Injury list: removed Conor Garland (CBJ)",
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: removed Josh Manson (COL)",
-    "Injury list: removed Gavin Brindley (COL)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-04.2",
    "date": "2026-12-04",
    "n": 2,
@@ -964,6 +943,26 @@
    "why": "Game-day watch: PIT goalie: Sergei Murashov (no report) -> Sergei Murashov (Likely), reported by King Jemison; FLA goalie: Jacob Markstrom (Likely) -> Jacob Markstrom (Confirmed), reported by Florida Panthers",
    "changes": [
     "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-08.5",
+   "date": "2026-12-08",
+   "n": 5,
+   "utc": "2026-12-08T16:31:17Z",
+   "why": "Game-day watch: PIT goalie: Sergei Murashov (Likely) -> Sergei Murashov (Confirmed), reported by Josh Getzoff; OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Confirmed), reported by TSN 1200; PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by Philadelphia Flyers",
+   "changes": [
+    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
+    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
+    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Artem Zub (OTT, DTD)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 8 more changes",
+    "Lines changed: OTT"
    ]
   }
  ]
