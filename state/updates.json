@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.8",
-   "date": "2026-12-04",
-   "n": 8,
-   "utc": "2026-12-04T22:47:18Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: added Josh Manson (COL, LTIR)",
-    "Injury list: added Matt Duchene (DAL, LTIR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: 12 more changes"
-   ]
-  },
-  {
    "id": "2026-12-04.9",
    "date": "2026-12-04",
    "n": 9,
@@ -972,6 +956,19 @@
     "Injury list: added Miles Wood (TOR, LTIR)",
     "Injury list: 8 more changes",
     "Lines changed: MIN"
+   ]
+  },
+  {
+   "id": "2026-12-08.12",
+   "date": "2026-12-08",
+   "n": 12,
+   "utc": "2026-12-08T18:17:52Z",
+   "why": "Game-day watch: VGK goalie: Adin Hill (Likely) -> Adin Hill (Confirmed), reported by Jesse Granger",
+   "changes": [
+    "Injury list: added Evan Rodrigues (NJD, DTD)",
+    "Injury list: removed Brayden Pachal (CGY)",
+    "Injury list: removed Gabriel Perreault (NYR)",
+    "Injury list: removed Nicholas Robertson (PIT)"
    ]
   }
  ]

@@ -3,7 +3,7 @@
  "games": [
   {
    "matchup": "NYR @ CAR",
-   "home_win_prob": 0.7436,
+   "home_win_prob": 0.7477,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
@@ -11,7 +11,7 @@
     "away_prob": 0.2425,
     "books": 6
    },
-   "model_home_win_prob": 0.7298,
+   "model_home_win_prob": 0.738,
    "home_pillars": {
     "p1_form": 20.0,
     "p2_absence": -3.211,
@@ -22,11 +22,11 @@
    },
    "away_pillars": {
     "p1_form": -8.315,
-    "p2_absence": -6.434,
+    "p2_absence": -8.047,
     "p3_motivation": 0.033,
     "p4_gvi": -1.625,
     "p5_friction": -3.396,
-    "adj_raa": 30.263
+    "adj_raa": 28.65
    }
   },
   {
@@ -142,6 +142,34 @@
    }
   },
   {
+   "matchup": "ANA @ OTT",
+   "home_win_prob": 0.5601,
+   "tier": "MODERATE",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.6307,
+    "away_prob": 0.3693,
+    "books": 6
+   },
+   "model_home_win_prob": 0.4895,
+   "home_pillars": {
+    "p1_form": -6.164,
+    "p2_absence": -4.457,
+    "p3_motivation": 0.238,
+    "p4_gvi": 0.201,
+    "p5_friction": 0.0,
+    "adj_raa": 39.818
+   },
+   "away_pillars": {
+    "p1_form": 4.865,
+    "p2_absence": -4.697,
+    "p3_motivation": 0.147,
+    "p4_gvi": -7.814,
+    "p5_friction": 0.0,
+    "adj_raa": 42.501
+   }
+  },
+  {
    "matchup": "EDM @ MIN",
    "home_win_prob": 0.5582,
    "tier": "MODERATE",
@@ -167,34 +195,6 @@
     "p4_gvi": 1.265,
     "p5_friction": -0.555,
     "adj_raa": 48.337
-   }
-  },
-  {
-   "matchup": "ANA @ OTT",
-   "home_win_prob": 0.5541,
-   "tier": "MODERATE",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.6307,
-    "away_prob": 0.3693,
-    "books": 6
-   },
-   "model_home_win_prob": 0.4775,
-   "home_pillars": {
-    "p1_form": -6.164,
-    "p2_absence": -4.457,
-    "p3_motivation": 0.238,
-    "p4_gvi": 0.201,
-    "p5_friction": 0.0,
-    "adj_raa": 39.818
-   },
-   "away_pillars": {
-    "p1_form": 4.865,
-    "p2_absence": -2.853,
-    "p3_motivation": 0.147,
-    "p4_gvi": -7.814,
-    "p5_friction": 0.0,
-    "adj_raa": 44.345
    }
   },
   {
@@ -255,12 +255,12 @@
   },
   {
    "matchup": "VGK @ MTL",
-   "home_win_prob": 0.497,
+   "home_win_prob": 0.496,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5,
-    "away_prob": 0.5,
+    "home_prob": 0.4979,
+    "away_prob": 0.5021,
     "books": 6
    },
    "model_home_win_prob": 0.4941,
