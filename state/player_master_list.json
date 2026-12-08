@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-08",
-"count": 809,
+"count": 810,
 "players": [
 {
 "team": "ANA",
@@ -2602,6 +2602,14 @@
 "position": "R",
 "role": "skater",
 "jersey": 55
+},
+{
+"team": "MIN",
+"name": "Dylan Gambrell",
+"player_id": "8479580",
+"position": "C",
+"role": "skater",
+"jersey": null
 },
 {
 "team": "MIN",
