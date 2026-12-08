@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.18",
-   "date": "2026-12-03",
-   "n": 18,
-   "utc": "2026-12-03T22:46:13Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Dillon Dube (STL, IR)",
-    "Injury list: added Tyler Tucker (STL, IR)",
-    "Injury list: 14 more changes"
-   ]
-  },
-  {
    "id": "2026-12-03.19",
    "date": "2026-12-03",
    "n": 19,
@@ -971,6 +955,26 @@
    "why": "Game-day watch: WSH lineup changed on Daily Faceoff (Mike Vogel)",
    "changes": [
     "Lines changed: WSH"
+   ]
+  },
+  {
+   "id": "2026-12-08.1",
+   "date": "2026-12-08",
+   "n": 1,
+   "utc": "2026-12-08T15:02:56Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Tue, Dec 8: 10 games",
+    "New Game Score (latest finished game): CBJ, NJD, NYR, TBL, VAN, WSH",
+    "Game Score rescored with newer inputs: COL, NYI",
+    "Season record: 4 more games settled (485 in all)",
+    "Injury list: added Cody Glass (NJD, DTD)",
+    "Injury list: added Eeli Tolvanen (NYR, DTD)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Gabriel Perreault (NYR)",
+    "Injury list: Fedor Svechkov (COL) OUT to DTD",
+    "Injury list: Brett Pesce (NJD) OUT to DTD",
+    "Injury list: 6 more changes"
    ]
   }
  ]
