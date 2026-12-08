@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.5",
-   "date": "2026-12-04",
-   "n": 5,
-   "utc": "2026-12-04T19:31:36Z",
-   "why": "Game-day watch: BUF goalie: Alex Lyon (no report) -> Colten Ellis (Likely), reported by Kevin Woodley; ANA goalie: Lukas Dostal (no report) -> Lukas Dostal (Confirmed), reported by Derek Lee",
-   "changes": [
-    "BUF goalie: Alex Lyon (projected) to Colten Ellis (projected)",
-    "ANA goalie: Lukas Dostal (projected) to Lukas Dostal (confirmed)",
-    "Injury list: removed Leo Carlsson (ANA)",
-    "Injury list: removed Connor Dewar (PIT)",
-    "Injury list: Michael Rasmussen (DET) DTD to OUT",
-    "Injury list: Kaiden Guhle (MTL) DTD to OUT",
-    "Lines changed: ANA, BOS, TOR"
-   ]
-  },
-  {
    "id": "2026-12-04.6",
    "date": "2026-12-04",
    "n": 6,
@@ -961,6 +945,22 @@
     "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
     "Injury list: Kevin Korchinski (CHI) OUT to IR",
     "Lines changed: BUF, STL"
+   ]
+  },
+  {
+   "id": "2026-12-08.9",
+   "date": "2026-12-08",
+   "n": 9,
+   "utc": "2026-12-08T17:32:53Z",
+   "why": "Game-day watch: VGK goalie: Adin Hill (no report) -> Adin Hill (Likely), reported by Renaud Lavoie",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 10 more changes"
    ]
   }
  ]
