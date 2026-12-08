@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.10",
-   "date": "2026-12-04",
-   "n": 10,
-   "utc": "2026-12-05T01:45:58Z",
-   "why": "Game-day watch: BUF goalie: Colten Ellis (Likely) -> Colten Ellis (Confirmed), reported by Mike Harrington; VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Jeff Paterson",
-   "changes": [
-    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
-    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
-    "Injury list: added Josh Manson (COL, LTIR)",
-    "Injury list: added Matt Duchene (DAL, LTIR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: 13 more changes",
-    "Lines changed: CHI"
-   ]
-  },
-  {
    "id": "2026-12-04.11",
    "date": "2026-12-04",
    "n": 11,
@@ -969,6 +950,18 @@
     "Injury list: removed Anthony Mantha (NJD)",
     "Injury list: removed Alexander Romanov (NYI)",
     "Injury list: 11 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-08.14",
+   "date": "2026-12-08",
+   "n": 14,
+   "utc": "2026-12-08T18:46:43Z",
+   "why": "Game-day watch: WPG goalie: Nico Daws (Likely) -> Nico Daws (Confirmed), reported by Sports Talk WPG",
+   "changes": [
+    "WPG goalie: Nico Daws (projected) to Nico Daws (confirmed)",
+    "Injury list: Cody Glass (NJD) DTD to OUT",
+    "Lines changed: VGK"
    ]
   }
  ]
