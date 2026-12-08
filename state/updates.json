@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.1",
-   "date": "2026-12-05",
-   "n": 1,
-   "utc": "2026-12-05T15:01:26Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Sat, Dec 5: 12 games",
-    "New Game Score (latest finished game): ANA, BUF, CHI, SEA, STL, VAN",
-    "Game Score rescored with newer inputs: NYI, SJS",
-    "Season record: 4 more games settled (463 in all)",
-    "Model learning cycle 42 run",
-    "Injury list: added Conor Garland (CBJ, IR)",
-    "Injury list: added Mathieu Olivier (CBJ, OUT)",
-    "Injury list: added Kevin Korchinski (CHI, OUT)",
-    "Injury list: added Josh Manson (COL, IR)",
-    "Injury list: added Gavin Brindley (COL, DTD)",
-    "Injury list: added Matt Duchene (DAL, IR)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-05.2",
    "date": "2026-12-05",
    "n": 2,
@@ -959,6 +938,24 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: added Miles Wood (TOR, LTIR)",
     "Injury list: 11 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-08.16",
+   "date": "2026-12-08",
+   "n": 16,
+   "utc": "2026-12-08T19:46:54Z",
+   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Edmonton Oilers",
+   "changes": [
+    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Anthony Mantha (NJD)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Nick Robertson (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: 7 more changes",
+    "Lines changed: SEA, TBL"
    ]
   }
  ]

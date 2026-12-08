@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-08",
-"count": 811,
+"count": 810,
 "players": [
 {
 "team": "ANA",
@@ -5194,14 +5194,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 25
-},
-{
-"team": "TBL",
-"name": "Tristan Allard",
-"player_id": "8484310",
-"position": "L",
-"role": "skater",
-"jersey": 13
 },
 {
 "team": "TBL",
