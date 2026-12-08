@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.5",
-   "date": "2026-12-05",
-   "n": 5,
-   "utc": "2026-12-05T17:17:38Z",
-   "why": "Game-day watch: PHI goalie: Dan Vladar (no report) -> Joseph Woll (Confirmed), reported by Philadelphia Flyers; CBJ goalie: Cam Talbot (no report) -> Cam Talbot (Confirmed), reported by Dave Maetzold",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 25 more changes"
-   ]
-  },
-  {
    "id": "2026-12-05.6",
    "date": "2026-12-05",
    "n": 6,
@@ -950,6 +934,22 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: added Miles Wood (TOR, LTIR)",
     "Injury list: 11 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-08.20",
+   "date": "2026-12-08",
+   "n": 20,
+   "utc": "2026-12-08T23:31:38Z",
+   "why": "Game-day watch: CAR lineup changed on Daily Faceoff (Ryan Henkel)",
+   "changes": [
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Nino Niederreiter (NSH, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: added Porter Martone (PHI, OUT)",
+    "Injury list: added Nicholas Robertson (PIT, IR)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: 12 more changes"
    ]
   }
  ]
