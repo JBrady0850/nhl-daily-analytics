@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.4",
-   "date": "2026-12-04",
-   "n": 4,
-   "utc": "2026-12-04T17:31:26Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Jeff Paterson",
-   "changes": [
-    "Injury list: added Adam Fox (NYR, DTD)",
-    "Injury list: removed Josh Manson (COL)",
-    "Injury list: removed Matt Duchene (DAL)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Brenden Dillon (NJD)",
-    "Injury list: 17 more changes",
-    "Lines changed: DET, NYR"
-   ]
-  },
-  {
    "id": "2026-12-04.5",
    "date": "2026-12-04",
    "n": 5,
@@ -964,6 +947,20 @@
     "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
     "Injury list: Artem Zub (OTT) DTD to OUT",
     "Lines changed: MTL"
+   ]
+  },
+  {
+   "id": "2026-12-08.8",
+   "date": "2026-12-08",
+   "n": 8,
+   "utc": "2026-12-08T17:16:28Z",
+   "why": "Game-day watch: CGY goalie: Devin Cooley (Likely) -> Devin Cooley (Confirmed), reported by Pat Steinberg; MIN goalie: Jesper Wallstedt (no report) -> Jesper Wallstedt (Confirmed), reported by Joe O'Donnell; STL goalie: Joel Hofer (Likely) -> Joel Hofer (Confirmed), reported by Lou Korac",
+   "changes": [
+    "CGY goalie: Devin Cooley (projected) to Devin Cooley (confirmed)",
+    "MIN goalie: Jesper Wallstedt (projected) to Jesper Wallstedt (confirmed)",
+    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
+    "Injury list: Kevin Korchinski (CHI) OUT to IR",
+    "Lines changed: BUF, STL"
    ]
   }
  ]
