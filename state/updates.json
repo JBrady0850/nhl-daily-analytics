@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.11",
-   "date": "2026-12-04",
-   "n": 11,
-   "utc": "2026-12-05T02:46:17Z",
-   "why": "Game-day watch: SEA goalie: Joey Daccord (Likely) -> Joey Daccord (Confirmed), reported by Phil Hulett",
-   "changes": [
-    "SEA goalie: Joey Daccord (projected) to Joey Daccord (confirmed)",
-    "Final: SJS 3, NYI 2, the pick lost",
-    "New Game Score (latest finished game): NYI, SJS",
-    "Injury list: removed Josh Manson (COL)",
-    "Injury list: removed Matt Duchene (DAL)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Anthony Mantha (NJD)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: 14 more changes",
-    "Lines changed: BUF, DET, NYR"
-   ]
-  },
-  {
    "id": "2026-12-05.1",
    "date": "2026-12-05",
    "n": 1,
@@ -962,6 +942,23 @@
     "WPG goalie: Nico Daws (projected) to Nico Daws (confirmed)",
     "Injury list: Cody Glass (NJD) DTD to OUT",
     "Lines changed: VGK"
+   ]
+  },
+  {
+   "id": "2026-12-08.15",
+   "date": "2026-12-08",
+   "n": 15,
+   "utc": "2026-12-08T19:16:16Z",
+   "why": "Game-day watch: SEA goalie: Nikke Kokko (no report) -> Nikke Kokko (Likely), reported by Mike Benton; SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Max Miller",
+   "changes": [
+    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 11 more changes"
    ]
   }
  ]
