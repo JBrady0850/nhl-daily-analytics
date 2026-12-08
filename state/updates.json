@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.2",
-   "date": "2026-12-05",
-   "n": 2,
-   "utc": "2026-12-05T15:46:05Z",
-   "why": "Game-day watch: CAR goalie: Brandon Bussi (no report) -> Brandon Bussi (Likely), reported by Cory Lavalette; FLA goalie: Jacob Markstrom (no report) -> Akira Schmid (Confirmed), reported by Doug Plagens",
-   "changes": [
-    "FLA goalie: Jacob Markstrom (projected) to Akira Schmid (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 15 more changes",
-    "Lines changed: OTT"
-   ]
-  },
-  {
    "id": "2026-12-05.3",
    "date": "2026-12-05",
    "n": 3,
@@ -956,6 +938,23 @@
     "Injury list: removed Miles Wood (TOR)",
     "Injury list: 7 more changes",
     "Lines changed: SEA, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-08.17",
+   "date": "2026-12-08",
+   "n": 17,
+   "utc": "2026-12-08T22:01:37Z",
+   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (Likely) -> Pyotr Kochetkov (Confirmed), reported by Cory Lavalette",
+   "changes": [
+    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
+    "Injury list: added Mika Zibanejad (NYR, IR-NR)",
+    "Injury list: removed Andrei Svechnikov (CAR)",
+    "Injury list: removed Ryan Greene (CHI)",
+    "Injury list: removed Noel Acciari (PHI)",
+    "Injury list: removed Bobby McMann (SEA)",
+    "Injury list: Mason Marchment (SJS) DTD to OUT",
+    "Lines changed: NYI, NYR"
    ]
   }
  ]

@@ -2405,14 +2405,6 @@
 },
 {
 "team": "FLA",
-"name": "Cole Schwindt",
-"player_id": "8481655",
-"position": "R",
-"role": "skater",
-"jersey": 79
-},
-{
-"team": "FLA",
 "name": "Garnet Hathaway",
 "player_id": "8477903",
 "position": "R",
@@ -3405,14 +3397,6 @@
 },
 {
 "team": "NYI",
-"name": "Calum Ritchie",
-"player_id": "8484221",
-"position": "C",
-"role": "skater",
-"jersey": 64
-},
-{
-"team": "NYI",
 "name": "Casey Cizikas",
 "player_id": "8475231",
 "position": "C",
@@ -3597,6 +3581,14 @@
 },
 {
 "team": "NYR",
+"name": "Carey Terrance",
+"player_id": "8484236",
+"position": "C",
+"role": "skater",
+"jersey": 62
+},
+{
+"team": "NYR",
 "name": "Glenn Gawdin",
 "player_id": "8478446",
 "position": "C",
@@ -3618,6 +3610,14 @@
 "position": "C",
 "role": "skater",
 "jersey": 90
+},
+{
+"team": "NYR",
+"name": "Justin Dowling",
+"player_id": "8475413",
+"position": "C",
+"role": "skater",
+"jersey": 37
 },
 {
 "team": "NYR",
@@ -3746,6 +3746,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 13
+},
+{
+"team": "NYR",
+"name": "Anton Blidh",
+"player_id": "8477320",
+"position": "L",
+"role": "skater",
+"jersey": 25
 },
 {
 "team": "NYR",
@@ -4594,14 +4602,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 57
-},
-{
-"team": "SEA",
-"name": "Jani Nyman",
-"player_id": "8483497",
-"position": "R",
-"role": "skater",
-"jersey": 38
 },
 {
 "team": "SEA",
