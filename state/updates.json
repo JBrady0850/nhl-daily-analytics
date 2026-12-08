@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.4",
-   "date": "2026-12-05",
-   "n": 4,
-   "utc": "2026-12-05T17:01:27Z",
-   "why": "Game-day watch: TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Confirmed), reported by Cory Lavalette",
-   "changes": [
-    "TOR goalie: Anthony Stolarz (projected) to Anthony Stolarz (confirmed)",
-    "Injury list: removed Roger McQueen (ANA)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Nick Robertson (PIT)",
-    "Injury list: removed Jared McCann (SEA)",
-    "Injury list: 14 more changes",
-    "Lines changed: TBL"
-   ]
-  },
-  {
    "id": "2026-12-05.5",
    "date": "2026-12-05",
    "n": 5,
@@ -952,6 +934,22 @@
     "Injury list: Nikolaj Ehlers (CAR) DTD to OUT",
     "Injury list: Brett Pesce (NJD) OUT to IR",
     "Injury list: Amadeus Lombardi (NJD) OUT to IR"
+   ]
+  },
+  {
+   "id": "2026-12-08.19",
+   "date": "2026-12-08",
+   "n": 19,
+   "utc": "2026-12-08T23:17:58Z",
+   "why": "Game-day watch: CAR lineup changed on Daily Faceoff (Ryan Henkel)",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 11 more changes"
    ]
   }
  ]

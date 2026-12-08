@@ -31,12 +31,12 @@
   },
   {
    "matchup": "CHI @ PIT",
-   "home_win_prob": 0.6558,
+   "home_win_prob": 0.6568,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6751,
-    "away_prob": 0.3249,
+    "home_prob": 0.6771,
+    "away_prob": 0.3229,
     "books": 6
    },
    "model_home_win_prob": 0.6365,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "SEA @ SJS",
-   "home_win_prob": 0.5879,
+   "home_win_prob": 0.5885,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.561,
-    "away_prob": 0.439,
+    "home_prob": 0.5621,
+    "away_prob": 0.4379,
     "books": 6
    },
    "model_home_win_prob": 0.6149,
@@ -142,6 +142,34 @@
    }
   },
   {
+   "matchup": "ANA @ OTT",
+   "home_win_prob": 0.5608,
+   "tier": "MODERATE",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.6322,
+    "away_prob": 0.3678,
+    "books": 6
+   },
+   "model_home_win_prob": 0.4895,
+   "home_pillars": {
+    "p1_form": -6.164,
+    "p2_absence": -4.457,
+    "p3_motivation": 0.238,
+    "p4_gvi": 0.201,
+    "p5_friction": 0.0,
+    "adj_raa": 39.818
+   },
+   "away_pillars": {
+    "p1_form": 4.865,
+    "p2_absence": -4.697,
+    "p3_motivation": 0.147,
+    "p4_gvi": -7.814,
+    "p5_friction": 0.0,
+    "adj_raa": 42.501
+   }
+  },
+  {
    "matchup": "EDM @ MIN",
    "home_win_prob": 0.5574,
    "tier": "MODERATE",
@@ -167,34 +195,6 @@
     "p4_gvi": 1.265,
     "p5_friction": -0.555,
     "adj_raa": 48.337
-   }
-  },
-  {
-   "matchup": "ANA @ OTT",
-   "home_win_prob": 0.5544,
-   "tier": "MODERATE",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.6314,
-    "away_prob": 0.3686,
-    "books": 6
-   },
-   "model_home_win_prob": 0.4775,
-   "home_pillars": {
-    "p1_form": -6.164,
-    "p2_absence": -4.457,
-    "p3_motivation": 0.238,
-    "p4_gvi": 0.201,
-    "p5_friction": 0.0,
-    "adj_raa": 39.818
-   },
-   "away_pillars": {
-    "p1_form": 4.865,
-    "p2_absence": -2.853,
-    "p3_motivation": 0.147,
-    "p4_gvi": -7.814,
-    "p5_friction": 0.0,
-    "adj_raa": 44.345
    }
   },
   {
