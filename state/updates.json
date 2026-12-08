@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.3",
-   "date": "2026-12-04",
-   "n": 3,
-   "utc": "2026-12-04T17:01:13Z",
-   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by Jeremy Rutherford",
-   "changes": [
-    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
-    "Lines changed: SEA, STL, UTA"
-   ]
-  },
-  {
    "id": "2026-12-04.4",
    "date": "2026-12-04",
    "n": 4,
@@ -963,6 +952,18 @@
     "Injury list: removed Miles Wood (TOR)",
     "Injury list: 8 more changes",
     "Lines changed: PHI, WPG"
+   ]
+  },
+  {
+   "id": "2026-12-08.7",
+   "date": "2026-12-08",
+   "n": 7,
+   "utc": "2026-12-08T17:01:50Z",
+   "why": "Game-day watch: BOS goalie: Jeremy Swayman (no report) -> Jeremy Swayman (Confirmed), reported by Jim McBride",
+   "changes": [
+    "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
+    "Injury list: Artem Zub (OTT) DTD to OUT",
+    "Lines changed: MTL"
    ]
   }
  ]
