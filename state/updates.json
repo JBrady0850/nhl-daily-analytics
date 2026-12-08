@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.20",
-   "date": "2026-12-03",
-   "n": 20,
-   "utc": "2026-12-04T00:55:40Z",
-   "why": "Game-day watch: BUF goalie: Ukko-Pekka Luukkonen (Likely) -> Ukko-Pekka Luukkonen (Confirmed), reported by Matthew Fairburn; BUF lineup changed on Daily Faceoff (Matthew Fairburn)",
-   "changes": [
-    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
-    "Injury list: removed Zach Benson (BUF)",
-    "Injury list: removed Taylor Hall (CAR)",
-    "Injury list: removed Mackenzie Blackwood (COL)",
-    "Injury list: Brennan Othmann (CGY) DTD to OUT",
-    "Lines changed: BUF, PHI"
-   ]
-  },
-  {
    "id": "2026-12-03.21",
    "date": "2026-12-03",
    "n": 21,
@@ -977,6 +962,19 @@
     "NSH goalie: Justus Annunen (rotation guess) to Juuse Saros (projected)",
     "CGY goalie: Dustin Wolf (rotation guess) to Devin Cooley (projected)",
     "19 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-08.3",
+   "date": "2026-12-08",
+   "n": 3,
+   "utc": "2026-12-08T16:01:45Z",
+   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Likely), reported by Ben Pope; MTL goalie: Jacob Fowler (no report) -> Jacob Fowler (Confirmed), reported by Renaud Lavoie",
+   "changes": [
+    "MTL goalie: Jacob Fowler (projected) to Jacob Fowler (confirmed)",
+    "Injury list: added Oliver Ekman-Larsson (TOR, DTD)",
+    "Injury list: Gavin McKenna (TOR) DTD to IR",
+    "Lines changed: PIT"
    ]
   }
  ]

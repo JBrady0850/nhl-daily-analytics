@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "NYR @ CAR",
-   "home_win_prob": 0.7347,
+   "home_win_prob": 0.7352,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7425,
-    "away_prob": 0.2575,
+    "home_prob": 0.7436,
+    "away_prob": 0.2564,
     "books": 6
    },
    "model_home_win_prob": 0.7269,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "BOS @ FLA",
-   "home_win_prob": 0.576,
+   "home_win_prob": 0.5746,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5803,
-    "away_prob": 0.4197,
+    "home_prob": 0.5776,
+    "away_prob": 0.4224,
     "books": 6
    },
    "model_home_win_prob": 0.5717,
@@ -143,7 +143,7 @@
   },
   {
    "matchup": "ANA @ OTT",
-   "home_win_prob": 0.5609,
+   "home_win_prob": 0.5582,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
@@ -151,14 +151,14 @@
     "away_prob": 0.3733,
     "books": 6
    },
-   "model_home_win_prob": 0.4951,
+   "model_home_win_prob": 0.4896,
    "home_pillars": {
     "p1_form": -6.164,
-    "p2_absence": -1.749,
+    "p2_absence": -2.588,
     "p3_motivation": 0.238,
     "p4_gvi": 0.201,
     "p5_friction": 0.0,
-    "adj_raa": 42.526
+    "adj_raa": 41.686
    },
    "away_pillars": {
     "p1_form": 4.865,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "EDM @ MIN",
-   "home_win_prob": 0.5585,
+   "home_win_prob": 0.5582,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5939,
-    "away_prob": 0.4061,
+    "home_prob": 0.5934,
+    "away_prob": 0.4066,
     "books": 6
    },
    "model_home_win_prob": 0.523,
@@ -227,12 +227,12 @@
   },
   {
    "matchup": "PHI @ WPG",
-   "home_win_prob": 0.5452,
-   "tier": "MODERATE",
+   "home_win_prob": 0.5399,
+   "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5512,
-    "away_prob": 0.4488,
+    "home_prob": 0.5408,
+    "away_prob": 0.4592,
     "books": 6
    },
    "model_home_win_prob": 0.5391,
@@ -255,12 +255,12 @@
   },
   {
    "matchup": "VGK @ MTL",
-   "home_win_prob": 0.4939,
+   "home_win_prob": 0.497,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4936,
-    "away_prob": 0.5064,
+    "home_prob": 0.5,
+    "away_prob": 0.5,
     "books": 6
    },
    "model_home_win_prob": 0.4941,
