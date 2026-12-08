@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.2",
-   "date": "2026-12-04",
-   "n": 2,
-   "utc": "2026-12-04T15:46:04Z",
-   "why": "Game-day watch: SEA goalie: Joey Daccord (no report) -> Joey Daccord (Likely), reported by NHL.com",
-   "changes": [
-    "Injury list: added Josh Manson (COL, LTIR)",
-    "Injury list: added Matt Duchene (DAL, LTIR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Johnathan Kovacevic (NJD, IR)",
-    "Injury list: 14 more changes",
-    "Lines changed: CHI, COL, DET"
-   ]
-  },
-  {
    "id": "2026-12-04.3",
    "date": "2026-12-04",
    "n": 3,
@@ -963,6 +946,23 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 8 more changes",
     "Lines changed: OTT"
+   ]
+  },
+  {
+   "id": "2026-12-08.6",
+   "date": "2026-12-08",
+   "n": 6,
+   "utc": "2026-12-08T16:46:43Z",
+   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Devin Cooley (Likely), reported by Pat Steinberg; COL goalie: Scott Wedgewood (no report) -> Scott Wedgewood (Likely), reported by Aarif Deen; STL goalie: Joel Hofer (no report) -> Joel Hofer (Likely), reported by Lou Korac",
+   "changes": [
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Anthony Mantha (NJD)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Nick Robertson (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: 8 more changes",
+    "Lines changed: PHI, WPG"
    ]
   }
  ]
