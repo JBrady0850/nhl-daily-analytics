@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-08",
-"count": 809,
+"count": 810,
 "players": [
 {
 "team": "ANA",
@@ -5354,6 +5354,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 3
+},
+{
+"team": "TOR",
+"name": "Noah Chadwick",
+"player_id": "8484464",
+"position": "D",
+"role": "skater",
+"jersey": 58
 },
 {
 "team": "TOR",
