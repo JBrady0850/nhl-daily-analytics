@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "WSH @ VAN",
-   "home_win_prob": 0.2757,
+   "home_win_prob": 0.2744,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.2844,
-    "away_prob": 0.7156,
+    "home_prob": 0.2819,
+    "away_prob": 0.7181,
     "books": 6
    },
    "model_home_win_prob": 0.2669,

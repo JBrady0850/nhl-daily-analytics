@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.17",
-   "date": "2026-12-03",
-   "n": 17,
-   "utc": "2026-12-03T20:31:43Z",
-   "why": "Game-day watch: DAL goalie: Casey DeSmith (Likely) -> Casey DeSmith (Confirmed), reported by Mike Heika; LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
-   "changes": [
-    "DAL goalie: Casey DeSmith (projected) to Casey DeSmith (confirmed)",
-    "Injury list: added Conor Garland (CBJ, IR)",
-    "Injury list: added Mathieu Olivier (CBJ, OUT)",
-    "Injury list: added Gavin Brindley (COL, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Mark Stone (VGK, DTD)",
-    "Injury list: added Noah Hanifin (VGK, OUT)",
-    "Injury list: 20 more changes",
-    "Lines changed: DAL"
-   ]
-  },
-  {
    "id": "2026-12-03.18",
    "date": "2026-12-03",
    "n": 18,
@@ -979,6 +961,16 @@
    "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (Likely) -> Andrei Vasilevskiy (Confirmed), reported by Gabby Shirley",
    "changes": [
     "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-07.12",
+   "date": "2026-12-07",
+   "n": 12,
+   "utc": "2026-12-08T01:46:07Z",
+   "why": "Game-day watch: WSH lineup changed on Daily Faceoff (Mike Vogel)",
+   "changes": [
+    "Lines changed: WSH"
    ]
   }
  ]
