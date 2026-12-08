@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.6",
-   "date": "2026-12-05",
-   "n": 6,
-   "utc": "2026-12-05T17:32:46Z",
-   "why": "Game-day watch: PHI goalie: Dan Vladar (no report) -> Joseph Woll (Confirmed), reported by Philadelphia Flyers; MIN goalie: Jesper Wallstedt (no report) -> Filip Gustavsson (Likely), reported by Michael Russo; CBJ goalie: Cam Talbot (no report) -> Cam Talbot (Confirmed), reported by Dave Maetzold...",
-   "changes": [
-    "Injury list: added Noel Acciari (PHI, OUT)"
-   ]
-  },
-  {
    "id": "2026-12-05.7",
    "date": "2026-12-05",
    "n": 7,
@@ -950,6 +940,19 @@
     "Injury list: added Nicholas Robertson (PIT, IR)",
     "Injury list: removed Matt Grzelcyk (BUF)",
     "Injury list: 12 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-08.21",
+   "date": "2026-12-08",
+   "n": 21,
+   "utc": "2026-12-08T23:46:41Z",
+   "why": "Game-day watch: NYR lineup changed on Daily Faceoff (Mollie Walker); ANA goalie: Lukas Dostal (no report) -> Lukas Dostal (Confirmed), reported by Julian McKenzie; PHI lineup changed on Daily Faceoff (Ken Wiebe); WPG lineup changed on Daily Faceoff (Ken Wiebe); MTL lineup changed on Daily Faceoff...",
+   "changes": [
+    "ANA goalie: Lukas Dostal (projected) to Lukas Dostal (confirmed)",
+    "Injury list: Tim Washe (ANA) DTD to OUT",
+    "Injury list: Ivan Demidov (MTL) DTD to OUT",
+    "Lines changed: MTL, NYR, PHI, WPG"
    ]
   }
  ]
