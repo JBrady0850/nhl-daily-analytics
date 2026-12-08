@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.6",
-   "date": "2026-12-04",
-   "n": 6,
-   "utc": "2026-12-04T21:46:38Z",
-   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng",
-   "changes": [
-    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
-    "Injury list: removed Kiefer Sherwood (SJS)",
-    "Injury list: Mark Stone (VGK) DTD to OUT",
-    "Lines changed: ANA, SJS"
-   ]
-  },
-  {
    "id": "2026-12-04.7",
    "date": "2026-12-04",
    "n": 7,
@@ -961,6 +948,23 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: added Miles Wood (TOR, LTIR)",
     "Injury list: 10 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-08.10",
+   "date": "2026-12-08",
+   "n": 10,
+   "utc": "2026-12-08T17:46:41Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Likely), reported by Max Herz; VGK goalie: Adin Hill (no report) -> Adin Hill (Likely), reported by Renaud Lavoie",
+   "changes": [
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: added Nicholas Robertson (PIT, IR)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Anthony Mantha (NJD)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: 11 more changes",
+    "Lines changed: DET, NYR, TOR"
    ]
   }
  ]

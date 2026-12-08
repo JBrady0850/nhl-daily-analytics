@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-08",
-"count": 811,
+"count": 809,
 "players": [
 {
 "team": "ANA",
@@ -3637,14 +3637,6 @@
 },
 {
 "team": "NYR",
-"name": "Mika Zibanejad",
-"player_id": "8476459",
-"position": "C",
-"role": "skater",
-"jersey": 93
-},
-{
-"team": "NYR",
 "name": "Noah Laba",
 "player_id": "8483690",
 "position": "C",
@@ -3674,14 +3666,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 4
-},
-{
-"team": "NYR",
-"name": "Marc Del Gaizo",
-"player_id": "8481743",
-"position": "D",
-"role": "skater",
-"jersey": 27
 },
 {
 "team": "NYR",
