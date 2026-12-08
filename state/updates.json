@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-03.21",
-   "date": "2026-12-03",
-   "n": 21,
-   "utc": "2026-12-04T02:46:07Z",
-   "why": "Game-day watch: SEA goalie: Nikke Kokko (Likely) -> Nikke Kokko (Confirmed), reported by @sound_hockey; UTA goalie: Sebastian Cossa (no report) -> Sebastian Cossa (Confirmed), reported by Jesse Granger; MIN lineup changed on Daily Faceoff (Anthony LaPanta); LAK goalie: Darcy Kuemper (Likely) -> D...",
-   "changes": [
-    "CBJ @ CAR: CAR win chance 69.0% to 65.9%",
-    "SEA goalie: Nikke Kokko (projected) to Nikke Kokko (confirmed)",
-    "UTA goalie: Sebastian Cossa (projected) to Sebastian Cossa (confirmed)",
-    "Final: FLA 2, TOR 1, the pick won",
-    "LAK goalie: Darcy Kuemper (projected) to Darcy Kuemper (confirmed)",
-    "Final: COL 4, DET 0, the pick won",
-    "Final: NJD 5, OTT 1, the pick lost",
-    "New Game Score (latest finished game): COL, DET, FLA, NJD, OTT, TOR",
-    "Injury list: added Michael Rasmussen (DET, DTD)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "5 more changes"
-   ]
-  },
-  {
    "id": "2026-12-04.1",
    "date": "2026-12-04",
    "n": 1,
@@ -975,6 +954,16 @@
     "Injury list: added Oliver Ekman-Larsson (TOR, DTD)",
     "Injury list: Gavin McKenna (TOR) DTD to IR",
     "Lines changed: PIT"
+   ]
+  },
+  {
+   "id": "2026-12-08.4",
+   "date": "2026-12-08",
+   "n": 4,
+   "utc": "2026-12-08T16:16:38Z",
+   "why": "Game-day watch: PIT goalie: Sergei Murashov (no report) -> Sergei Murashov (Likely), reported by King Jemison; FLA goalie: Jacob Markstrom (Likely) -> Jacob Markstrom (Confirmed), reported by Florida Panthers",
+   "changes": [
+    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)"
    ]
   }
  ]
