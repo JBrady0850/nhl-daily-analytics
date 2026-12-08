@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-04.9",
-   "date": "2026-12-04",
-   "n": 9,
-   "utc": "2026-12-05T00:16:28Z",
-   "why": "Game-day watch: STL lineup changed on Daily Faceoff (St. Louis Blues)",
-   "changes": [
-    "Injury list: added Mattias Samuelsson (BUF, DTD)",
-    "Injury list: added Pavel Buchnevich (STL, OUT)",
-    "Injury list: removed Josh Manson (COL)",
-    "Injury list: removed Matt Duchene (DAL)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: 14 more changes",
-    "Lines changed: NYI, STL"
-   ]
-  },
-  {
    "id": "2026-12-04.10",
    "date": "2026-12-04",
    "n": 10,
@@ -969,6 +952,23 @@
     "Injury list: removed Brayden Pachal (CGY)",
     "Injury list: removed Gabriel Perreault (NYR)",
     "Injury list: removed Nicholas Robertson (PIT)"
+   ]
+  },
+  {
+   "id": "2026-12-08.13",
+   "date": "2026-12-08",
+   "n": 13,
+   "utc": "2026-12-08T18:31:48Z",
+   "why": "Game-day watch: VGK goalie: Adin Hill (Likely) -> Adin Hill (Confirmed), reported by Jesse Granger",
+   "changes": [
+    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: added Nicholas Robertson (PIT, IR)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Anthony Mantha (NJD)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: 11 more changes"
    ]
   }
  ]
