@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.8",
-   "date": "2026-12-05",
-   "n": 8,
-   "utc": "2026-12-05T18:31:35Z",
-   "why": "Game-day watch: NJD lineup changed on Daily Faceoff (Amanda Stein); PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Pens Inside Scoop",
-   "changes": [
-    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)",
-    "Injury list: William Wallinder (DET) DTD to OUT",
-    "Injury list: Zack Bolduc (MTL) DTD to OUT",
-    "Injury list: Pavel Dorofeyev (NYR) DTD to IR",
-    "Lines changed: DET, NJD"
-   ]
-  },
-  {
    "id": "2026-12-05.9",
    "date": "2026-12-05",
    "n": 9,
@@ -947,6 +933,23 @@
     "Injury list: added Alex Iafallo (WPG, OUT)",
     "Injury list: removed Kaiden Guhle (MTL)",
     "Injury list: removed Hendrix Lapierre (PIT)"
+   ]
+  },
+  {
+   "id": "2026-12-08.23",
+   "date": "2026-12-08",
+   "n": 23,
+   "utc": "2026-12-09T00:37:20Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (Likely) -> Juuse Saros (Confirmed), reported by Brooks Bratten",
+   "changes": [
+    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 7 more changes"
    ]
   }
  ]

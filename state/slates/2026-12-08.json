@@ -143,12 +143,12 @@
   },
   {
    "matchup": "EDM @ MIN",
-   "home_win_prob": 0.5585,
+   "home_win_prob": 0.5569,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5939,
-    "away_prob": 0.4061,
+    "home_prob": 0.5907,
+    "away_prob": 0.4093,
     "books": 6
    },
    "model_home_win_prob": 0.523,
@@ -227,12 +227,12 @@
   },
   {
    "matchup": "COL @ STL",
-   "home_win_prob": 0.471,
+   "home_win_prob": 0.4759,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4918,
-    "away_prob": 0.5082,
+    "home_prob": 0.5016,
+    "away_prob": 0.4984,
     "books": 6
    },
    "model_home_win_prob": 0.4503,
