@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.18",
-   "date": "2026-12-05",
-   "n": 18,
-   "utc": "2026-12-06T00:00:57Z",
-   "why": "Game-day watch: MIN goalie: Filip Gustavsson (Likely) -> Filip Gustavsson (Confirmed), reported by Michael Russo",
-   "changes": [
-    "CAR goalie: Brandon Bussi (projected) to Brandon Bussi (confirmed)",
-    "MIN goalie: Filip Gustavsson (projected) to Filip Gustavsson (confirmed)",
-    "WPG goalie: Stuart Skinner (projected) to Nico Daws (confirmed)",
-    "VGK goalie: Carter Hart (projected) to Carter Hart (confirmed)",
-    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
-    "Injury list: added Conor Garland (CBJ, IR)",
-    "Injury list: added Mathieu Olivier (CBJ, OUT)",
-    "Injury list: added Gavin Brindley (COL, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: added Noah Hanifin (VGK, OUT)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-05.19",
    "date": "2026-12-05",
    "n": 19,
@@ -943,6 +922,16 @@
     "Injury list: added David Pastrnak (BOS, IR)",
     "Injury list: removed William Wallinder (DET)",
     "Injury list: Tim Washe (ANA) OUT to IR"
+   ]
+  },
+  {
+   "id": "2026-12-09.9",
+   "date": "2026-12-09",
+   "n": 9,
+   "utc": "2026-12-09T23:02:34Z",
+   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Yaroslav Askarov (Likely), reported by Curtis Pashelka; DET lineup changed on Daily Faceoff (Ansar Khan)",
+   "changes": [
+    "Lines changed: NJD"
    ]
   }
  ]
