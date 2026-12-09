@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.16",
-   "date": "2026-12-05",
-   "n": 16,
-   "utc": "2026-12-05T23:16:09Z",
-   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Confirmed), reported by Chaase Beardsley",
-   "changes": [
-    "Final: WSH 10, CGY 3, the pick won",
-    "Final: NJD 7, PIT 4, the pick won",
-    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
-    "New Game Score (latest finished game): CGY, NJD, PIT, WSH"
-   ]
-  },
-  {
    "id": "2026-12-05.17",
    "date": "2026-12-05",
    "n": 17,
@@ -950,6 +937,16 @@
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: 16 more changes",
     "Lines changed: NJD, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-09.7",
+   "date": "2026-12-09",
+   "n": 7,
+   "utc": "2026-12-09T20:15:58Z",
+   "why": "Game-day watch: LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
+   "changes": [
+    "Lines changed: UTA"
    ]
   }
  ]
