@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.14",
-   "date": "2026-12-05",
-   "n": 14,
-   "utc": "2026-12-05T22:16:18Z",
-   "why": "Game-day watch: COL goalie: Scott Wedgewood (no report) -> Scott Wedgewood (Confirmed), reported by Corey Masisak",
-   "changes": [
-    "COL goalie: Scott Wedgewood (projected) to Scott Wedgewood (confirmed)",
-    "Injury list: added Mackenzie Blackwood (COL, OUT)",
-    "Injury list: removed Martin Necas (COL)",
-    "Lines changed: COL"
-   ]
-  },
-  {
    "id": "2026-12-05.15",
    "date": "2026-12-05",
    "n": 15,
@@ -944,6 +931,23 @@
     "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
     "Injury list: added Adam Pelech (NYI, DTD)",
     "Lines changed: MIN"
+   ]
+  },
+  {
+   "id": "2026-12-09.5",
+   "date": "2026-12-09",
+   "n": 5,
+   "utc": "2026-12-09T16:46:35Z",
+   "why": "Game-day watch: TOR goalie: Sergei Bobrovsky (no report) -> Sergei Bobrovsky (Likely), reported by David Alter",
+   "changes": [
+    "Injury list: added Scott Wedgewood (COL, DTD)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: 13 more changes",
+    "Lines changed: DAL, NJD, NYI, TBL"
    ]
   }
  ]

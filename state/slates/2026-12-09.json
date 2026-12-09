@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "TOR @ DAL",
-   "home_win_prob": 0.6796,
+   "home_win_prob": 0.6769,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.6351,
-    "away_prob": 0.3649,
+    "home_prob": 0.6296,
+    "away_prob": 0.3704,
     "books": 6
    },
    "model_home_win_prob": 0.7242,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "DET @ NJD",
-   "home_win_prob": 0.5781,
+   "home_win_prob": 0.5768,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6554,
-    "away_prob": 0.3446,
+    "home_prob": 0.6528,
+    "away_prob": 0.3472,
     "books": 6
    },
    "model_home_win_prob": 0.5008,
