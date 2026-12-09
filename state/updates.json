@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.10",
-   "date": "2026-12-05",
-   "n": 10,
-   "utc": "2026-12-05T19:16:32Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (no report) -> Jake Allen (Confirmed), reported by Amanda Stein; NJD lineup changed on Daily Faceoff (DFO Projections); LAK goalie: Darcy Kuemper (no report) -> Anton Forsberg (Confirmed), reported by Zach Dooley",
-   "changes": [
-    "LAK goalie: Darcy Kuemper (projected) to Anton Forsberg (confirmed)",
-    "NJD goalie: Connor Hellebuyck (projected) to Jake Allen (confirmed)",
-    "NJD @ PIT: NJD win chance 54.1% to 50.9%",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Brenden Dillon (NJD)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Nick Robertson (PIT)",
-    "Injury list: removed Jared McCann (SEA)",
-    "Injury list: 14 more changes",
-    "Lines changed: LAK, NJD"
-   ]
-  },
-  {
    "id": "2026-12-05.11",
    "date": "2026-12-05",
    "n": 11,
@@ -948,6 +928,27 @@
     "Injury list: added Mavrik Bourque (NSH, OUT)",
     "Injury list: Fedor Svechkov (COL) DTD to OUT",
     "Lines changed: NSH"
+   ]
+  },
+  {
+   "id": "2026-12-09.1",
+   "date": "2026-12-09",
+   "n": 1,
+   "utc": "2026-12-09T15:01:28Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Wed, Dec 9: 3 games",
+    "New Game Score (latest finished game): BOS, CAR, CGY, CHI, COL, EDM, FLA, MIN, MTL, NSH, NYR, PIT, SEA, SJS, STL, VGK",
+    "Game Score rescored with newer inputs: ANA, OTT, PHI, WPG",
+    "Season record: 10 more games settled (495 in all)",
+    "Model learning cycle 45 run",
+    "Injury list: added William Carrier (CAR, DTD)",
+    "Injury list: added William Wallinder (DET, DTD)",
+    "Injury list: added Lars Eller (FLA, DTD)",
+    "Injury list: added Mackie Samoskevich (SEA, DTD)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Brayden Pachal (CGY)",
+    "Injury list: 28 more changes"
    ]
   }
  ]
