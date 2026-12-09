@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.1",
-   "date": "2026-12-06",
-   "n": 1,
-   "utc": "2026-12-06T15:01:15Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Sun, Dec 6: 6 games",
-    "New Game Score (latest finished game): CAR, DAL, LAK, MIN, PHI, TOR, UTA, VAN",
-    "Game Score rescored with newer inputs: COL, NYR, OTT, TBL, VGK, WPG",
-    "Season record: 12 more games settled (475 in all)",
-    "Model learning cycle 43 run",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Nino Niederreiter (NSH, DTD)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: added Dillon Dube (STL, IR)",
-    "Injury list: added Tyler Tucker (STL, IR)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-06.2",
    "date": "2026-12-06",
    "n": 2,
@@ -929,6 +908,23 @@
     "Injury list: removed Alexander Romanov (NYI)",
     "Injury list: removed Oliver Bjorkstrand (NYR)",
     "Injury list: 13 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-09.11",
+   "date": "2026-12-09",
+   "n": 11,
+   "utc": "2026-12-09T23:45:56Z",
+   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (Likely) -> Connor Hellebuyck (Confirmed), reported by Amanda Stein",
+   "changes": [
+    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: 12 more changes"
    ]
   }
  ]
