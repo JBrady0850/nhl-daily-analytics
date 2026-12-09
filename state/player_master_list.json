@@ -1541,14 +1541,6 @@
 },
 {
 "team": "COL",
-"name": "Adam Beckman",
-"player_id": "8481550",
-"position": "L",
-"role": "skater",
-"jersey": 34
-},
-{
-"team": "COL",
 "name": "Artturi Lehkonen",
 "player_id": "8477476",
 "position": "L",
@@ -1570,14 +1562,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 71
-},
-{
-"team": "COL",
-"name": "Taylor Makar",
-"player_id": "8482953",
-"position": "L",
-"role": "skater",
-"jersey": 16
 },
 {
 "team": "COL",
@@ -3133,6 +3117,14 @@
 },
 {
 "team": "NJD",
+"name": "Ben Steeves",
+"player_id": "8484834",
+"position": "L",
+"role": "skater",
+"jersey": 37
+},
+{
+"team": "NJD",
 "name": "Jesper Bratt",
 "player_id": "8479407",
 "position": "L",
@@ -3562,6 +3554,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 18
+},
+{
+"team": "NYI",
+"name": "Quinn Finley",
+"player_id": "8483441",
+"position": "L",
+"role": "skater",
+"jersey": null
 },
 {
 "team": "NYI",

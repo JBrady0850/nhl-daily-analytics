@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.12",
-   "date": "2026-12-05",
-   "n": 12,
-   "utc": "2026-12-05T19:45:59Z",
-   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Mike Heika; NJD lineup changed on Daily Faceoff (Amanda Stein)",
-   "changes": [
-    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
-    "Lines changed: DAL, NJD"
-   ]
-  },
-  {
    "id": "2026-12-05.13",
    "date": "2026-12-05",
    "n": 13,
@@ -950,6 +939,20 @@
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: 13 more changes",
     "Lines changed: COL"
+   ]
+  },
+  {
+   "id": "2026-12-09.3",
+   "date": "2026-12-09",
+   "n": 3,
+   "utc": "2026-12-09T15:46:09Z",
+   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Alex Nedeljkovic (no report)",
+   "changes": [
+    "SJS goalie: Yaroslav Askarov (projected) to Alex Nedeljkovic (projected)",
+    "SJS @ LAK: LAK win chance 61.8% to 65.0%",
+    "Injury list: added William Wallinder (DET, DTD)",
+    "Injury list: removed Logan Stanley (NYI)",
+    "Lines changed: ANA, CHI, COL, NYR, VGK, WPG"
    ]
   }
  ]
