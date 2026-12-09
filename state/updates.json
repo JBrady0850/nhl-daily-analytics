@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.13",
-   "date": "2026-12-05",
-   "n": 13,
-   "utc": "2026-12-05T21:52:22Z",
-   "why": "Game-day watch: NYR goalie: Dylan Garand (no report) -> Joonas Korpisalo (Confirmed), reported by Mollie Walker",
-   "changes": [
-    "Final: CBJ 2, NSH 1, the pick lost",
-    "NYR goalie: Dylan Garand (projected) to Joonas Korpisalo (confirmed)",
-    "Final: DET 3, BOS 6, the pick won",
-    "Final: FLA 2, MTL 4, the pick lost",
-    "New Game Score (latest finished game): BOS, CBJ, DET, FLA, MTL, NSH",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Nick Robertson (PIT)",
-    "Injury list: removed Jared McCann (SEA)",
-    "Injury list: removed Torey Krug (STL)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-05.14",
    "date": "2026-12-05",
    "n": 14,
@@ -953,6 +932,18 @@
     "Injury list: added William Wallinder (DET, DTD)",
     "Injury list: removed Logan Stanley (NYI)",
     "Lines changed: ANA, CHI, COL, NYR, VGK, WPG"
+   ]
+  },
+  {
+   "id": "2026-12-09.4",
+   "date": "2026-12-09",
+   "n": 4,
+   "utc": "2026-12-09T16:01:02Z",
+   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Lia Assimakopoulos; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Stephen Whyno",
+   "changes": [
+    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
+    "Injury list: added Adam Pelech (NYI, DTD)",
+    "Lines changed: MIN"
    ]
   }
  ]
