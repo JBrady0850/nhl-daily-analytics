@@ -31,12 +31,12 @@
   },
   {
    "matchup": "CHI @ PIT",
-   "home_win_prob": 0.6568,
+   "home_win_prob": 0.6587,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6771,
-    "away_prob": 0.3229,
+    "home_prob": 0.6809,
+    "away_prob": 0.3191,
     "books": 6
    },
    "model_home_win_prob": 0.6365,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "NSH @ CGY",
-   "home_win_prob": 0.43,
+   "home_win_prob": 0.4303,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4265,
-    "away_prob": 0.5735,
+    "home_prob": 0.4271,
+    "away_prob": 0.5729,
     "books": 6
    },
    "model_home_win_prob": 0.4335,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "EDM @ MIN",
-   "home_win_prob": 0.5574,
+   "home_win_prob": 0.5585,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5918,
-    "away_prob": 0.4082,
+    "home_prob": 0.5939,
+    "away_prob": 0.4061,
     "books": 6
    },
    "model_home_win_prob": 0.523,
@@ -198,34 +198,6 @@
    }
   },
   {
-   "matchup": "COL @ STL",
-   "home_win_prob": 0.4548,
-   "tier": "MODERATE",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.4897,
-    "away_prob": 0.5103,
-    "books": 6
-   },
-   "model_home_win_prob": 0.4199,
-   "home_pillars": {
-    "p1_form": -6.844,
-    "p2_absence": -2.393,
-    "p3_motivation": 0.055,
-    "p4_gvi": 1.883,
-    "p5_friction": 2.841,
-    "adj_raa": 45.542
-   },
-   "away_pillars": {
-    "p1_form": 13.404,
-    "p2_absence": -3.169,
-    "p3_motivation": 0.055,
-    "p4_gvi": 1.543,
-    "p5_friction": -2.841,
-    "adj_raa": 58.993
-   }
-  },
-  {
    "matchup": "PHI @ WPG",
    "home_win_prob": 0.5416,
    "tier": "MODERATE",
@@ -251,6 +223,34 @@
     "p4_gvi": -4.395,
     "p5_friction": 0.555,
     "adj_raa": 38.024
+   }
+  },
+  {
+   "matchup": "COL @ STL",
+   "home_win_prob": 0.471,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.4918,
+    "away_prob": 0.5082,
+    "books": 6
+   },
+   "model_home_win_prob": 0.4503,
+   "home_pillars": {
+    "p1_form": -6.844,
+    "p2_absence": -2.393,
+    "p3_motivation": 0.055,
+    "p4_gvi": 1.883,
+    "p5_friction": 2.841,
+    "adj_raa": 45.542
+   },
+   "away_pillars": {
+    "p1_form": 13.404,
+    "p2_absence": -3.169,
+    "p3_motivation": 0.055,
+    "p4_gvi": -3.194,
+    "p5_friction": -2.841,
+    "adj_raa": 54.255
    }
   },
   {

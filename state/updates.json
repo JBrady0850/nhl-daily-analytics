@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.7",
-   "date": "2026-12-05",
-   "n": 7,
-   "utc": "2026-12-05T17:46:33Z",
-   "why": "Game-day watch: PHI goalie: Dan Vladar (no report) -> Joseph Woll (Confirmed), reported by Philadelphia Flyers; MIN goalie: Jesper Wallstedt (no report) -> Filip Gustavsson (Likely), reported by Michael Russo; CBJ goalie: Cam Talbot (no report) -> Cam Talbot (Confirmed), reported by Dave Maetzold...",
-   "changes": [
-    "PHI goalie: Dan Vladar (projected) to Joseph Woll (confirmed)",
-    "MIN goalie: Jesper Wallstedt (projected) to Filip Gustavsson (projected)",
-    "CBJ goalie: Cam Talbot (projected) to Cam Talbot (confirmed)",
-    "Injury list: added Conor Garland (CBJ, IR)",
-    "Injury list: added Mathieu Olivier (CBJ, OUT)",
-    "Injury list: added Gavin Brindley (COL, DTD)",
-    "Injury list: added Brenden Dillon (NJD, OUT)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: 22 more changes",
-    "Lines changed: CBJ, CGY, DET, MTL, PHI, TBL"
-   ]
-  },
-  {
    "id": "2026-12-05.8",
    "date": "2026-12-05",
    "n": 8,
@@ -953,6 +933,20 @@
     "Injury list: Tim Washe (ANA) DTD to OUT",
     "Injury list: Ivan Demidov (MTL) DTD to OUT",
     "Lines changed: MTL, NYR, PHI, WPG"
+   ]
+  },
+  {
+   "id": "2026-12-08.22",
+   "date": "2026-12-08",
+   "n": 22,
+   "utc": "2026-12-09T00:31:44Z",
+   "why": "Game-day watch: COL goalie: Scott Wedgewood (Likely) -> Ilya Nabokov (Confirmed), reported by Conor McGahey",
+   "changes": [
+    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
+    "COL goalie: Scott Wedgewood (projected) to Ilya Nabokov (confirmed)",
+    "Injury list: added Alex Iafallo (WPG, OUT)",
+    "Injury list: removed Kaiden Guhle (MTL)",
+    "Injury list: removed Hendrix Lapierre (PIT)"
    ]
   }
  ]
