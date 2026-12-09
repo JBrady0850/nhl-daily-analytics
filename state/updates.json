@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.15",
-   "date": "2026-12-05",
-   "n": 15,
-   "utc": "2026-12-05T22:46:05Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Dan Vladar (PHI, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: 15 more changes"
-   ]
-  },
-  {
    "id": "2026-12-05.16",
    "date": "2026-12-05",
    "n": 16,
@@ -948,6 +932,24 @@
     "Injury list: removed Oliver Bjorkstrand (NYR)",
     "Injury list: 13 more changes",
     "Lines changed: DAL, NJD, NYI, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-09.6",
+   "date": "2026-12-09",
+   "n": 6,
+   "utc": "2026-12-09T17:46:05Z",
+   "why": "Game-day watch: TOR goalie: Sergei Bobrovsky (Likely) -> Sergei Bobrovsky (Confirmed), reported by Anna Dua",
+   "changes": [
+    "TOR goalie: Sergei Bobrovsky (projected) to Sergei Bobrovsky (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: 16 more changes",
+    "Lines changed: NJD, TBL"
    ]
   }
  ]
