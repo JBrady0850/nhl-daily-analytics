@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.19",
-   "date": "2026-12-05",
-   "n": 19,
-   "utc": "2026-12-06T02:46:31Z",
-   "why": "Game-day watch: VAN goalie: Kevin Lankinen (no report) -> Kevin Lankinen (Confirmed), reported by Jeff Paterson; VAN lineup changed on Daily Faceoff (Brendan Batchelor); UTA lineup changed on Daily Faceoff (Utah Mammoth)",
-   "changes": [
-    "VAN goalie: Kevin Lankinen (projected) to Kevin Lankinen (confirmed)",
-    "Final: COL 4, NYR 3 in overtime, the pick won",
-    "Final: WPG 2, VGK 3, the pick won",
-    "Final: TBL 0, OTT 4, the pick won",
-    "New Game Score (latest finished game): COL, NYR, OTT, TBL, VGK, WPG",
-    "Game Score rescored with newer inputs: BOS, CBJ, CGY, DET, FLA, MTL, NJD, NSH, PIT, WSH",
-    "Injury list: added Yakov Trenin (MIN, OUT)",
-    "Injury list: added Warren Foegele (OTT, DTD)",
-    "Injury list: added Emil Lilleberg (TBL, DTD)",
-    "Injury list: added Jake DeBrusk (VAN, DTD)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "3 more changes"
-   ]
-  },
-  {
    "id": "2026-12-06.1",
    "date": "2026-12-06",
    "n": 1,
@@ -932,6 +911,24 @@
    "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Yaroslav Askarov (Likely), reported by Curtis Pashelka; DET lineup changed on Daily Faceoff (Ansar Khan)",
    "changes": [
     "Lines changed: NJD"
+   ]
+  },
+  {
+   "id": "2026-12-09.10",
+   "date": "2026-12-09",
+   "n": 10,
+   "utc": "2026-12-09T23:16:21Z",
+   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Yaroslav Askarov (Likely), reported by Curtis Pashelka; DET lineup changed on Daily Faceoff (Ansar Khan)",
+   "changes": [
+    "SJS goalie: Alex Nedeljkovic (projected) to Yaroslav Askarov (projected)",
+    "SJS @ LAK: LAK win chance 65.1% to 61.9%",
+    "Injury list: added William Wallinder (DET, DTD)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: 13 more changes"
    ]
   }
  ]

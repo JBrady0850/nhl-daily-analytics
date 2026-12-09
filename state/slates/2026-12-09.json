@@ -31,7 +31,7 @@
   },
   {
    "matchup": "SJS @ LAK",
-   "home_win_prob": 0.651,
+   "home_win_prob": 0.6189,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
@@ -39,7 +39,7 @@
     "away_prob": 0.3422,
     "books": 6
    },
-   "model_home_win_prob": 0.6442,
+   "model_home_win_prob": 0.58,
    "home_pillars": {
     "p1_form": -0.245,
     "p2_absence": -2.804,
@@ -52,9 +52,9 @@
     "p1_form": -3.982,
     "p2_absence": -5.117,
     "p3_motivation": 0.421,
-    "p4_gvi": -8.691,
+    "p4_gvi": 1.679,
     "p5_friction": -3.951,
-    "adj_raa": 28.68
+    "adj_raa": 39.05
    }
   },
   {
