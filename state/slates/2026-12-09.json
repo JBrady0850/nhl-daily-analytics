@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "TOR @ DAL",
-   "home_win_prob": 0.6771,
+   "home_win_prob": 0.6796,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.63,
-    "away_prob": 0.37,
+    "home_prob": 0.6351,
+    "away_prob": 0.3649,
     "books": 6
    },
    "model_home_win_prob": 0.7242,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "SJS @ LAK",
-   "home_win_prob": 0.6188,
+   "home_win_prob": 0.6184,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6577,
-    "away_prob": 0.3423,
+    "home_prob": 0.6569,
+    "away_prob": 0.3431,
     "books": 6
    },
    "model_home_win_prob": 0.58,

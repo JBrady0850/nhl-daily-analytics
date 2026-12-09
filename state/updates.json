@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.11",
-   "date": "2026-12-05",
-   "n": 11,
-   "utc": "2026-12-05T19:31:06Z",
-   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Mike Heika",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 13 more changes"
-   ]
-  },
-  {
    "id": "2026-12-05.12",
    "date": "2026-12-05",
    "n": 12,
@@ -949,6 +933,23 @@
     "Injury list: removed Matt Grzelcyk (BUF)",
     "Injury list: removed Brayden Pachal (CGY)",
     "Injury list: 28 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-09.2",
+   "date": "2026-12-09",
+   "n": 2,
+   "utc": "2026-12-09T15:32:23Z",
+   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Alex Nedeljkovic (no report)",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: 13 more changes",
+    "Lines changed: COL"
    ]
   }
  ]

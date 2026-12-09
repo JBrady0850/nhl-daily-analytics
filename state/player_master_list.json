@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-09",
-"count": 810,
+"count": 811,
 "players": [
 {
 "team": "ANA",
@@ -3082,6 +3082,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 7
+},
+{
+"team": "NJD",
+"name": "Ethan Edwards",
+"player_id": "8482194",
+"position": "D",
+"role": "skater",
+"jersey": 73
 },
 {
 "team": "NJD",
