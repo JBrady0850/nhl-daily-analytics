@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-05.17",
-   "date": "2026-12-05",
-   "n": 17,
-   "utc": "2026-12-05T23:47:36Z",
-   "why": "Game-day watch: CAR goalie: Brandon Bussi (Likely) -> Brandon Bussi (Confirmed), reported by Ryan Henkel; NYR lineup changed on Daily Faceoff (Vince Mercogliano); WPG goalie: Stuart Skinner (no report) -> Nico Daws (Confirmed), reported by Hannah Kirkell; VGK goalie: Carter Hart (no report) -> Ca...",
-   "changes": [
-    "Injury list: added Brett Pesce (NJD, DTD)",
-    "Injury list: added Nic Dowd (VGK, OUT)",
-    "Injury list: removed Conor Garland (CBJ)",
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: removed Gavin Brindley (COL)",
-    "Injury list: removed Gabriel Perreault (NYR)",
-    "Injury list: 5 more changes"
-   ]
-  },
-  {
    "id": "2026-12-05.18",
    "date": "2026-12-05",
    "n": 18,
@@ -947,6 +931,18 @@
    "why": "Game-day watch: LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
    "changes": [
     "Lines changed: UTA"
+   ]
+  },
+  {
+   "id": "2026-12-09.8",
+   "date": "2026-12-09",
+   "n": 8,
+   "utc": "2026-12-09T22:47:27Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Injury list: added David Pastrnak (BOS, IR)",
+    "Injury list: removed William Wallinder (DET)",
+    "Injury list: Tim Washe (ANA) OUT to IR"
    ]
   }
  ]

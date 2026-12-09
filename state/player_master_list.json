@@ -1,8 +1,16 @@
 {
 "season": "20262027",
 "generated": "2026-12-09",
-"count": 809,
+"count": 810,
 "players": [
+{
+"team": "ANA",
+"name": "Anton Wahlberg",
+"player_id": "8484238",
+"position": "C",
+"role": "skater",
+"jersey": 24
+},
 {
 "team": "ANA",
 "name": "Leo Carlsson",
@@ -186,6 +194,14 @@
 "position": "R",
 "role": "skater",
 "jersey": 19
+},
+{
+"team": "BOS",
+"name": "Alex Steeves",
+"player_id": "8482634",
+"position": "C",
+"role": "skater",
+"jersey": 21
 },
 {
 "team": "BOS",
@@ -3570,14 +3586,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 38
-},
-{
-"team": "NYR",
-"name": "Carey Terrance",
-"player_id": "8484236",
-"position": "C",
-"role": "skater",
-"jersey": 62
 },
 {
 "team": "NYR",
