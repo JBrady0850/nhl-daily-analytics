@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.11",
-   "date": "2026-12-06",
-   "n": 11,
-   "utc": "2026-12-06T22:46:23Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Final: SJS 2, PIT 3 in overtime, the pick won",
-    "New Game Score (latest finished game): PIT, SJS",
-    "Injury list: removed Josh Manson (COL)",
-    "Injury list: removed Matt Duchene (DAL)",
-    "Injury list: removed Simon Edvinsson (DET)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Anthony Mantha (NJD)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: 11 more changes"
-   ]
-  },
-  {
    "id": "2026-12-06.12",
    "date": "2026-12-06",
    "n": 12,
@@ -943,6 +925,17 @@
     "Injury list: Chris Kreider (MTL) IR to LTIR",
     "Injury list: Mackie Samoskevich (SEA) DTD to IR",
     "Lines changed: BOS, CBJ, NYR, SEA"
+   ]
+  },
+  {
+   "id": "2026-12-10.8",
+   "date": "2026-12-10",
+   "n": 8,
+   "utc": "2026-12-10T18:46:32Z",
+   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Likely), reported by John Walton",
+   "changes": [
+    "Injury list: Evan Rodrigues (NJD) OUT to DTD",
+    "Injury list: Oliver Ekman-Larsson (TOR) OUT to DTD"
    ]
   }
  ]
