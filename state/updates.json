@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.10",
-   "date": "2026-12-06",
-   "n": 10,
-   "utc": "2026-12-06T21:42:46Z",
-   "why": "Game-day watch: NSH goalie: Justus Annunen (no report) -> Justus Annunen (Confirmed), reported by Nashville Predators",
-   "changes": [
-    "NSH goalie: Justus Annunen (projected) to Justus Annunen (confirmed)",
-    "Injury list: added Josh Manson (COL, LTIR)",
-    "Injury list: added Matt Duchene (DAL, LTIR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: 11 more changes"
-   ]
-  },
-  {
    "id": "2026-12-06.11",
    "date": "2026-12-06",
    "n": 11,
@@ -943,6 +926,23 @@
     "Injury list: added Mathieu Olivier (CBJ, IR)",
     "Injury list: added Brayden Pachal (CGY, DTD)",
     "4 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-10.7",
+   "date": "2026-12-10",
+   "n": 7,
+   "utc": "2026-12-10T18:01:19Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Jeff Paterson; PIT goalie: Sergei Murashov (no report) -> Arturs Silovs (Confirmed), reported by King Jemison; UTA goalie: Sebastian Cossa (no report) -> Karel Vejmelka (Likely), reported by Cole Ba...",
+   "changes": [
+    "PIT goalie: Sergei Murashov (projected) to Arturs Silovs (confirmed)",
+    "UTA goalie: Sebastian Cossa (projected) to Karel Vejmelka (projected)",
+    "Injury list: removed Mika Zibanejad (NYR)",
+    "Injury list: Will Borgen (BOS) DTD to OUT",
+    "Injury list: Tanner Jeannot (BOS) DTD to OUT",
+    "Injury list: Chris Kreider (MTL) IR to LTIR",
+    "Injury list: Mackie Samoskevich (SEA) DTD to IR",
+    "Lines changed: BOS, CBJ, NYR, SEA"
    ]
   }
  ]
