@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-10",
-"count": 809,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -3138,14 +3138,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 63
-},
-{
-"team": "NJD",
-"name": "Riley Tufte",
-"player_id": "8479362",
-"position": "L",
-"role": "skater",
-"jersey": 10
 },
 {
 "team": "NJD",
