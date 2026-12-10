@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.9",
-   "date": "2026-12-06",
-   "n": 9,
-   "utc": "2026-12-06T21:16:13Z",
-   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Jordan Binnington (Confirmed), reported by Lou Korac",
-   "changes": [
-    "STL goalie: Joel Hofer (projected) to Jordan Binnington (confirmed)",
-    "NSH @ STL: STL win chance 54.6% to 51.4%",
-    "Injury list: added Mason Marchment (SJS, OUT)",
-    "Injury list: removed A.J. Greer (ANA)",
-    "Injury list: Pavel Buchnevich (STL) DTD to OUT",
-    "Lines changed: PIT, SJS"
-   ]
-  },
-  {
    "id": "2026-12-06.10",
    "date": "2026-12-06",
    "n": 10,
@@ -937,6 +922,27 @@
    "changes": [
     "Injury list: added David Reinbacher (MTL, OUT)",
     "Injury list: removed Mike Matheson (MTL)"
+   ]
+  },
+  {
+   "id": "2026-12-10.6",
+   "date": "2026-12-10",
+   "n": 6,
+   "utc": "2026-12-10T17:16:17Z",
+   "why": "Game-day watch: CHI goalie: Drew Commesso (no report) -> Drew Commesso (Likely), reported by Mark Lazerus; BOS goalie: Michael DiPietro (no report) -> Michael DiPietro (Confirmed), reported by Jim McBride; MIN goalie: Filip Gustavsson (no report) -> Filip Gustavsson (Confirmed), reported by Micha...",
+   "changes": [
+    "BOS goalie: Michael DiPietro (projected) to Michael DiPietro (confirmed)",
+    "CGY goalie: Devin Cooley (projected) to Dustin Wolf (confirmed)",
+    "MIN goalie: Filip Gustavsson (projected) to Filip Gustavsson (confirmed)",
+    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
+    "EDM goalie: Devon Levi (projected) to Tristan Jarry (confirmed)",
+    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
+    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
+    "Injury list: added Will Borgen (BOS, DTD)",
+    "Injury list: added Tanner Jeannot (BOS, DTD)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "4 more changes"
    ]
   }
  ]
