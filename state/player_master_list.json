@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-10",
-"count": 808,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -466,14 +466,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 48
-},
-{
-"team": "BUF",
-"name": "Caleb Jones",
-"player_id": "8478452",
-"position": "D",
-"role": "skater",
-"jersey": null
 },
 {
 "team": "BUF",

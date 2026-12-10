@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.14",
-   "date": "2026-12-06",
-   "n": 14,
-   "utc": "2026-12-07T00:46:01Z",
-   "why": "Game-day watch: BUF goalie: Ukko-Pekka Luukkonen (no report) -> Ukko-Pekka Luukkonen (Confirmed), reported by Mike Harrington; SEA goalie: Joey Daccord (no report) -> Nikke Kokko (Confirmed), reported by Mike Harrington; ANA goalie: Lukas Dostal (no report) -> Lukas Dostal (Confirmed), reported b...",
-   "changes": [
-    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
-    "SEA goalie: Joey Daccord (projected) to Nikke Kokko (confirmed)",
-    "ANA goalie: Lukas Dostal (projected) to Lukas Dostal (confirmed)",
-    "Injury list: Zack Bolduc (MTL) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-12-07.1",
    "date": "2026-12-07",
    "n": 1,
@@ -937,6 +924,23 @@
     "Injury list: removed Mavrik Bourque (NSH)",
     "Injury list: Scott Wedgewood (COL) DTD to OUT",
     "Lines changed: ANA, NSH"
+   ]
+  },
+  {
+   "id": "2026-12-10.11",
+   "date": "2026-12-10",
+   "n": 11,
+   "utc": "2026-12-10T22:47:53Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 9 more changes",
+    "Lines changed: BUF"
    ]
   }
  ]
