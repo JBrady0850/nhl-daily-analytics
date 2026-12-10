@@ -171,12 +171,12 @@
   },
   {
    "matchup": "MIN @ CBJ",
-   "home_win_prob": 0.4262,
+   "home_win_prob": 0.4273,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4254,
-    "away_prob": 0.5746,
+    "home_prob": 0.4275,
+    "away_prob": 0.5725,
     "books": 6
    },
    "model_home_win_prob": 0.427,
@@ -227,12 +227,12 @@
   },
   {
    "matchup": "CGY @ NYI",
-   "home_win_prob": 0.5516,
+   "home_win_prob": 0.5524,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6074,
-    "away_prob": 0.3926,
+    "home_prob": 0.6089,
+    "away_prob": 0.3911,
     "books": 6
    },
    "model_home_win_prob": 0.4958,

@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.8",
-   "date": "2026-12-06",
-   "n": 8,
-   "utc": "2026-12-06T18:46:14Z",
-   "why": "Game-day watch: PIT lineup changed on Daily Faceoff (Projected)",
-   "changes": [
-    "Injury list: added Hendrix Lapierre (PIT, OUT)",
-    "Lines changed: PIT"
-   ]
-  },
-  {
    "id": "2026-12-06.9",
    "date": "2026-12-06",
    "n": 9,
@@ -937,6 +926,17 @@
     "Injury list: added Nick Robertson (PIT, IR)",
     "Injury list: 11 more changes",
     "Lines changed: TBL"
+   ]
+  },
+  {
+   "id": "2026-12-10.5",
+   "date": "2026-12-10",
+   "n": 5,
+   "utc": "2026-12-10T16:47:55Z",
+   "why": "Game-day watch: MIN goalie: Filip Gustavsson (no report) -> Filip Gustavsson (Confirmed), reported by Michael Russo; CBJ goalie: Jet Greaves (Likely) -> Jet Greaves (Confirmed), reported by Aaron Portzline; EDM goalie: Devon Levi (no report) -> Tristan Jarry (Likely), reported by Mark Spector; CG...",
+   "changes": [
+    "Injury list: added David Reinbacher (MTL, OUT)",
+    "Injury list: removed Mike Matheson (MTL)"
    ]
   }
  ]
