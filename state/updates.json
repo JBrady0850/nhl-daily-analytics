@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.2",
-   "date": "2026-12-06",
-   "n": 2,
-   "utc": "2026-12-06T15:31:18Z",
-   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Likely), reported by CHGO Blackhawks",
-   "changes": [
-    "Injury list: removed Jakub Dvorak (LAK)",
-    "Lines changed: NYR"
-   ]
-  },
-  {
    "id": "2026-12-06.3",
    "date": "2026-12-06",
    "n": 3,
@@ -925,6 +914,17 @@
     "Injury list: added Oliver Bjorkstrand (NYR, IR)",
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: 12 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-09.12",
+   "date": "2026-12-09",
+   "n": 12,
+   "utc": "2026-12-10T00:32:27Z",
+   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (Likely) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng",
+   "changes": [
+    "Injury list: removed William Wallinder (DET)",
+    "Injury list: Oliver Ekman-Larsson (TOR) DTD to OUT"
    ]
   }
  ]
