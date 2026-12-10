@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.4",
-   "date": "2026-12-06",
-   "n": 4,
-   "utc": "2026-12-06T16:16:14Z",
-   "why": "Game-day watch: MTL goalie: Jakub Dobes (no report) -> Jakub Dobes (Confirmed), reported by Renaud Lavoie",
-   "changes": [
-    "MTL goalie: Jakub Dobes (projected) to Jakub Dobes (confirmed)",
-    "Injury list: removed Josh Manson (COL)",
-    "Injury list: removed Matt Duchene (DAL)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Anthony Mantha (NJD)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: 10 more changes"
-   ]
-  },
-  {
    "id": "2026-12-06.5",
    "date": "2026-12-06",
    "n": 5,
@@ -926,6 +909,26 @@
     "Injury list: removed Igor Shesterkin (NYR)",
     "Injury list: 12 more changes",
     "Lines changed: DET"
+   ]
+  },
+  {
+   "id": "2026-12-10.1",
+   "date": "2026-12-10",
+   "n": 1,
+   "utc": "2026-12-10T15:01:44Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Thu, Dec 10: 11 games",
+    "New Game Score (latest finished game): DAL, DET, LAK, NJD, SJS, TOR",
+    "Season record: 3 more games settled (498 in all)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Jonah Gadjovich (FLA, IR)",
+    "Injury list: added Chris Kreider (MTL, IR)",
+    "Injury list: added Nino Niederreiter (NSH, DTD)",
+    "Injury list: 14 more changes",
+    "Lines changed: BOS, DET, NYI, SJS, VAN"
    ]
   }
  ]

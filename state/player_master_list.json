@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-10",
-"count": 811,
+"count": 810,
 "players": [
 {
 "team": "ANA",
@@ -3569,7 +3569,7 @@
 "player_id": "8483441",
 "position": "L",
 "role": "skater",
-"jersey": null
+"jersey": 12
 },
 {
 "team": "NYI",
@@ -3618,14 +3618,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 90
-},
-{
-"team": "NYR",
-"name": "Justin Dowling",
-"player_id": "8475413",
-"position": "C",
-"role": "skater",
-"jersey": 37
 },
 {
 "team": "NYR",
