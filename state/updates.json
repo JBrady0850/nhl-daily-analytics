@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-07.2",
-   "date": "2026-12-07",
-   "n": 2,
-   "utc": "2026-12-07T15:46:06Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Confirmed), reported by Amanda Stein",
-   "changes": [
-    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Matt Duchene (DAL, LTIR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: 16 more changes",
-    "Lines changed: BUF"
-   ]
-  },
-  {
    "id": "2026-12-07.3",
    "date": "2026-12-07",
    "n": 3,
@@ -938,6 +920,19 @@
     "Injury list: removed Anthony Mantha (NJD)",
     "Injury list: 9 more changes",
     "Lines changed: BUF"
+   ]
+  },
+  {
+   "id": "2026-12-10.13",
+   "date": "2026-12-10",
+   "n": 13,
+   "utc": "2026-12-10T23:46:34Z",
+   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Confirmed), reported by Benjamin Pierce; TBL lineup changed on Daily Faceoff (Benjamin Pierce); PIT lineup changed on Daily Faceoff (@penguins); CBJ lineup changed on Daily Faceoff (@BlueJacketsNHL); BUF lineup chan...",
+   "changes": [
+    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
+    "Injury list: removed Tyson Kozak (BUF)",
+    "Injury list: removed Nicholas Robertson (PIT)",
+    "Lines changed: BUF, CBJ, PIT, TBL"
    ]
   }
  ]
