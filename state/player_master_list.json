@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-10",
-"count": 810,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -3893,14 +3893,6 @@
 },
 {
 "team": "OTT",
-"name": "Carter Yakemchuk",
-"player_id": "8484759",
-"position": "D",
-"role": "skater",
-"jersey": 26
-},
-{
-"team": "OTT",
 "name": "Jake Sanderson",
 "player_id": "8482105",
 "position": "D",
@@ -5522,14 +5514,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 20
-},
-{
-"team": "UTA",
-"name": "Artem Duda",
-"player_id": "8483436",
-"position": "D",
-"role": "skater",
-"jersey": 84
 },
 {
 "team": "UTA",

@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.5",
-   "date": "2026-12-06",
-   "n": 5,
-   "utc": "2026-12-06T17:16:14Z",
-   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Likely), reported by Bob Stauffer",
-   "changes": [
-    "Injury list: added Ryan Greene (CHI, OUT)",
-    "Injury list: added Josh Manson (COL, LTIR)",
-    "Injury list: added Matt Duchene (DAL, LTIR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: 12 more changes",
-    "Lines changed: EDM, VGK"
-   ]
-  },
-  {
    "id": "2026-12-06.6",
    "date": "2026-12-06",
    "n": 6,
@@ -929,6 +912,26 @@
     "Injury list: added Nino Niederreiter (NSH, DTD)",
     "Injury list: 14 more changes",
     "Lines changed: BOS, DET, NYI, SJS, VAN"
+   ]
+  },
+  {
+   "id": "2026-12-10.2",
+   "date": "2026-12-10",
+   "n": 2,
+   "utc": "2026-12-10T16:01:20Z",
+   "why": "Game-day watch: WPG goalie: Nico Daws (no report) -> Nico Daws (Confirmed), reported by Ken Wiebe; FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Florida Panthers; BUF goalie: Colten Ellis (no report) -> Colten Ellis (Likely), reported by Rachel Lenzi; NYI goa...",
+   "changes": [
+    "WPG goalie: Nico Daws (projected) to Nico Daws (confirmed)",
+    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
+    "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: 8 more changes",
+    "Lines changed: FLA, OTT, TBL"
    ]
   }
  ]
