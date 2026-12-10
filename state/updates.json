@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.7",
-   "date": "2026-12-06",
-   "n": 7,
-   "utc": "2026-12-06T18:16:21Z",
-   "why": "Game-day watch: EDM goalie: Devon Levi (Likely) -> Devon Levi (Confirmed), reported by Janson Duench; SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng; PIT goalie: Sergei Murashov (no report) -> Sergei Murashov (Confirmed), reported by Josh Getzoff",
-   "changes": [
-    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
-    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
-    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: removed Josh Manson (COL)",
-    "Injury list: removed Matt Duchene (DAL)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Anthony Mantha (NJD)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: 11 more changes"
-   ]
-  },
-  {
    "id": "2026-12-06.8",
    "date": "2026-12-06",
    "n": 8,
@@ -939,6 +920,23 @@
     "Injury list: removed Nikita Grebenkin (PHI)",
     "Injury list: 6 more changes",
     "Lines changed: OTT"
+   ]
+  },
+  {
+   "id": "2026-12-10.4",
+   "date": "2026-12-10",
+   "n": 4,
+   "utc": "2026-12-10T16:33:01Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (Likely) -> Jet Greaves (Confirmed), reported by Aaron Portzline; OTT goalie: Linus Ullmark (Likely) -> Linus Ullmark (Confirmed), reported by Alex Adams",
+   "changes": [
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Nick Robertson (PIT, IR)",
+    "Injury list: 11 more changes",
+    "Lines changed: TBL"
    ]
   }
  ]
