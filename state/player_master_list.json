@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-10",
-"count": 808,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -5602,14 +5602,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 72
-},
-{
-"team": "UTA",
-"name": "Daniil But",
-"player_id": "8484388",
-"position": "L",
-"role": "skater",
-"jersey": 50
 },
 {
 "team": "UTA",
