@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-06.13",
-   "date": "2026-12-06",
-   "n": 13,
-   "utc": "2026-12-06T23:45:59Z",
-   "why": "Game-day watch: CHI goalie: Spencer Knight (Likely) -> Spencer Knight (Confirmed), reported by Jack Bushman; CHI lineup changed on Daily Faceoff (Mark Lazerus); WPG goalie: Stuart Skinner (no report) -> Stuart Skinner (Confirmed), reported by Ken Wiebe; OTT goalie: Samuel Ersson (Likely) -> Samue...",
-   "changes": [
-    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
-    "WPG goalie: Stuart Skinner (projected) to Stuart Skinner (confirmed)",
-    "OTT goalie: Samuel Ersson (projected) to Samuel Ersson (confirmed)",
-    "Game Score rescored with newer inputs: PIT, SJS",
-    "Injury list: added Ivan Demidov (MTL, OUT)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Lines changed: CHI, MTL, OTT"
-   ]
-  },
-  {
    "id": "2026-12-06.14",
    "date": "2026-12-06",
    "n": 14,
@@ -939,6 +923,20 @@
     "Injury list: removed Nikita Grebenkin (PHI)",
     "Injury list: 7 more changes",
     "Lines changed: ANA, NJD"
+   ]
+  },
+  {
+   "id": "2026-12-10.10",
+   "date": "2026-12-10",
+   "n": 10,
+   "utc": "2026-12-10T20:31:37Z",
+   "why": "Game-day watch: VGK goalie: Carter Hart (no report) -> Carter Hart (Confirmed), reported by Vegas Golden Knights",
+   "changes": [
+    "VGK goalie: Carter Hart (projected) to Carter Hart (confirmed)",
+    "Injury list: removed Fedor Svechkov (COL)",
+    "Injury list: removed Mavrik Bourque (NSH)",
+    "Injury list: Scott Wedgewood (COL) DTD to OUT",
+    "Lines changed: ANA, NSH"
    ]
   }
  ]
