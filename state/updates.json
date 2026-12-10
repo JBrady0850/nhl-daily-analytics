@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-07.1",
-   "date": "2026-12-07",
-   "n": 1,
-   "utc": "2026-12-07T15:01:21Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Mon, Dec 7: 4 games",
-    "New Game Score (latest finished game): ANA, BUF, CHI, EDM, MTL, NSH, OTT, SEA, STL, WPG",
-    "Season record: 6 more games settled (481 in all)",
-    "Model learning cycle 44 run",
-    "Injury list: added Tim Washe (ANA, DTD)",
-    "Injury list: added Josh Norris (BUF, DTD)",
-    "Injury list: added Conor Garland (CBJ, DTD)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Gavin Brindley (COL, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: 30 more changes",
-    "Lines changed: NYI, SEA"
-   ]
-  },
-  {
    "id": "2026-12-07.2",
    "date": "2026-12-07",
    "n": 2,
@@ -939,6 +918,24 @@
     "Injury list: added Joe Veleno (NYR, LTIR)",
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 9 more changes",
+    "Lines changed: BUF"
+   ]
+  },
+  {
+   "id": "2026-12-10.12",
+   "date": "2026-12-10",
+   "n": 12,
+   "utc": "2026-12-10T23:01:39Z",
+   "why": "Game-day watch: CHI goalie: Drew Commesso (Likely) -> Drew Commesso (Confirmed), reported by Vinnie Parise; BUF lineup changed on Daily Faceoff (Heather Engel)",
+   "changes": [
+    "CHI goalie: Drew Commesso (projected) to Drew Commesso (confirmed)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Nino Niederreiter (NSH, DTD)",
+    "Injury list: added Logan Stanley (NYI, OUT)",
+    "Injury list: added Nicholas Robertson (PIT, IR)",
+    "Injury list: removed Anthony Mantha (NJD)",
     "Injury list: 9 more changes",
     "Lines changed: BUF"
    ]
