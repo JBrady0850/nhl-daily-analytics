@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "NSH @ VAN",
-   "home_win_prob": 0.2805,
+   "home_win_prob": 0.2827,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.2905,
-    "away_prob": 0.7095,
+    "home_prob": 0.2947,
+    "away_prob": 0.7053,
     "books": 6
    },
    "model_home_win_prob": 0.2706,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "WSH @ SEA",
-   "home_win_prob": 0.3301,
+   "home_win_prob": 0.3306,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.3653,
-    "away_prob": 0.6347,
+    "home_prob": 0.3661,
+    "away_prob": 0.6339,
     "books": 6
    },
    "model_home_win_prob": 0.295,
@@ -255,12 +255,12 @@
   },
   {
    "matchup": "STL @ UTA",
-   "home_win_prob": 0.5395,
-   "tier": "LOW",
+   "home_win_prob": 0.5412,
+   "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5848,
-    "away_prob": 0.4152,
+    "home_prob": 0.5882,
+    "away_prob": 0.4118,
     "books": 5
    },
    "model_home_win_prob": 0.4942,

@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-07.4",
-   "date": "2026-12-07",
-   "n": 4,
-   "utc": "2026-12-07T17:01:34Z",
-   "why": "Game-day watch: NYI lineup changed on Daily Faceoff (DFO Projections)",
-   "changes": [
-    "Injury list: removed Victor Hedman (TBL)",
-    "Injury list: Brett Pesce (NJD) DTD to OUT",
-    "Injury list: Nikita Kucherov (TBL) DTD to OUT",
-    "Injury list: Anthony Cirelli (TBL) DTD to OUT",
-    "Injury list: Sam O'Reilly (TBL) DTD to OUT",
-    "Lines changed: CAR, NYI"
-   ]
-  },
-  {
    "id": "2026-12-07.5",
    "date": "2026-12-07",
    "n": 5,
@@ -926,6 +911,26 @@
     "Injury list: Ivan Demidov (MTL) DTD to OUT",
     "Injury list: Sam O'Reilly (TBL) OUT to IR",
     "Lines changed: EDM, VGK"
+   ]
+  },
+  {
+   "id": "2026-12-10.15",
+   "date": "2026-12-10",
+   "n": 15,
+   "utc": "2026-12-11T01:46:23Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by Nashville Predators; VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Brooks Bratten; UTA goalie: Karel Vejmelka (Likely) -> Karel Vejmelka (Confirmed), reported by Cather...",
+   "changes": [
+    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
+    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
+    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
+    "Injury list: added Nikita Zadorov (BOS, DTD)",
+    "Injury list: added Anthony Mantha (NJD, LTIR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: 7 more changes",
+    "Lines changed: UTA"
    ]
   }
  ]
