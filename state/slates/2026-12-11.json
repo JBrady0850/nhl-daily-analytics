@@ -31,12 +31,12 @@
   },
   {
    "matchup": "NYR @ DET",
-   "home_win_prob": 0.6341,
+   "home_win_prob": 0.637,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5344,
-    "away_prob": 0.4656,
+    "home_prob": 0.5402,
+    "away_prob": 0.4598,
     "books": 6
    },
    "model_home_win_prob": 0.7338,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "LAK @ SJS",
-   "home_win_prob": 0.4475,
+   "home_win_prob": 0.4476,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4478,
-    "away_prob": 0.5522,
+    "home_prob": 0.448,
+    "away_prob": 0.552,
     "books": 6
    },
    "model_home_win_prob": 0.4472,

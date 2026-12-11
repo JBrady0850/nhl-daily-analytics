@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.1",
-   "date": "2026-12-08",
-   "n": 1,
-   "utc": "2026-12-08T15:02:56Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Tue, Dec 8: 10 games",
-    "New Game Score (latest finished game): CBJ, NJD, NYR, TBL, VAN, WSH",
-    "Game Score rescored with newer inputs: COL, NYI",
-    "Season record: 4 more games settled (485 in all)",
-    "Injury list: added Cody Glass (NJD, DTD)",
-    "Injury list: added Eeli Tolvanen (NYR, DTD)",
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: removed Gabriel Perreault (NYR)",
-    "Injury list: Fedor Svechkov (COL) OUT to DTD",
-    "Injury list: Brett Pesce (NJD) OUT to DTD",
-    "Injury list: 6 more changes"
-   ]
-  },
-  {
    "id": "2026-12-08.2",
    "date": "2026-12-08",
    "n": 2,
@@ -943,6 +923,17 @@
     "Injury list: removed Gabriel Perreault (NYR)",
     "Injury list: Brett Pesce (NJD) IR to LTIR",
     "Injury list: Cody Glass (NJD) OUT to IR"
+   ]
+  },
+  {
+   "id": "2026-12-11.9",
+   "date": "2026-12-11",
+   "n": 9,
+   "utc": "2026-12-11T23:16:03Z",
+   "why": "Game-day watch: NYR lineup changed on Daily Faceoff (Projected)",
+   "changes": [
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)"
    ]
   }
  ]
