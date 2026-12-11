@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-07.10",
-   "date": "2026-12-07",
-   "n": 10,
-   "utc": "2026-12-07T22:46:04Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: 13 more changes",
-    "Lines changed: CGY, WSH"
-   ]
-  },
-  {
    "id": "2026-12-07.11",
    "date": "2026-12-07",
    "n": 11,
@@ -932,6 +915,23 @@
     "CGY goalie: Devin Cooley (projected) to Devin Cooley (confirmed)",
     "Injury list: removed Amadeus Lombardi (NJD)",
     "Injury list: Kaiden Guhle (MTL) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-11.6",
+   "date": "2026-12-11",
+   "n": 6,
+   "utc": "2026-12-11T20:01:21Z",
+   "why": "Game-day watch: LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley; SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Likely), reported by Curtis Pashelka",
+   "changes": [
+    "Injury list: added Tyler Bertuzzi (CHI, DTD)",
+    "Injury list: added Nick Foligno (MIN, OUT)",
+    "Injury list: added Trevor van Riemsdyk (PIT, DTD)",
+    "Injury list: removed Alec Regula (EDM)",
+    "Injury list: removed Danila Yurov (MIN)",
+    "Injury list: Ivan Demidov (MTL) DTD to OUT",
+    "Injury list: 3 more changes",
+    "Lines changed: COL, MIN, NJD, NYR, TOR"
    ]
   }
  ]
