@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-07.3",
-   "date": "2026-12-07",
-   "n": 3,
-   "utc": "2026-12-07T16:16:24Z",
-   "why": "Game-day watch: COL goalie: Scott Wedgewood (no report) -> Ilya Nabokov (Confirmed), reported by Conor McGahey; NYI goalie: Ilya Sorokin (Likely) -> Ilya Sorokin (Confirmed), reported by Stefen Rosner; NYR goalie: Dylan Garand (no report) -> Joonas Korpisalo (Likely), reported by Colin Stephenson",
-   "changes": [
-    "COL goalie: Scott Wedgewood (projected) to Ilya Nabokov (confirmed)",
-    "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
-    "COL @ NYI: COL win chance 61.9% to 58.8%",
-    "NYR goalie: Dylan Garand (projected) to Joonas Korpisalo (projected)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Gavin Brindley (COL)",
-    "Injury list: removed Matt Duchene (DAL)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: 18 more changes",
-    "Lines changed: COL, NJD, NYR, TBL"
-   ]
-  },
-  {
    "id": "2026-12-07.4",
    "date": "2026-12-07",
    "n": 4,
@@ -933,6 +912,20 @@
     "Injury list: removed Tyson Kozak (BUF)",
     "Injury list: removed Nicholas Robertson (PIT)",
     "Lines changed: BUF, CBJ, PIT, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-10.14",
+   "date": "2026-12-10",
+   "n": 14,
+   "utc": "2026-12-11T00:46:34Z",
+   "why": "Game-day watch: UTA lineup changed on Daily Faceoff (Cole Bagley)",
+   "changes": [
+    "Injury list: removed Nick Schmaltz (UTA)",
+    "Injury list: removed John Marino (UTA)",
+    "Injury list: Ivan Demidov (MTL) DTD to OUT",
+    "Injury list: Sam O'Reilly (TBL) OUT to IR",
+    "Lines changed: EDM, VGK"
    ]
   }
  ]

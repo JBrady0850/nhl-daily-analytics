@@ -255,12 +255,12 @@
   },
   {
    "matchup": "STL @ UTA",
-   "home_win_prob": 0.5372,
+   "home_win_prob": 0.5395,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5802,
-    "away_prob": 0.4198,
+    "home_prob": 0.5848,
+    "away_prob": 0.4152,
     "books": 5
    },
    "model_home_win_prob": 0.4942,
