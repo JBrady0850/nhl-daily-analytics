@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-11",
-"count": 807,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -4962,6 +4962,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 63
+},
+{
+"team": "STL",
+"name": "Nathan Walker",
+"player_id": "8477573",
+"position": "L",
+"role": "skater",
+"jersey": 26
 },
 {
 "team": "STL",
