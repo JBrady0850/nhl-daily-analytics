@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-07.11",
-   "date": "2026-12-07",
-   "n": 11,
-   "utc": "2026-12-07T23:46:17Z",
-   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (Likely) -> Andrei Vasilevskiy (Confirmed), reported by Gabby Shirley",
-   "changes": [
-    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-07.12",
    "date": "2026-12-07",
    "n": 12,
@@ -932,6 +922,24 @@
     "Injury list: Ivan Demidov (MTL) DTD to OUT",
     "Injury list: 3 more changes",
     "Lines changed: COL, MIN, NJD, NYR, TOR"
+   ]
+  },
+  {
+   "id": "2026-12-11.7",
+   "date": "2026-12-11",
+   "n": 7,
+   "utc": "2026-12-11T22:01:08Z",
+   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (Likely) -> Alex Nedeljkovic (Confirmed), reported by Sheng Peng",
+   "changes": [
+    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 8 more changes",
+    "Lines changed: SEA"
    ]
   }
  ]
