@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-07.9",
-   "date": "2026-12-07",
-   "n": 9,
-   "utc": "2026-12-07T22:16:23Z",
-   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Confirmed), reported by Mike Vogel",
-   "changes": [
-    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
-    "Final: COL 2, NYI 1 in a shootout, the pick won",
-    "New Game Score (latest finished game): COL, NYI",
-    "Injury list: added Matt Duchene (DAL, LTIR)",
-    "Injury list: added Dillon Dube (STL, IR)",
-    "Injury list: added Tyler Tucker (STL, IR)",
-    "Injury list: added Brendan Gallagher (VAN, IR)",
-    "Injury list: removed Adam Fox (NYR)",
-    "Injury list: Brennan Othmann (CGY) DTD to IR",
-    "Injury list: 2 more changes",
-    "Lines changed: NJD, VAN"
-   ]
-  },
-  {
    "id": "2026-12-07.10",
    "date": "2026-12-07",
    "n": 10,
@@ -940,6 +920,18 @@
     "Injury list: removed William Carrier (CAR)",
     "Injury list: removed Cole McWard (TOR)",
     "Lines changed: PHI"
+   ]
+  },
+  {
+   "id": "2026-12-11.5",
+   "date": "2026-12-11",
+   "n": 5,
+   "utc": "2026-12-11T17:46:51Z",
+   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Devin Cooley (Confirmed), reported by Adam Kimelman",
+   "changes": [
+    "CGY goalie: Devin Cooley (projected) to Devin Cooley (confirmed)",
+    "Injury list: removed Amadeus Lombardi (NJD)",
+    "Injury list: Kaiden Guhle (MTL) DTD to OUT"
    ]
   }
  ]
