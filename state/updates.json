@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-07.6",
-   "date": "2026-12-07",
-   "n": 6,
-   "utc": "2026-12-07T17:32:26Z",
-   "why": "Game-day watch: NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Confirmed), reported by Colin Stephenson",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-12-07.7",
    "date": "2026-12-07",
    "n": 7,
@@ -935,6 +925,27 @@
     "Injury list: added Mario Ferraro (WPG, DTD)",
     "Injury list: removed Mathieu Olivier (CBJ)",
     "Injury list: 14 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-11.2",
+   "date": "2026-12-11",
+   "n": 2,
+   "utc": "2026-12-11T15:31:28Z",
+   "why": "Game-day watch: NYI goalie: nothing saved -> Semyon Varlamov (Confirmed), reported by Stefen Rosner; CAR goalie: nothing saved -> Brandon Bussi (Likely), reported by Cory Lavalette; CGY goalie: nothing saved -> Devin Cooley (no report); PHI goalie: nothing saved -> Joseph Woll (no report); NYR go...",
+   "changes": [
+    "NYI goalie: Semyon Varlamov (rotation guess) to Semyon Varlamov (confirmed)",
+    "CAR goalie: Pyotr Kochetkov (rotation guess) to Brandon Bussi (projected)",
+    "NYR goalie: Dylan Garand (rotation guess) to Joonas Korpisalo (projected)",
+    "DET goalie: John Gibson (rotation guess) to Daniil Tarasov (confirmed)",
+    "CGY goalie: Devin Cooley (rotation guess) to Devin Cooley (projected)",
+    "PHI goalie: Joseph Woll (rotation guess) to Joseph Woll (projected)",
+    "LAK goalie: Darcy Kuemper (rotation guess) to Darcy Kuemper (projected)",
+    "SJS goalie: Yaroslav Askarov (rotation guess) to Alex Nedeljkovic (projected)",
+    "LAK @ SJS: LAK win chance 52.6% to 55.1%",
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "6 more changes"
    ]
   }
  ]

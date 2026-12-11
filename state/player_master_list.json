@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-11",
-"count": 807,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -4074,14 +4074,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 24
-},
-{
-"team": "PHI",
-"name": "Oliver Bonk",
-"player_id": "8484148",
-"position": "D",
-"role": "skater",
-"jersey": 59
 },
 {
 "team": "PHI",
