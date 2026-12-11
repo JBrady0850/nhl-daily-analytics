@@ -1421,6 +1421,14 @@
 },
 {
 "team": "COL",
+"name": "Maros Jedlicka",
+"player_id": "8484497",
+"position": "C",
+"role": "skater",
+"jersey": 55
+},
+{
+"team": "COL",
 "name": "Martin Necas",
 "player_id": "8480039",
 "position": "C",
@@ -1722,14 +1730,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 55
-},
-{
-"team": "DAL",
-"name": "Trey Taylor",
-"player_id": "8485468",
-"position": "D",
-"role": "skater",
-"jersey": 27
 },
 {
 "team": "DAL",

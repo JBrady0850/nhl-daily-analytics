@@ -3,7 +3,7 @@
  "games": [
   {
    "matchup": "NYI @ CAR",
-   "home_win_prob": 0.7594,
+   "home_win_prob": 0.7599,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
@@ -11,7 +11,7 @@
     "away_prob": 0.2324,
     "books": 6
    },
-   "model_home_win_prob": 0.7512,
+   "model_home_win_prob": 0.7522,
    "home_pillars": {
     "p1_form": 20.0,
     "p2_absence": -1.807,
@@ -21,22 +21,22 @@
     "adj_raa": 76.178
    },
    "away_pillars": {
-    "p1_form": -4.813,
+    "p1_form": -5.014,
     "p2_absence": -5.902,
     "p3_motivation": 0.147,
     "p4_gvi": -1.124,
     "p5_friction": -3.396,
-    "adj_raa": 34.912
+    "adj_raa": 34.71
    }
   },
   {
    "matchup": "NYR @ DET",
-   "home_win_prob": 0.6303,
+   "home_win_prob": 0.6322,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5268,
-    "away_prob": 0.4732,
+    "home_prob": 0.5306,
+    "away_prob": 0.4694,
     "books": 6
    },
    "model_home_win_prob": 0.7338,
@@ -59,15 +59,15 @@
   },
   {
    "matchup": "CGY @ PHI",
-   "home_win_prob": 0.6108,
+   "home_win_prob": 0.6154,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6332,
-    "away_prob": 0.3668,
+    "home_prob": 0.6439,
+    "away_prob": 0.3561,
     "books": 6
    },
-   "model_home_win_prob": 0.5883,
+   "model_home_win_prob": 0.5868,
    "home_pillars": {
     "p1_form": 1.102,
     "p2_absence": -3.422,
@@ -77,22 +77,22 @@
     "adj_raa": 46.3
    },
    "away_pillars": {
-    "p1_form": -9.16,
+    "p1_form": -8.914,
     "p2_absence": -3.378,
     "p3_motivation": 0.198,
     "p4_gvi": -0.576,
     "p5_friction": -3.396,
-    "adj_raa": 33.689
+    "adj_raa": 33.934
    }
   },
   {
    "matchup": "LAK @ SJS",
-   "home_win_prob": 0.4489,
+   "home_win_prob": 0.4486,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4506,
-    "away_prob": 0.5494,
+    "home_prob": 0.4501,
+    "away_prob": 0.5499,
     "books": 6
    },
    "model_home_win_prob": 0.4472,

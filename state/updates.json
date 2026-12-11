@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-07.8",
-   "date": "2026-12-07",
-   "n": 8,
-   "utc": "2026-12-07T18:16:25Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Brendan Batchelor",
-   "changes": [
-    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
-    "Lines changed: DET"
-   ]
-  },
-  {
    "id": "2026-12-07.9",
    "date": "2026-12-07",
    "n": 9,
@@ -938,6 +927,19 @@
    "changes": [
     "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
     "Lines changed: CAR, VAN"
+   ]
+  },
+  {
+   "id": "2026-12-11.4",
+   "date": "2026-12-11",
+   "n": 4,
+   "utc": "2026-12-11T17:16:26Z",
+   "why": "Game-day watch: NYR goalie: Joonas Korpisalo (no report) -> Joonas Korpisalo (Likely), reported by Peter Baugh",
+   "changes": [
+    "Injury list: added Alexandre Texier (MTL, DTD)",
+    "Injury list: removed William Carrier (CAR)",
+    "Injury list: removed Cole McWard (TOR)",
+    "Lines changed: PHI"
    ]
   }
  ]
