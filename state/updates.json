@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.2",
-   "date": "2026-12-08",
-   "n": 2,
-   "utc": "2026-12-08T15:46:36Z",
-   "why": "Game-day watch: NYR goalie: nothing saved -> Dylan Garand (Confirmed), reported by Peter Baugh; CAR goalie: nothing saved -> Pyotr Kochetkov (no report); CHI goalie: nothing saved -> Spencer Knight (no report); PIT goalie: nothing saved -> Sergei Murashov (no report); SEA goalie: nothing saved ->...",
-   "changes": [
-    "NYR goalie: Dylan Garand (rotation guess) to Dylan Garand (confirmed)",
-    "CAR goalie: Brandon Bussi (rotation guess) to Pyotr Kochetkov (projected)",
-    "NYR @ CAR: CAR win chance 75.6% to 73.5%",
-    "CHI goalie: Spencer Knight (rotation guess) to Spencer Knight (projected)",
-    "PIT goalie: Sergei Murashov (rotation guess) to Sergei Murashov (projected)",
-    "SEA goalie: Nikke Kokko (rotation guess) to Nikke Kokko (projected)",
-    "SJS goalie: Yaroslav Askarov (rotation guess) to Yaroslav Askarov (projected)",
-    "BOS goalie: Jeremy Swayman (rotation guess) to Jeremy Swayman (projected)",
-    "FLA goalie: Akira Schmid (rotation guess) to Jacob Markstrom (projected)",
-    "NSH goalie: Justus Annunen (rotation guess) to Juuse Saros (projected)",
-    "CGY goalie: Dustin Wolf (rotation guess) to Devin Cooley (projected)",
-    "19 more changes"
-   ]
-  },
-  {
    "id": "2026-12-08.3",
    "date": "2026-12-08",
    "n": 3,
@@ -934,6 +913,25 @@
    "changes": [
     "Injury list: added Brayden Pachal (CGY, DTD)",
     "Injury list: added Gabriel Perreault (NYR, IR)"
+   ]
+  },
+  {
+   "id": "2026-12-11.10",
+   "date": "2026-12-11",
+   "n": 10,
+   "utc": "2026-12-11T23:46:10Z",
+   "why": "Game-day watch: CAR goalie: Brandon Bussi (Likely) -> Brandon Bussi (Confirmed), reported by Ryan Henkel; NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Confirmed), reported by Mollie Walker",
+   "changes": [
+    "CAR goalie: Brandon Bussi (projected) to Brandon Bussi (confirmed)",
+    "NYR goalie: Joonas Korpisalo (projected) to Joonas Korpisalo (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Jared McCann (SEA)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: 5 more changes",
+    "Lines changed: NYI"
    ]
   }
  ]
