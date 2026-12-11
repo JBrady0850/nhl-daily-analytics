@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-11",
-"count": 806,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -3658,6 +3658,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 12
+},
+{
+"team": "NYR",
+"name": "Marc Del Gaizo",
+"player_id": "8481743",
+"position": "D",
+"role": "skater",
+"jersey": 27
 },
 {
 "team": "NYR",
