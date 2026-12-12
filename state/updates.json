@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.15",
-   "date": "2026-12-08",
-   "n": 15,
-   "utc": "2026-12-08T19:16:16Z",
-   "why": "Game-day watch: SEA goalie: Nikke Kokko (no report) -> Nikke Kokko (Likely), reported by Mike Benton; SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Max Miller",
-   "changes": [
-    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: 11 more changes"
-   ]
-  },
-  {
    "id": "2026-12-08.16",
    "date": "2026-12-08",
    "n": 16,
@@ -939,6 +922,23 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 5 more changes",
     "Lines changed: VAN"
+   ]
+  },
+  {
+   "id": "2026-12-12.13",
+   "date": "2026-12-12",
+   "n": 13,
+   "utc": "2026-12-12T20:01:39Z",
+   "why": "Game-day watch: MIN lineup changed on Daily Faceoff (Projected)",
+   "changes": [
+    "Injury list: removed Connor Murphy (EDM)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: 6 more changes",
+    "Lines changed: MIN, VGK"
    ]
   }
  ]
