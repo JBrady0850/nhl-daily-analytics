@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.12",
-   "date": "2026-12-08",
-   "n": 12,
-   "utc": "2026-12-08T18:17:52Z",
-   "why": "Game-day watch: VGK goalie: Adin Hill (Likely) -> Adin Hill (Confirmed), reported by Jesse Granger",
-   "changes": [
-    "Injury list: added Evan Rodrigues (NJD, DTD)",
-    "Injury list: removed Brayden Pachal (CGY)",
-    "Injury list: removed Gabriel Perreault (NYR)",
-    "Injury list: removed Nicholas Robertson (PIT)"
-   ]
-  },
-  {
    "id": "2026-12-08.13",
    "date": "2026-12-08",
    "n": 13,
@@ -934,6 +921,23 @@
     "Injury list: added Erik Gustafsson (LAK, IR)",
     "Injury list: added Nino Niederreiter (NSH, DTD)",
     "Lines changed: BOS, CBJ, FLA, MTL"
+   ]
+  },
+  {
+   "id": "2026-12-12.10",
+   "date": "2026-12-12",
+   "n": 10,
+   "utc": "2026-12-12T18:16:44Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by Robert Tiffin",
+   "changes": [
+    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
+    "Injury list: removed Garnet Hathaway (FLA)",
+    "Injury list: removed Alexandre Texier (MTL)",
+    "Injury list: removed David Reinbacher (MTL)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: 8 more changes"
    ]
   }
  ]

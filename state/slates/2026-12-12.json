@@ -143,12 +143,12 @@
   },
   {
    "matchup": "FLA @ DET",
-   "home_win_prob": 0.3918,
+   "home_win_prob": 0.3914,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3575,
-    "away_prob": 0.6425,
+    "home_prob": 0.3567,
+    "away_prob": 0.6433,
     "books": 6
    },
    "model_home_win_prob": 0.4261,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "WPG @ MIN",
-   "home_win_prob": 0.6051,
+   "home_win_prob": 0.605,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6465,
-    "away_prob": 0.3535,
+    "home_prob": 0.6464,
+    "away_prob": 0.3536,
     "books": 6
    },
    "model_home_win_prob": 0.5637,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "WSH @ COL",
-   "home_win_prob": 0.5754,
+   "home_win_prob": 0.5767,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.561,
-    "away_prob": 0.439,
+    "home_prob": 0.5636,
+    "away_prob": 0.4364,
     "books": 6
    },
    "model_home_win_prob": 0.5898,
@@ -227,12 +227,12 @@
   },
   {
    "matchup": "PIT @ TBL",
-   "home_win_prob": 0.5619,
+   "home_win_prob": 0.561,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5692,
-    "away_prob": 0.4308,
+    "home_prob": 0.5673,
+    "away_prob": 0.4327,
     "books": 6
    },
    "model_home_win_prob": 0.5547,
