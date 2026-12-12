@@ -1,7 +1,7 @@
 {
 "season": "20262027",
-"generated": "2026-12-11",
-"count": 808,
+"generated": "2026-12-12",
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -4525,14 +4525,6 @@
 },
 {
 "team": "SEA",
-"name": "Ville Ottavainen",
-"player_id": "8482866",
-"position": "D",
-"role": "skater",
-"jersey": 46
-},
-{
-"team": "SEA",
 "name": "Vince Dunn",
 "player_id": "8478407",
 "position": "D",
@@ -4546,14 +4538,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 35
-},
-{
-"team": "SEA",
-"name": "Nikke Kokko",
-"player_id": "8483668",
-"position": "G",
-"role": "goalie",
-"jersey": 39
 },
 {
 "team": "SEA",

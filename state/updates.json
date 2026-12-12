@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.3",
-   "date": "2026-12-08",
-   "n": 3,
-   "utc": "2026-12-08T16:01:45Z",
-   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Likely), reported by Ben Pope; MTL goalie: Jacob Fowler (no report) -> Jacob Fowler (Confirmed), reported by Renaud Lavoie",
-   "changes": [
-    "MTL goalie: Jacob Fowler (projected) to Jacob Fowler (confirmed)",
-    "Injury list: added Oliver Ekman-Larsson (TOR, DTD)",
-    "Injury list: Gavin McKenna (TOR) DTD to IR",
-    "Lines changed: PIT"
-   ]
-  },
-  {
    "id": "2026-12-08.4",
    "date": "2026-12-08",
    "n": 4,
@@ -932,6 +919,27 @@
     "Injury list: removed Miles Wood (TOR)",
     "Injury list: 5 more changes",
     "Lines changed: NYI"
+   ]
+  },
+  {
+   "id": "2026-12-12.1",
+   "date": "2026-12-12",
+   "n": 1,
+   "utc": "2026-12-12T15:01:34Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Sat, Dec 12: 13 games",
+    "New Game Score (latest finished game): CAR, CGY, DET, LAK, NYI, NYR, PHI, SJS",
+    "Season record: 4 more games settled (513 in all)",
+    "Model learning cycle 47 run",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, IR)",
+    "Injury list: added Quinton Byfield (LAK, DTD)",
+    "Injury list: added Nino Niederreiter (NSH, DTD)",
+    "Injury list: 16 more changes",
+    "Lines changed: CGY, DET, LAK, PHI, PIT"
    ]
   }
  ]
