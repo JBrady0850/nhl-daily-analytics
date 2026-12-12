@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.4",
-   "date": "2026-12-08",
-   "n": 4,
-   "utc": "2026-12-08T16:16:38Z",
-   "why": "Game-day watch: PIT goalie: Sergei Murashov (no report) -> Sergei Murashov (Likely), reported by King Jemison; FLA goalie: Jacob Markstrom (Likely) -> Jacob Markstrom (Confirmed), reported by Florida Panthers",
-   "changes": [
-    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-08.5",
    "date": "2026-12-08",
    "n": 5,
@@ -940,6 +930,18 @@
     "Injury list: added Nino Niederreiter (NSH, DTD)",
     "Injury list: 16 more changes",
     "Lines changed: CGY, DET, LAK, PHI, PIT"
+   ]
+  },
+  {
+   "id": "2026-12-12.2",
+   "date": "2026-12-12",
+   "n": 2,
+   "utc": "2026-12-12T15:31:42Z",
+   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Likely), reported by Charlie Roumeliotis",
+   "changes": [
+    "Injury list: Nikita Zadorov (BOS) DTD to OUT",
+    "Injury list: Garnet Hathaway (FLA) DTD to OUT",
+    "Lines changed: DET, STL, VGK"
    ]
   }
  ]
