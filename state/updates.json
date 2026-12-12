@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.20",
-   "date": "2026-12-08",
-   "n": 20,
-   "utc": "2026-12-08T23:31:38Z",
-   "why": "Game-day watch: CAR lineup changed on Daily Faceoff (Ryan Henkel)",
-   "changes": [
-    "Injury list: added Brayden Pachal (CGY, DTD)",
-    "Injury list: added Nino Niederreiter (NSH, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Porter Martone (PHI, OUT)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: 12 more changes"
-   ]
-  },
-  {
    "id": "2026-12-08.21",
    "date": "2026-12-08",
    "n": 21,
@@ -934,6 +918,16 @@
    "why": "Scheduled update (4:45 PM Central)",
    "changes": [
     "No change to goalies, picks, results, injuries, lines or Game Scores"
+   ]
+  },
+  {
+   "id": "2026-12-12.18",
+   "date": "2026-12-12",
+   "n": 18,
+   "utc": "2026-12-12T23:01:05Z",
+   "why": "Game-day watch: DET goalie: John Gibson (no report) -> Daniil Tarasov (Confirmed), reported by Kara Wolf Bauer",
+   "changes": [
+    "DET goalie: John Gibson (projected) to Daniil Tarasov (confirmed)"
    ]
   }
  ]
