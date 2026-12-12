@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.21",
-   "date": "2026-12-08",
-   "n": 21,
-   "utc": "2026-12-08T23:46:41Z",
-   "why": "Game-day watch: NYR lineup changed on Daily Faceoff (Mollie Walker); ANA goalie: Lukas Dostal (no report) -> Lukas Dostal (Confirmed), reported by Julian McKenzie; PHI lineup changed on Daily Faceoff (Ken Wiebe); WPG lineup changed on Daily Faceoff (Ken Wiebe); MTL lineup changed on Daily Faceoff...",
-   "changes": [
-    "ANA goalie: Lukas Dostal (projected) to Lukas Dostal (confirmed)",
-    "Injury list: Tim Washe (ANA) DTD to OUT",
-    "Injury list: Ivan Demidov (MTL) DTD to OUT",
-    "Lines changed: MTL, NYR, PHI, WPG"
-   ]
-  },
-  {
    "id": "2026-12-08.22",
    "date": "2026-12-08",
    "n": 22,
@@ -928,6 +915,27 @@
    "why": "Game-day watch: DET goalie: John Gibson (no report) -> Daniil Tarasov (Confirmed), reported by Kara Wolf Bauer",
    "changes": [
     "DET goalie: John Gibson (projected) to Daniil Tarasov (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-12.19",
+   "date": "2026-12-12",
+   "n": 19,
+   "utc": "2026-12-12T23:46:40Z",
+   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart; CHI goalie: Spencer Knight (Likely) -> Spencer Knight (Confirmed), reported by Chicago Blackhawks; CHI lineup changed on Daily Faceoff (Scott Powers); FLA lineup changed on Daily Fa...",
+   "changes": [
+    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
+    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
+    "Final: WPG 1, MIN 3, the pick won",
+    "Final: PIT 2, TBL 1 in a shootout, the pick lost",
+    "ANA goalie: Ville Husso (projected) to Ville Husso (confirmed)",
+    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
+    "New Game Score (latest finished game): MIN, PIT, TBL, WPG",
+    "Game Score rescored with newer inputs: BOS, CBJ, MTL, NJD",
+    "Injury list: added John Gibson (DET, DTD)",
+    "Injury list: added Simon Edvinsson (DET, DTD)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "5 more changes"
    ]
   }
  ]
