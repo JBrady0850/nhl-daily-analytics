@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.6",
-   "date": "2026-12-08",
-   "n": 6,
-   "utc": "2026-12-08T16:46:43Z",
-   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Devin Cooley (Likely), reported by Pat Steinberg; COL goalie: Scott Wedgewood (no report) -> Scott Wedgewood (Likely), reported by Aarif Deen; STL goalie: Joel Hofer (no report) -> Joel Hofer (Likely), reported by Lou Korac",
-   "changes": [
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Anthony Mantha (NJD)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Nick Robertson (PIT)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: 8 more changes",
-    "Lines changed: PHI, WPG"
-   ]
-  },
-  {
    "id": "2026-12-08.7",
    "date": "2026-12-08",
    "n": 7,
@@ -942,6 +925,17 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 4 more changes",
     "Lines changed: CBJ"
+   ]
+  },
+  {
+   "id": "2026-12-12.4",
+   "date": "2026-12-12",
+   "n": 4,
+   "utc": "2026-12-12T16:01:19Z",
+   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Confirmed), reported by Rachel Herzog",
+   "changes": [
+    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
+    "Lines changed: BUF, CHI"
    ]
   }
  ]
