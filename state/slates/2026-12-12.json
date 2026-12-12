@@ -31,12 +31,12 @@
   },
   {
    "matchup": "NSH @ SEA",
-   "home_win_prob": 0.3488,
+   "home_win_prob": 0.3464,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.4155,
-    "away_prob": 0.5845,
+    "home_prob": 0.4109,
+    "away_prob": 0.5891,
     "books": 6
    },
    "model_home_win_prob": 0.282,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "NJD @ BOS",
-   "home_win_prob": 0.3541,
+   "home_win_prob": 0.3537,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.4111,
-    "away_prob": 0.5889,
+    "home_prob": 0.4102,
+    "away_prob": 0.5898,
     "books": 6
    },
    "model_home_win_prob": 0.2971,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "FLA @ DET",
-   "home_win_prob": 0.3918,
+   "home_win_prob": 0.3901,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3576,
-    "away_prob": 0.6424,
+    "home_prob": 0.3542,
+    "away_prob": 0.6458,
     "books": 6
    },
    "model_home_win_prob": 0.4261,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "WPG @ MIN",
-   "home_win_prob": 0.6011,
+   "home_win_prob": 0.605,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6385,
-    "away_prob": 0.3615,
+    "home_prob": 0.6464,
+    "away_prob": 0.3536,
     "books": 6
    },
    "model_home_win_prob": 0.5637,
@@ -227,12 +227,12 @@
   },
   {
    "matchup": "PIT @ TBL",
-   "home_win_prob": 0.5612,
+   "home_win_prob": 0.5608,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5676,
-    "away_prob": 0.4324,
+    "home_prob": 0.567,
+    "away_prob": 0.433,
     "books": 6
    },
    "model_home_win_prob": 0.5547,
@@ -255,12 +255,12 @@
   },
   {
    "matchup": "VGK @ TOR",
-   "home_win_prob": 0.4439,
+   "home_win_prob": 0.4446,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4403,
-    "away_prob": 0.5597,
+    "home_prob": 0.4418,
+    "away_prob": 0.5582,
     "books": 6
    },
    "model_home_win_prob": 0.4474,
@@ -283,12 +283,12 @@
   },
   {
    "matchup": "MTL @ CBJ",
-   "home_win_prob": 0.4488,
+   "home_win_prob": 0.4486,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4783,
-    "away_prob": 0.5217,
+    "home_prob": 0.4779,
+    "away_prob": 0.5221,
     "books": 6
    },
    "model_home_win_prob": 0.4193,
@@ -311,12 +311,12 @@
   },
   {
    "matchup": "ANA @ BUF",
-   "home_win_prob": 0.5291,
+   "home_win_prob": 0.5284,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5416,
-    "away_prob": 0.4584,
+    "home_prob": 0.5403,
+    "away_prob": 0.4597,
     "books": 6
    },
    "model_home_win_prob": 0.5165,
