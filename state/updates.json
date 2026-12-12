@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.17",
-   "date": "2026-12-08",
-   "n": 17,
-   "utc": "2026-12-08T22:01:37Z",
-   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (Likely) -> Pyotr Kochetkov (Confirmed), reported by Cory Lavalette",
-   "changes": [
-    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
-    "Injury list: added Mika Zibanejad (NYR, IR-NR)",
-    "Injury list: removed Andrei Svechnikov (CAR)",
-    "Injury list: removed Ryan Greene (CHI)",
-    "Injury list: removed Noel Acciari (PHI)",
-    "Injury list: removed Bobby McMann (SEA)",
-    "Injury list: Mason Marchment (SJS) DTD to OUT",
-    "Lines changed: NYI, NYR"
-   ]
-  },
-  {
    "id": "2026-12-08.18",
    "date": "2026-12-08",
    "n": 18,
@@ -937,6 +920,26 @@
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 11 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-12.15",
+   "date": "2026-12-12",
+   "n": 15,
+   "utc": "2026-12-12T20:46:12Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by Max Herz",
+   "changes": [
+    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
+    "Final: NJD 5, BOS 3, the pick won",
+    "WPG goalie: Nico Daws (projected) to Nico Daws (confirmed)",
+    "Final: MTL 5, CBJ 2, the pick won",
+    "New Game Score (latest finished game): BOS, CBJ, MTL, NJD",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: added Erik Gustafsson (LAK, IR)",
+    "Injury list: added Nino Niederreiter (NSH, DTD)",
+    "Injury list: Jake DeBrusk (VAN) DTD to IR",
+    "Lines changed: MIN, TBL"
    ]
   }
  ]

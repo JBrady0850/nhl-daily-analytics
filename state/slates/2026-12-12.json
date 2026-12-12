@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "NSH @ SEA",
-   "home_win_prob": 0.3399,
+   "home_win_prob": 0.3366,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.3979,
-    "away_prob": 0.6021,
+    "home_prob": 0.3912,
+    "away_prob": 0.6088,
     "books": 6
    },
    "model_home_win_prob": 0.282,
@@ -31,7 +31,7 @@
   },
   {
    "matchup": "VAN @ LAK",
-   "home_win_prob": 0.6579,
+   "home_win_prob": 0.6525,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
@@ -39,7 +39,7 @@
     "away_prob": 0.3113,
     "books": 6
    },
-   "model_home_win_prob": 0.627,
+   "model_home_win_prob": 0.6163,
    "home_pillars": {
     "p1_form": -0.098,
     "p2_absence": -5.153,
@@ -50,11 +50,11 @@
    },
    "away_pillars": {
     "p1_form": -13.531,
-    "p2_absence": -11.627,
+    "p2_absence": -9.889,
     "p3_motivation": 0.0,
     "p4_gvi": -3.645,
     "p5_friction": 2.841,
-    "adj_raa": 24.037
+    "adj_raa": 25.776
    }
   },
   {
@@ -115,7 +115,7 @@
   },
   {
    "matchup": "UTA @ CHI",
-   "home_win_prob": 0.3703,
+   "home_win_prob": 0.3781,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
@@ -123,14 +123,14 @@
     "away_prob": 0.6575,
     "books": 5
    },
-   "model_home_win_prob": 0.3981,
+   "model_home_win_prob": 0.4137,
    "home_pillars": {
     "p1_form": -19.862,
-    "p2_absence": -11.173,
+    "p2_absence": -8.679,
     "p3_motivation": 0.0,
     "p4_gvi": 4.021,
     "p5_friction": 0.0,
-    "adj_raa": 22.986
+    "adj_raa": 25.48
    },
    "away_pillars": {
     "p1_form": -3.945,
