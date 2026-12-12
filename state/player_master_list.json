@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-12",
-"count": 806,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -1930,6 +1930,14 @@
 "position": "G",
 "role": "goalie",
 "jersey": 36
+},
+{
+"team": "DET",
+"name": "Michal Postava",
+"player_id": "8485545",
+"position": "G",
+"role": "goalie",
+"jersey": 35
 },
 {
 "team": "DET",
@@ -5274,6 +5282,14 @@
 "position": "C",
 "role": "skater",
 "jersey": 73
+},
+{
+"team": "TOR",
+"name": "Ben Danford",
+"player_id": "8484805",
+"position": "D",
+"role": "skater",
+"jersey": 38
 },
 {
 "team": "TOR",
