@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.5",
-   "date": "2026-12-08",
-   "n": 5,
-   "utc": "2026-12-08T16:31:17Z",
-   "why": "Game-day watch: PIT goalie: Sergei Murashov (Likely) -> Sergei Murashov (Confirmed), reported by Josh Getzoff; OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Confirmed), reported by TSN 1200; PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by Philadelphia Flyers",
-   "changes": [
-    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
-    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
-    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Artem Zub (OTT, DTD)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 8 more changes",
-    "Lines changed: OTT"
-   ]
-  },
-  {
    "id": "2026-12-08.6",
    "date": "2026-12-08",
    "n": 6,
@@ -942,6 +922,26 @@
     "Injury list: Nikita Zadorov (BOS) DTD to OUT",
     "Injury list: Garnet Hathaway (FLA) DTD to OUT",
     "Lines changed: DET, STL, VGK"
+   ]
+  },
+  {
+   "id": "2026-12-12.3",
+   "date": "2026-12-12",
+   "n": 3,
+   "utc": "2026-12-12T15:46:27Z",
+   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Cam Talbot (Confirmed), reported by Mark Scheig; BUF goalie: Alex Lyon (no report) -> Ukko-Pekka Luukkonen (Likely), reported by Rachel Lenzi",
+   "changes": [
+    "CBJ goalie: Cam Talbot (projected) to Cam Talbot (confirmed)",
+    "BUF goalie: Alex Lyon (projected) to Ukko-Pekka Luukkonen (projected)",
+    "ANA @ BUF: BUF win chance 50.9% to 53.2%",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 4 more changes",
+    "Lines changed: CBJ"
    ]
   }
  ]
