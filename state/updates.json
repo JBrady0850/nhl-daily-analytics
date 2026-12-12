@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.10",
-   "date": "2026-12-08",
-   "n": 10,
-   "utc": "2026-12-08T17:46:41Z",
-   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Likely), reported by Max Herz; VGK goalie: Adin Hill (no report) -> Adin Hill (Likely), reported by Renaud Lavoie",
-   "changes": [
-    "Injury list: added Brayden Pachal (CGY, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Anthony Mantha (NJD)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: 11 more changes",
-    "Lines changed: DET, NYR, TOR"
-   ]
-  },
-  {
    "id": "2026-12-08.11",
    "date": "2026-12-08",
    "n": 11,
@@ -937,6 +920,22 @@
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 5 more changes",
     "Lines changed: CAR, FLA"
+   ]
+  },
+  {
+   "id": "2026-12-12.8",
+   "date": "2026-12-12",
+   "n": 8,
+   "utc": "2026-12-12T17:32:40Z",
+   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Florida Panthers",
+   "changes": [
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 12 more changes"
    ]
   }
  ]
