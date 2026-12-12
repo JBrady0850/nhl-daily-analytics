@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.18",
-   "date": "2026-12-08",
-   "n": 18,
-   "utc": "2026-12-08T22:46:54Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: Nikolaj Ehlers (CAR) DTD to OUT",
-    "Injury list: Brett Pesce (NJD) OUT to IR",
-    "Injury list: Amadeus Lombardi (NJD) OUT to IR"
-   ]
-  },
-  {
    "id": "2026-12-08.19",
    "date": "2026-12-08",
    "n": 19,
@@ -940,6 +928,18 @@
     "Injury list: added Nino Niederreiter (NSH, DTD)",
     "Injury list: Jake DeBrusk (VAN) DTD to IR",
     "Lines changed: MIN, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-12.16",
+   "date": "2026-12-12",
+   "n": 16,
+   "utc": "2026-12-12T22:30:58Z",
+   "why": "Game-day watch: CHI lineup changed on Daily Faceoff (Last Game (2026-12-10))",
+   "changes": [
+    "Injury list: removed Elias Pettersson (VAN)",
+    "Injury list: Nikita Zadorov (BOS) OUT to IR",
+    "Lines changed: CHI"
    ]
   }
  ]

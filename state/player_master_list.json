@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-12",
-"count": 809,
+"count": 810,
 "players": [
 {
 "team": "ANA",
@@ -330,6 +330,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 45
+},
+{
+"team": "BOS",
+"name": "Jordan Harris",
+"player_id": "8480887",
+"position": "D",
+"role": "skater",
+"jersey": 43
 },
 {
 "team": "BOS",
