@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.16",
-   "date": "2026-12-08",
-   "n": 16,
-   "utc": "2026-12-08T19:46:54Z",
-   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Edmonton Oilers",
-   "changes": [
-    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Anthony Mantha (NJD)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Nick Robertson (PIT)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: 7 more changes",
-    "Lines changed: SEA, TBL"
-   ]
-  },
-  {
    "id": "2026-12-08.17",
    "date": "2026-12-08",
    "n": 17,
@@ -939,6 +921,22 @@
     "Injury list: removed Nikita Grebenkin (PHI)",
     "Injury list: 6 more changes",
     "Lines changed: MIN, VGK"
+   ]
+  },
+  {
+   "id": "2026-12-12.14",
+   "date": "2026-12-12",
+   "n": 14,
+   "utc": "2026-12-12T20:32:42Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by Max Herz",
+   "changes": [
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 11 more changes"
    ]
   }
  ]
