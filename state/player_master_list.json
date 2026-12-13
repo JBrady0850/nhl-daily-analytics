@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-13",
-"count": 810,
+"count": 808,
 "players": [
 {
 "team": "ANA",
@@ -1285,14 +1285,6 @@
 },
 {
 "team": "CHI",
-"name": "Connor Mackey",
-"player_id": "8482067",
-"position": "D",
-"role": "skater",
-"jersey": 15
-},
-{
-"team": "CHI",
 "name": "Ethan Del Mastro",
 "player_id": "8482807",
 "position": "D",
@@ -1426,14 +1418,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 9
-},
-{
-"team": "COL",
-"name": "Maros Jedlicka",
-"player_id": "8484497",
-"position": "C",
-"role": "skater",
-"jersey": 55
 },
 {
 "team": "COL",
@@ -2626,14 +2610,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 78
-},
-{
-"team": "MIN",
-"name": "Tyler Pitlick",
-"player_id": "8475752",
-"position": "C",
-"role": "skater",
-"jersey": 19
 },
 {
 "team": "MIN",
@@ -4109,6 +4085,14 @@
 },
 {
 "team": "PHI",
+"name": "Oliver Bonk",
+"player_id": "8484148",
+"position": "D",
+"role": "skater",
+"jersey": 59
+},
+{
+"team": "PHI",
 "name": "Rasmus Ristolainen",
 "player_id": "8477499",
 "position": "D",
@@ -4133,19 +4117,19 @@
 },
 {
 "team": "PHI",
-"name": "Aleksei Kolosov",
-"player_id": "8482783",
-"position": "G",
-"role": "goalie",
-"jersey": 35
-},
-{
-"team": "PHI",
 "name": "Dan Vladar",
 "player_id": "8478435",
 "position": "G",
 "role": "goalie",
 "jersey": 80
+},
+{
+"team": "PHI",
+"name": "Erik Portillo",
+"player_id": "8481707",
+"position": "G",
+"role": "goalie",
+"jersey": null
 },
 {
 "team": "PHI",
@@ -5405,6 +5389,14 @@
 },
 {
 "team": "TOR",
+"name": "Artur Akhtyamov",
+"player_id": "8482515",
+"position": "G",
+"role": "goalie",
+"jersey": 70
+},
+{
+"team": "TOR",
 "name": "Sergei Bobrovsky",
 "player_id": "8475683",
 "position": "G",
@@ -5674,14 +5666,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 65
-},
-{
-"team": "VAN",
-"name": "Braeden Cootes",
-"player_id": "8485385",
-"position": "C",
-"role": "skater",
-"jersey": 86
 },
 {
 "team": "VAN",

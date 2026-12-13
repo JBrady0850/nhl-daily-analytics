@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.2",
-   "date": "2026-12-09",
-   "n": 2,
-   "utc": "2026-12-09T15:32:23Z",
-   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Alex Nedeljkovic (no report)",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: 13 more changes",
-    "Lines changed: COL"
-   ]
-  },
-  {
    "id": "2026-12-09.3",
    "date": "2026-12-09",
    "n": 3,
@@ -943,6 +926,26 @@
     "Injury list: John Gibson (DET) OUT to DTD",
     "Injury list: Quinton Byfield (LAK) OUT to DTD",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-13.2",
+   "date": "2026-12-13",
+   "n": 2,
+   "utc": "2026-12-13T17:01:21Z",
+   "why": "Game-day watch: BOS goalie: Michael DiPietro (no report) -> Michael DiPietro (Confirmed), reported by Jim McBride; CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Confirmed), reported by Cory Lavalette; CAR lineup changed on Daily Faceoff (Walt Ruff); NYR goalie: Dylan Garand (no repo...",
+   "changes": [
+    "BOS goalie: Michael DiPietro (projected) to Michael DiPietro (confirmed)",
+    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
+    "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Nikolaj Ehlers (CAR)",
+    "Injury list: removed Kevin Korchinski (CHI)",
+    "Injury list: removed Kyle Capobianco (DAL)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: 11 more changes",
+    "Lines changed: COL, MIN, VAN"
    ]
   }
  ]

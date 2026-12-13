@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "BOS @ CAR",
-   "home_win_prob": 0.7633,
+   "home_win_prob": 0.7649,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7797,
-    "away_prob": 0.2203,
+    "home_prob": 0.7828,
+    "away_prob": 0.2172,
     "books": 6
    },
    "model_home_win_prob": 0.747,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "ANA @ TOR",
-   "home_win_prob": 0.5345,
+   "home_win_prob": 0.5352,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5402,
-    "away_prob": 0.4598,
+    "home_prob": 0.5416,
+    "away_prob": 0.4584,
     "books": 6
    },
    "model_home_win_prob": 0.5288,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "TBL @ STL",
-   "home_win_prob": 0.4773,
+   "home_win_prob": 0.4749,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4726,
-    "away_prob": 0.5274,
+    "home_prob": 0.4677,
+    "away_prob": 0.5323,
     "books": 6
    },
    "model_home_win_prob": 0.4821,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "CBJ @ NYR",
-   "home_win_prob": 0.5146,
+   "home_win_prob": 0.5134,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5624,
-    "away_prob": 0.4376,
+    "home_prob": 0.56,
+    "away_prob": 0.44,
     "books": 6
    },
    "model_home_win_prob": 0.4668,
