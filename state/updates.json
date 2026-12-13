@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.1",
-   "date": "2026-12-09",
-   "n": 1,
-   "utc": "2026-12-09T15:01:28Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Wed, Dec 9: 3 games",
-    "New Game Score (latest finished game): BOS, CAR, CGY, CHI, COL, EDM, FLA, MIN, MTL, NSH, NYR, PIT, SEA, SJS, STL, VGK",
-    "Game Score rescored with newer inputs: ANA, OTT, PHI, WPG",
-    "Season record: 10 more games settled (495 in all)",
-    "Model learning cycle 45 run",
-    "Injury list: added William Carrier (CAR, DTD)",
-    "Injury list: added William Wallinder (DET, DTD)",
-    "Injury list: added Lars Eller (FLA, DTD)",
-    "Injury list: added Mackie Samoskevich (SEA, DTD)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Brayden Pachal (CGY)",
-    "Injury list: 28 more changes"
-   ]
-  },
-  {
    "id": "2026-12-09.2",
    "date": "2026-12-09",
    "n": 2,
@@ -943,6 +922,27 @@
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: added Joe Veleno (NYR, LTIR)",
     "Injury list: 11 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-13.1",
+   "date": "2026-12-13",
+   "n": 1,
+   "utc": "2026-12-13T15:01:02Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Sun, Dec 13: 4 games",
+    "New Game Score (latest finished game): COL, DAL, DET, FLA, LAK, NSH, SEA, STL, TOR, VAN, VGK, WSH",
+    "Game Score rescored with newer inputs: ANA, BUF, CHI, EDM, OTT, PIT, TBL, UTA",
+    "Season record: 13 more games settled (526 in all)",
+    "Model learning cycle 48 run",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Brock Nelson (COL, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: Tyler Myers (DAL) DTD to OUT",
+    "Injury list: John Gibson (DET) OUT to DTD",
+    "Injury list: Quinton Byfield (LAK) OUT to DTD",
+    "2 more changes"
    ]
   }
  ]
