@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.23",
-   "date": "2026-12-08",
-   "n": 23,
-   "utc": "2026-12-09T00:37:20Z",
-   "why": "Game-day watch: NSH goalie: Juuse Saros (Likely) -> Juuse Saros (Confirmed), reported by Brooks Bratten",
-   "changes": [
-    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: 7 more changes"
-   ]
-  },
-  {
    "id": "2026-12-08.24",
    "date": "2026-12-08",
    "n": 24,
@@ -939,6 +922,23 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 9 more changes",
     "Lines changed: LAK, VGK"
+   ]
+  },
+  {
+   "id": "2026-12-12.21",
+   "date": "2026-12-12",
+   "n": 21,
+   "utc": "2026-12-13T01:46:21Z",
+   "why": "Game-day watch: COL goalie: Ilya Nabokov (Likely) -> Ilya Nabokov (Confirmed), reported by Meghan Angley",
+   "changes": [
+    "COL goalie: Ilya Nabokov (projected) to Ilya Nabokov (confirmed)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 4 more changes"
    ]
   }
  ]
