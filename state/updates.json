@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.3",
-   "date": "2026-12-09",
-   "n": 3,
-   "utc": "2026-12-09T15:46:09Z",
-   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Alex Nedeljkovic (no report)",
-   "changes": [
-    "SJS goalie: Yaroslav Askarov (projected) to Alex Nedeljkovic (projected)",
-    "SJS @ LAK: LAK win chance 61.8% to 65.0%",
-    "Injury list: added William Wallinder (DET, DTD)",
-    "Injury list: removed Logan Stanley (NYI)",
-    "Lines changed: ANA, CHI, COL, NYR, VGK, WPG"
-   ]
-  },
-  {
    "id": "2026-12-09.4",
    "date": "2026-12-09",
    "n": 4,
@@ -946,6 +932,23 @@
     "Injury list: removed Alexander Romanov (NYI)",
     "Injury list: 11 more changes",
     "Lines changed: COL, MIN, VAN"
+   ]
+  },
+  {
+   "id": "2026-12-13.3",
+   "date": "2026-12-13",
+   "n": 3,
+   "utc": "2026-12-13T17:16:04Z",
+   "why": "Game-day watch: BOS lineup changed on Daily Faceoff (Jim McBride)",
+   "changes": [
+    "Injury list: added Hampus Lindholm (BOS, OUT)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: 8 more changes",
+    "Lines changed: BOS"
    ]
   }
  ]
