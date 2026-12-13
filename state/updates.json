@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.7",
-   "date": "2026-12-09",
-   "n": 7,
-   "utc": "2026-12-09T20:15:58Z",
-   "why": "Game-day watch: LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
-   "changes": [
-    "Lines changed: UTA"
-   ]
-  },
-  {
    "id": "2026-12-09.8",
    "date": "2026-12-09",
    "n": 8,
@@ -948,6 +938,17 @@
     "Injury list: removed Jared McCann (SEA)",
     "Injury list: 7 more changes",
     "Lines changed: CBJ, DAL"
+   ]
+  },
+  {
+   "id": "2026-12-13.7",
+   "date": "2026-12-13",
+   "n": 7,
+   "utc": "2026-12-13T22:01:23Z",
+   "why": "Game-day watch: TOR goalie: Sergei Bobrovsky (no report) -> Sergei Bobrovsky (Confirmed), reported by Arun Srinivasan",
+   "changes": [
+    "TOR goalie: Sergei Bobrovsky (projected) to Sergei Bobrovsky (confirmed)",
+    "Lines changed: TOR"
    ]
   }
  ]
