@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.22",
-   "date": "2026-12-08",
-   "n": 22,
-   "utc": "2026-12-09T00:31:44Z",
-   "why": "Game-day watch: COL goalie: Scott Wedgewood (Likely) -> Ilya Nabokov (Confirmed), reported by Conor McGahey",
-   "changes": [
-    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
-    "COL goalie: Scott Wedgewood (projected) to Ilya Nabokov (confirmed)",
-    "Injury list: added Alex Iafallo (WPG, OUT)",
-    "Injury list: removed Kaiden Guhle (MTL)",
-    "Injury list: removed Hendrix Lapierre (PIT)"
-   ]
-  },
-  {
    "id": "2026-12-08.23",
    "date": "2026-12-08",
    "n": 23,
@@ -936,6 +922,23 @@
     "Injury list: added Simon Edvinsson (DET, DTD)",
     "Injury list: removed Alexander Romanov (NYI)",
     "5 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-12.20",
+   "date": "2026-12-12",
+   "n": 20,
+   "utc": "2026-12-13T01:31:15Z",
+   "why": "Game-day watch: LAK lineup changed on Daily Faceoff (Projected)",
+   "changes": [
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 9 more changes",
+    "Lines changed: LAK, VGK"
    ]
   }
  ]

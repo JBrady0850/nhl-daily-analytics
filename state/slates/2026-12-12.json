@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "NSH @ SEA",
-   "home_win_prob": 0.3328,
+   "home_win_prob": 0.3325,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.3836,
-    "away_prob": 0.6164,
+    "home_prob": 0.3829,
+    "away_prob": 0.6171,
     "books": 6
    },
    "model_home_win_prob": 0.282,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "WSH @ COL",
-   "home_win_prob": 0.5748,
+   "home_win_prob": 0.5761,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5599,
-    "away_prob": 0.4401,
+    "home_prob": 0.5624,
+    "away_prob": 0.4376,
     "books": 6
    },
    "model_home_win_prob": 0.5898,
