@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-08.24",
-   "date": "2026-12-08",
-   "n": 24,
-   "utc": "2026-12-09T02:46:16Z",
-   "why": "Game-day watch: SEA goalie: Nikke Kokko (Likely) -> Nikke Kokko (Confirmed), reported by Max Miller",
-   "changes": [
-    "SEA goalie: Nikke Kokko (projected) to Nikke Kokko (confirmed)",
-    "Final: ANA 1, OTT 6, the pick won",
-    "Final: PHI 3, WPG 4, the pick won",
-    "New Game Score (latest finished game): ANA, OTT, PHI, WPG",
-    "Injury list: added Mavrik Bourque (NSH, OUT)",
-    "Injury list: Fedor Svechkov (COL) DTD to OUT",
-    "Lines changed: NSH"
-   ]
-  },
-  {
    "id": "2026-12-09.1",
    "date": "2026-12-09",
    "n": 1,
@@ -939,6 +923,26 @@
     "Injury list: removed Nikita Grebenkin (PHI)",
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 4 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-12.22",
+   "date": "2026-12-12",
+   "n": 22,
+   "utc": "2026-12-13T02:49:53Z",
+   "why": "Game-day watch: SEA goalie: Philipp Grubauer (Likely) -> Philipp Grubauer (Confirmed), reported by Brooks Bratten; VAN goalie: Kevin Lankinen (Likely) -> Kevin Lankinen (Confirmed), reported by Zach Dooley; VAN lineup changed on Daily Faceoff (Brendan Batchelor); LAK goalie: Anton Forsberg (no re...",
+   "changes": [
+    "Final: UTA 7, CHI 1, the pick won",
+    "Final: ANA 2, BUF 3 in overtime, the pick won",
+    "Final: EDM 1, OTT 0 in overtime, the pick lost",
+    "New Game Score (latest finished game): ANA, BUF, CHI, EDM, OTT, UTA",
+    "Injury list: added Tyler Myers (DAL, DTD)",
+    "Injury list: added Matthew Tkachuk (FLA, DTD)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: 11 more changes"
    ]
   }
  ]
