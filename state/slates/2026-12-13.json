@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "BOS @ CAR",
-   "home_win_prob": 0.7698,
+   "home_win_prob": 0.771,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7828,
-    "away_prob": 0.2172,
+    "home_prob": 0.7853,
+    "away_prob": 0.2147,
     "books": 6
    },
    "model_home_win_prob": 0.7567,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "TBL @ STL",
-   "home_win_prob": 0.4749,
+   "home_win_prob": 0.4748,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4677,
-    "away_prob": 0.5323,
+    "home_prob": 0.4675,
+    "away_prob": 0.5325,
     "books": 6
    },
    "model_home_win_prob": 0.4821,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "CBJ @ NYR",
-   "home_win_prob": 0.5134,
+   "home_win_prob": 0.5102,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.56,
-    "away_prob": 0.44,
+    "home_prob": 0.5536,
+    "away_prob": 0.4464,
     "books": 6
    },
    "model_home_win_prob": 0.4668,
