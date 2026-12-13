@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.5",
-   "date": "2026-12-09",
-   "n": 5,
-   "utc": "2026-12-09T16:46:35Z",
-   "why": "Game-day watch: TOR goalie: Sergei Bobrovsky (no report) -> Sergei Bobrovsky (Likely), reported by David Alter",
-   "changes": [
-    "Injury list: added Scott Wedgewood (COL, DTD)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: 13 more changes",
-    "Lines changed: DAL, NJD, NYI, TBL"
-   ]
-  },
-  {
    "id": "2026-12-09.6",
    "date": "2026-12-09",
    "n": 6,
@@ -948,6 +931,24 @@
    "changes": [
     "Injury list: removed Mathieu Olivier (CBJ)",
     "Injury list: removed Gabriel Perreault (NYR)"
+   ]
+  },
+  {
+   "id": "2026-12-13.5",
+   "date": "2026-12-13",
+   "n": 5,
+   "utc": "2026-12-13T20:46:11Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Jet Greaves (Confirmed), reported by Dave Maetzold",
+   "changes": [
+    "Final: BOS 1, CAR 4, the pick won",
+    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
+    "New Game Score (latest finished game): BOS, CAR",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: added Travis Konecny (PHI, DTD)",
+    "Injury list: added Cam York (PHI, DTD)",
+    "Injury list: removed Kyle Keyser (SJS)",
+    "Lines changed: BOS, CAR, TBL"
    ]
   }
  ]
