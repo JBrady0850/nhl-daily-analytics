@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.6",
-   "date": "2026-12-09",
-   "n": 6,
-   "utc": "2026-12-09T17:46:05Z",
-   "why": "Game-day watch: TOR goalie: Sergei Bobrovsky (Likely) -> Sergei Bobrovsky (Confirmed), reported by Anna Dua",
-   "changes": [
-    "TOR goalie: Sergei Bobrovsky (projected) to Sergei Bobrovsky (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: 16 more changes",
-    "Lines changed: NJD, TBL"
-   ]
-  },
-  {
    "id": "2026-12-09.7",
    "date": "2026-12-09",
    "n": 7,
@@ -949,6 +931,23 @@
     "Injury list: added Cam York (PHI, DTD)",
     "Injury list: removed Kyle Keyser (SJS)",
     "Lines changed: BOS, CAR, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-13.6",
+   "date": "2026-12-13",
+   "n": 6,
+   "utc": "2026-12-13T21:31:22Z",
+   "why": "Game-day watch: CBJ lineup changed on Daily Faceoff (Dave Maetzold)",
+   "changes": [
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Jared McCann (SEA)",
+    "Injury list: 7 more changes",
+    "Lines changed: CBJ, DAL"
    ]
   }
  ]
