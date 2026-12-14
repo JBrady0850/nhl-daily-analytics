@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.7",
-   "date": "2026-12-10",
-   "n": 7,
-   "utc": "2026-12-10T18:01:19Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Jeff Paterson; PIT goalie: Sergei Murashov (no report) -> Arturs Silovs (Confirmed), reported by King Jemison; UTA goalie: Sebastian Cossa (no report) -> Karel Vejmelka (Likely), reported by Cole Ba...",
-   "changes": [
-    "PIT goalie: Sergei Murashov (projected) to Arturs Silovs (confirmed)",
-    "UTA goalie: Sebastian Cossa (projected) to Karel Vejmelka (projected)",
-    "Injury list: removed Mika Zibanejad (NYR)",
-    "Injury list: Will Borgen (BOS) DTD to OUT",
-    "Injury list: Tanner Jeannot (BOS) DTD to OUT",
-    "Injury list: Chris Kreider (MTL) IR to LTIR",
-    "Injury list: Mackie Samoskevich (SEA) DTD to IR",
-    "Lines changed: BOS, CBJ, NYR, SEA"
-   ]
-  },
-  {
    "id": "2026-12-10.8",
    "date": "2026-12-10",
    "n": 8,
@@ -956,6 +939,18 @@
     "Injury list: added Jared McCann (SEA, IR)",
     "Injury list: 9 more changes",
     "Lines changed: COL, FLA"
+   ]
+  },
+  {
+   "id": "2026-12-14.9",
+   "date": "2026-12-14",
+   "n": 9,
+   "utc": "2026-12-14T19:32:35Z",
+   "why": "Game-day watch: VAN goalie: Kevin Lankinen (no report) -> Kevin Lankinen (Likely), reported by Brendan Batchelor; SJS goalie: Alex Nedeljkovic (no report) -> Yaroslav Askarov (Likely), reported by Max Miller",
+   "changes": [
+    "Injury list: removed Alec Regula (EDM)",
+    "Injury list: Porter Martone (PHI) DTD to OUT",
+    "Lines changed: TBL"
    ]
   }
  ]

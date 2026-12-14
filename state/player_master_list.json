@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-14",
-"count": 810,
+"count": 809,
 "players": [
 {
 "team": "ANA",
@@ -5066,14 +5066,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 59
-},
-{
-"team": "TBL",
-"name": "Jansen Harkins",
-"player_id": "8478424",
-"position": "C",
-"role": "skater",
-"jersey": 10
 },
 {
 "team": "TBL",
