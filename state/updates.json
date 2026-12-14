@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.1",
-   "date": "2026-12-10",
-   "n": 1,
-   "utc": "2026-12-10T15:01:44Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Thu, Dec 10: 11 games",
-    "New Game Score (latest finished game): DAL, DET, LAK, NJD, SJS, TOR",
-    "Season record: 3 more games settled (498 in all)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Brayden Pachal (CGY, DTD)",
-    "Injury list: added Jonah Gadjovich (FLA, IR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Nino Niederreiter (NSH, DTD)",
-    "Injury list: 14 more changes",
-    "Lines changed: BOS, DET, NYI, SJS, VAN"
-   ]
-  },
-  {
    "id": "2026-12-10.2",
    "date": "2026-12-10",
    "n": 2,
@@ -957,6 +937,27 @@
     "Injury list: removed Travis Konecny (PHI)",
     "Injury list: Nikita Kucherov (TBL) OUT to DTD",
     "Injury list: Anthony Cirelli (TBL) OUT to DTD"
+   ]
+  },
+  {
+   "id": "2026-12-14.3",
+   "date": "2026-12-14",
+   "n": 3,
+   "utc": "2026-12-14T16:16:19Z",
+   "why": "Game-day watch: VAN goalie: nothing saved -> Kevin Lankinen (no report); SJS goalie: nothing saved -> Alex Nedeljkovic (no report); UTA goalie: nothing saved -> Karel Vejmelka (no report); COL goalie: nothing saved -> Ilya Nabokov (no report); BUF goalie: nothing saved -> Colten Ellis (no report)...",
+   "changes": [
+    "VAN goalie: Kevin Lankinen (rotation guess) to Kevin Lankinen (projected)",
+    "SJS goalie: Alex Nedeljkovic (rotation guess) to Alex Nedeljkovic (projected)",
+    "BUF goalie: Ukko-Pekka Luukkonen (rotation guess) to Colten Ellis (projected)",
+    "OTT goalie: Linus Ullmark (rotation guess) to Linus Ullmark (projected)",
+    "UTA goalie: Karel Vejmelka (rotation guess) to Karel Vejmelka (projected)",
+    "COL goalie: Ilya Nabokov (rotation guess) to Ilya Nabokov (projected)",
+    "FLA goalie: Jacob Markstrom (rotation guess) to Akira Schmid (projected)",
+    "PHI goalie: Joseph Woll (rotation guess) to Joseph Woll (confirmed)",
+    "EDM goalie: Devon Levi (rotation guess) to Devon Levi (projected)",
+    "MTL goalie: Jakub Dobes (rotation guess) to Jakub Dobes (confirmed)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "2 more changes"
    ]
   }
  ]
