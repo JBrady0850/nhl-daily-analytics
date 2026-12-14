@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.11",
-   "date": "2026-12-09",
-   "n": 11,
-   "utc": "2026-12-09T23:45:56Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (Likely) -> Connor Hellebuyck (Confirmed), reported by Amanda Stein",
-   "changes": [
-    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Chris Kreider (MTL, IR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: 12 more changes"
-   ]
-  },
-  {
    "id": "2026-12-09.12",
    "date": "2026-12-09",
    "n": 12,
@@ -955,6 +938,24 @@
     "Injury list: removed Jared McCann (SEA)",
     "Injury list: 8 more changes",
     "Lines changed: NYR, STL"
+   ]
+  },
+  {
+   "id": "2026-12-13.11",
+   "date": "2026-12-13",
+   "n": 11,
+   "utc": "2026-12-14T00:45:55Z",
+   "why": "Game-day watch: TBL goalie: Dennis Hildeby (no report) -> Dennis Hildeby (Confirmed), reported by Matthew DeFranks; TBL lineup changed on Daily Faceoff (Benjamin Pierce); STL lineup changed on Daily Faceoff (Matthew DeFranks)",
+   "changes": [
+    "TBL goalie: Dennis Hildeby (projected) to Dennis Hildeby (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: 7 more changes",
+    "Lines changed: CGY, NYI, PHI, STL, TBL"
    ]
   }
  ]
