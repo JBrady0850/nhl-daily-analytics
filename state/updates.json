@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.3",
-   "date": "2026-12-10",
-   "n": 3,
-   "utc": "2026-12-10T16:16:50Z",
-   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Jet Greaves (Likely), reported by Mark Scheig",
-   "changes": [
-    "CBJ goalie: Cam Talbot (projected) to Jet Greaves (projected)",
-    "Injury list: removed Anthony Mantha (NJD)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Artem Zub (OTT)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: 6 more changes",
-    "Lines changed: OTT"
-   ]
-  },
-  {
    "id": "2026-12-10.4",
    "date": "2026-12-10",
    "n": 4,
@@ -955,6 +937,25 @@
     "Injury list: removed Ryan Graves (PIT)",
     "Injury list: removed Jared McCann (SEA)",
     "Injury list: 5 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-14.5",
+   "date": "2026-12-14",
+   "n": 5,
+   "utc": "2026-12-14T17:16:28Z",
+   "why": "Game-day watch: OTT goalie: Linus Ullmark (no report) -> Samuel Ersson (Confirmed), reported by Bruce Garrioch",
+   "changes": [
+    "OTT goalie: Linus Ullmark (projected) to Samuel Ersson (confirmed)",
+    "BUF @ OTT: OTT win chance 58.5% to 56.3%",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: 5 more changes",
+    "Lines changed: DET, EDM, FLA"
    ]
   }
  ]
