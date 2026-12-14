@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.5",
-   "date": "2026-12-10",
-   "n": 5,
-   "utc": "2026-12-10T16:47:55Z",
-   "why": "Game-day watch: MIN goalie: Filip Gustavsson (no report) -> Filip Gustavsson (Confirmed), reported by Michael Russo; CBJ goalie: Jet Greaves (Likely) -> Jet Greaves (Confirmed), reported by Aaron Portzline; EDM goalie: Devon Levi (no report) -> Tristan Jarry (Likely), reported by Mark Spector; CG...",
-   "changes": [
-    "Injury list: added David Reinbacher (MTL, OUT)",
-    "Injury list: removed Mike Matheson (MTL)"
-   ]
-  },
-  {
    "id": "2026-12-10.6",
    "date": "2026-12-10",
    "n": 6,
@@ -950,6 +939,24 @@
    "changes": [
     "FLA goalie: Akira Schmid (projected) to Akira Schmid (confirmed)",
     "Injury list: Matthew Tkachuk (FLA) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-14.7",
+   "date": "2026-12-14",
+   "n": 7,
+   "utc": "2026-12-14T17:46:41Z",
+   "why": "Game-day watch: COL goalie: Ilya Nabokov (no report) -> Scott Wedgewood (Likely), reported by Evan Rawal",
+   "changes": [
+    "COL goalie: Ilya Nabokov (projected) to Scott Wedgewood (projected)",
+    "Injury list: removed Lars Eller (FLA)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: 6 more changes",
+    "Lines changed: CGY, MTL, NJD"
    ]
   }
  ]
