@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.13",
-   "date": "2026-12-09",
-   "n": 13,
-   "utc": "2026-12-10T00:46:21Z",
-   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (Likely) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng",
-   "changes": [
-    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: 12 more changes",
-    "Lines changed: DET"
-   ]
-  },
-  {
    "id": "2026-12-10.1",
    "date": "2026-12-10",
    "n": 1,
@@ -963,6 +945,18 @@
     "Injury list: removed Gabriel Perreault (NYR)",
     "Injury list: Hampus Lindholm (BOS) OUT to DTD",
     "Injury list: Lars Eller (FLA) OUT to DTD"
+   ]
+  },
+  {
+   "id": "2026-12-14.2",
+   "date": "2026-12-14",
+   "n": 2,
+   "utc": "2026-12-14T16:02:47Z",
+   "why": "Game-day watch: VAN goalie: nothing saved -> Kevin Lankinen (no report); SJS goalie: nothing saved -> Alex Nedeljkovic (no report); UTA goalie: nothing saved -> Karel Vejmelka (no report); COL goalie: nothing saved -> Ilya Nabokov (no report); BUF goalie: nothing saved -> Colten Ellis (no report)...",
+   "changes": [
+    "Injury list: removed Travis Konecny (PHI)",
+    "Injury list: Nikita Kucherov (TBL) OUT to DTD",
+    "Injury list: Anthony Cirelli (TBL) OUT to DTD"
    ]
   }
  ]
