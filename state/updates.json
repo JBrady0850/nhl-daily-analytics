@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.4",
-   "date": "2026-12-10",
-   "n": 4,
-   "utc": "2026-12-10T16:33:01Z",
-   "why": "Game-day watch: CBJ goalie: Jet Greaves (Likely) -> Jet Greaves (Confirmed), reported by Aaron Portzline; OTT goalie: Linus Ullmark (Likely) -> Linus Ullmark (Confirmed), reported by Alex Adams",
-   "changes": [
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Nick Robertson (PIT, IR)",
-    "Injury list: 11 more changes",
-    "Lines changed: TBL"
-   ]
-  },
-  {
    "id": "2026-12-10.5",
    "date": "2026-12-10",
    "n": 5,
@@ -956,6 +939,17 @@
     "Injury list: added Jared McCann (SEA, IR)",
     "Injury list: 5 more changes",
     "Lines changed: DET, EDM, FLA"
+   ]
+  },
+  {
+   "id": "2026-12-14.6",
+   "date": "2026-12-14",
+   "n": 6,
+   "utc": "2026-12-14T17:31:11Z",
+   "why": "Game-day watch: FLA goalie: Akira Schmid (no report) -> Akira Schmid (Confirmed), reported by Rob Darragh",
+   "changes": [
+    "FLA goalie: Akira Schmid (projected) to Akira Schmid (confirmed)",
+    "Injury list: Matthew Tkachuk (FLA) DTD to OUT"
    ]
   }
  ]
