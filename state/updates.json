@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.10",
-   "date": "2026-12-09",
-   "n": 10,
-   "utc": "2026-12-09T23:16:21Z",
-   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Yaroslav Askarov (Likely), reported by Curtis Pashelka; DET lineup changed on Daily Faceoff (Ansar Khan)",
-   "changes": [
-    "SJS goalie: Alex Nedeljkovic (projected) to Yaroslav Askarov (projected)",
-    "SJS @ LAK: LAK win chance 65.1% to 61.9%",
-    "Injury list: added William Wallinder (DET, DTD)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Chris Kreider (MTL)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: 13 more changes"
-   ]
-  },
-  {
    "id": "2026-12-09.11",
    "date": "2026-12-09",
    "n": 11,
@@ -954,6 +936,25 @@
    "why": "Scheduled update (4:45 PM Central)",
    "changes": [
     "No change to goalies, picks, results, injuries, lines or Game Scores"
+   ]
+  },
+  {
+   "id": "2026-12-13.10",
+   "date": "2026-12-13",
+   "n": 10,
+   "utc": "2026-12-14T00:01:19Z",
+   "why": "Game-day watch: STL goalie: Jordan Binnington (no report) -> Jordan Binnington (Confirmed), reported by Lou Korac; STL lineup changed on Daily Faceoff (St. Louis Blues)",
+   "changes": [
+    "ANA goalie: Lukas Dostal (projected) to Ville Husso (confirmed)",
+    "STL goalie: Jordan Binnington (projected) to Jordan Binnington (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Jared McCann (SEA)",
+    "Injury list: 8 more changes",
+    "Lines changed: NYR, STL"
    ]
   }
  ]
