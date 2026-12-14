@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.6",
-   "date": "2026-12-10",
-   "n": 6,
-   "utc": "2026-12-10T17:16:17Z",
-   "why": "Game-day watch: CHI goalie: Drew Commesso (no report) -> Drew Commesso (Likely), reported by Mark Lazerus; BOS goalie: Michael DiPietro (no report) -> Michael DiPietro (Confirmed), reported by Jim McBride; MIN goalie: Filip Gustavsson (no report) -> Filip Gustavsson (Confirmed), reported by Micha...",
-   "changes": [
-    "BOS goalie: Michael DiPietro (projected) to Michael DiPietro (confirmed)",
-    "CGY goalie: Devin Cooley (projected) to Dustin Wolf (confirmed)",
-    "MIN goalie: Filip Gustavsson (projected) to Filip Gustavsson (confirmed)",
-    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
-    "EDM goalie: Devon Levi (projected) to Tristan Jarry (confirmed)",
-    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
-    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
-    "Injury list: added Will Borgen (BOS, DTD)",
-    "Injury list: added Tanner Jeannot (BOS, DTD)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Brayden Pachal (CGY, DTD)",
-    "4 more changes"
-   ]
-  },
-  {
    "id": "2026-12-10.7",
    "date": "2026-12-10",
    "n": 7,
@@ -957,6 +936,26 @@
     "Injury list: removed Ryan Graves (PIT)",
     "Injury list: 6 more changes",
     "Lines changed: CGY, MTL, NJD"
+   ]
+  },
+  {
+   "id": "2026-12-14.8",
+   "date": "2026-12-14",
+   "n": 8,
+   "utc": "2026-12-14T18:46:02Z",
+   "why": "Game-day watch: COL goalie: Scott Wedgewood (Likely) -> Scott Wedgewood (Confirmed), reported by Bailey Curtis; BUF goalie: Colten Ellis (no report) -> Colten Ellis (Confirmed), reported by Paul Hamilton",
+   "changes": [
+    "COL goalie: Scott Wedgewood (projected) to Scott Wedgewood (confirmed)",
+    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
+    "FLA @ PHI pick: FLA 51.5% to PHI 50.3%",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: 9 more changes",
+    "Lines changed: COL, FLA"
    ]
   }
  ]
