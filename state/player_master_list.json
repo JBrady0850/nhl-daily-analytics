@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-14",
-"count": 809,
+"count": 810,
 "players": [
 {
 "team": "ANA",
@@ -4306,6 +4306,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 65
+},
+{
+"team": "PIT",
+"name": "Ilya Solovyov",
+"player_id": "8482470",
+"position": "D",
+"role": "skater",
+"jersey": 7
 },
 {
 "team": "PIT",
