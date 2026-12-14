@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-09.12",
-   "date": "2026-12-09",
-   "n": 12,
-   "utc": "2026-12-10T00:32:27Z",
-   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (Likely) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng",
-   "changes": [
-    "Injury list: removed William Wallinder (DET)",
-    "Injury list: Oliver Ekman-Larsson (TOR) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-12-09.13",
    "date": "2026-12-09",
    "n": 13,
@@ -956,6 +945,24 @@
     "Injury list: added Jared McCann (SEA, IR)",
     "Injury list: 7 more changes",
     "Lines changed: CGY, NYI, PHI, STL, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-14.1",
+   "date": "2026-12-14",
+   "n": 1,
+   "utc": "2026-12-14T15:02:40Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Mon, Dec 14: 5 games",
+    "New Game Score (latest finished game): ANA, CBJ, NYR, STL, TBL, TOR",
+    "Game Score rescored with newer inputs: BOS, CAR",
+    "Season record: 4 more games settled (530 in all)",
+    "Model learning cycle 49 run",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Gabriel Perreault (NYR)",
+    "Injury list: Hampus Lindholm (BOS) OUT to DTD",
+    "Injury list: Lars Eller (FLA) OUT to DTD"
    ]
   }
  ]
