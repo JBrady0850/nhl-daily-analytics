@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.10",
-   "date": "2026-12-10",
-   "n": 10,
-   "utc": "2026-12-10T20:31:37Z",
-   "why": "Game-day watch: VGK goalie: Carter Hart (no report) -> Carter Hart (Confirmed), reported by Vegas Golden Knights",
-   "changes": [
-    "VGK goalie: Carter Hart (projected) to Carter Hart (confirmed)",
-    "Injury list: removed Fedor Svechkov (COL)",
-    "Injury list: removed Mavrik Bourque (NSH)",
-    "Injury list: Scott Wedgewood (COL) DTD to OUT",
-    "Lines changed: ANA, NSH"
-   ]
-  },
-  {
    "id": "2026-12-10.11",
    "date": "2026-12-10",
    "n": 11,
@@ -953,6 +939,22 @@
     "Injury list: added Brett Howden (VGK, OUT)",
     "Injury list: Trevor van Riemsdyk (PIT) DTD to IR",
     "Lines changed: VAN"
+   ]
+  },
+  {
+   "id": "2026-12-14.12",
+   "date": "2026-12-14",
+   "n": 12,
+   "utc": "2026-12-14T23:47:32Z",
+   "why": "Game-day watch: PHI lineup changed on Daily Faceoff (Jackie Spiegel)",
+   "changes": [
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: 6 more changes"
    ]
   }
  ]

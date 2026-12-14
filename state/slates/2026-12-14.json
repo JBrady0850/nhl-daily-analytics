@@ -31,12 +31,12 @@
   },
   {
    "matchup": "UTA @ COL",
-   "home_win_prob": 0.5943,
+   "home_win_prob": 0.5969,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.583,
-    "away_prob": 0.417,
+    "home_prob": 0.5881,
+    "away_prob": 0.4119,
     "books": 5
    },
    "model_home_win_prob": 0.6057,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "EDM @ MTL",
-   "home_win_prob": 0.4801,
+   "home_win_prob": 0.4874,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5118,
-    "away_prob": 0.4882,
+    "home_prob": 0.5265,
+    "away_prob": 0.4735,
     "books": 6
    },
    "model_home_win_prob": 0.4484,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "FLA @ PHI",
-   "home_win_prob": 0.5027,
+   "home_win_prob": 0.5011,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4733,
-    "away_prob": 0.5267,
+    "home_prob": 0.4702,
+    "away_prob": 0.5298,
     "books": 6
    },
    "model_home_win_prob": 0.5321,
