@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-15",
-"count": 808,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -5026,14 +5026,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 94
-},
-{
-"team": "TBL",
-"name": "Dominic James",
-"player_id": "8483752",
-"position": "C",
-"role": "skater",
-"jersey": 17
 },
 {
 "team": "TBL",

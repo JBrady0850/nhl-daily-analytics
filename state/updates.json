@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-11.6",
-   "date": "2026-12-11",
-   "n": 6,
-   "utc": "2026-12-11T20:01:21Z",
-   "why": "Game-day watch: LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley; SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Likely), reported by Curtis Pashelka",
-   "changes": [
-    "Injury list: added Tyler Bertuzzi (CHI, DTD)",
-    "Injury list: added Nick Foligno (MIN, OUT)",
-    "Injury list: added Trevor van Riemsdyk (PIT, DTD)",
-    "Injury list: removed Alec Regula (EDM)",
-    "Injury list: removed Danila Yurov (MIN)",
-    "Injury list: Ivan Demidov (MTL) DTD to OUT",
-    "Injury list: 3 more changes",
-    "Lines changed: COL, MIN, NJD, NYR, TOR"
-   ]
-  },
-  {
    "id": "2026-12-11.7",
    "date": "2026-12-11",
    "n": 7,
@@ -950,6 +933,19 @@
     "Injury list: added Gabriel Perreault (NYR, IR)",
     "Injury list: removed Evan Rodrigues (NJD)",
     "Lines changed: DAL, STL, TOR"
+   ]
+  },
+  {
+   "id": "2026-12-15.10",
+   "date": "2026-12-15",
+   "n": 10,
+   "utc": "2026-12-15T18:46:15Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (Likely) -> Joel Hofer (Confirmed), reported by Lou Korac",
+   "changes": [
+    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
+    "Injury list: removed Oliver Ekman-Larsson (TOR)",
+    "Injury list: removed Alex Iafallo (WPG)",
+    "Injury list: Sam O'Reilly (TBL) IR to DTD"
    ]
   }
  ]
