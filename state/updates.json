@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-11.1",
-   "date": "2026-12-11",
-   "n": 1,
-   "utc": "2026-12-11T15:02:27Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Fri, Dec 11: 4 games",
-    "New Game Score (latest finished game): ANA, BOS, BUF, CBJ, CGY, CHI, EDM, FLA, MIN, MTL, NSH, NYI, OTT, PIT, SEA, STL, TBL, UTA, VAN, VGK, WPG, WSH",
-    "Season record: 11 more games settled (509 in all)",
-    "Model learning cycle 46 run",
-    "Injury list: added Connor Murphy (EDM, DTD)",
-    "Injury list: added Kaiden Guhle (MTL, DTD)",
-    "Injury list: added Robert Thomas (STL, DTD)",
-    "Injury list: added Tomas Hertl (VGK, DTD)",
-    "Injury list: added Mario Ferraro (WPG, DTD)",
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: 14 more changes"
-   ]
-  },
-  {
    "id": "2026-12-11.2",
    "date": "2026-12-11",
    "n": 2,
@@ -954,6 +934,17 @@
     "Injury list: Igor Shesterkin (NYR) LTIR to IR",
     "Injury list: Joe Veleno (NYR) LTIR to IR",
     "Injury list: 4 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-15.5",
+   "date": "2026-12-15",
+   "n": 5,
+   "utc": "2026-12-15T16:16:35Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (Likely) -> Jet Greaves (Confirmed), reported by Aaron Portzline; PIT goalie: Arturs Silovs (Likely) -> Arturs Silovs (Confirmed), reported by Josh Getzoff",
+   "changes": [
+    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
+    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)"
    ]
   }
  ]
