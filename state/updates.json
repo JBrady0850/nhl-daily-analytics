@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.12",
-   "date": "2026-12-10",
-   "n": 12,
-   "utc": "2026-12-10T23:01:39Z",
-   "why": "Game-day watch: CHI goalie: Drew Commesso (Likely) -> Drew Commesso (Confirmed), reported by Vinnie Parise; BUF lineup changed on Daily Faceoff (Heather Engel)",
-   "changes": [
-    "CHI goalie: Drew Commesso (projected) to Drew Commesso (confirmed)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Brayden Pachal (CGY, DTD)",
-    "Injury list: added Nino Niederreiter (NSH, DTD)",
-    "Injury list: added Logan Stanley (NYI, OUT)",
-    "Injury list: added Nicholas Robertson (PIT, IR)",
-    "Injury list: removed Anthony Mantha (NJD)",
-    "Injury list: 9 more changes",
-    "Lines changed: BUF"
-   ]
-  },
-  {
    "id": "2026-12-10.13",
    "date": "2026-12-10",
    "n": 13,
@@ -956,6 +938,27 @@
     "Injury list: removed Ryan Graves (PIT)",
     "Injury list: 7 more changes",
     "Lines changed: PHI"
+   ]
+  },
+  {
+   "id": "2026-12-15.1",
+   "date": "2026-12-15",
+   "n": 1,
+   "utc": "2026-12-15T15:01:34Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Tue, Dec 15: 11 games",
+    "New Game Score (latest finished game): COL, EDM, FLA, MTL, PHI, SJS, UTA, VAN",
+    "Game Score rescored with newer inputs: BUF, OTT",
+    "Season record: 5 more games settled (535 in all)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Trent Frederic (EDM, DTD)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: 12 more changes",
+    "Lines changed: COL, LAK, NSH, VGK, WPG"
    ]
   }
  ]
