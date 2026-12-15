@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-11.8",
-   "date": "2026-12-11",
-   "n": 8,
-   "utc": "2026-12-11T22:47:34Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: removed Brayden Pachal (CGY)",
-    "Injury list: removed Gabriel Perreault (NYR)",
-    "Injury list: Brett Pesce (NJD) IR to LTIR",
-    "Injury list: Cody Glass (NJD) OUT to IR"
-   ]
-  },
-  {
    "id": "2026-12-11.9",
    "date": "2026-12-11",
    "n": 9,
@@ -946,6 +933,16 @@
     "Injury list: Jonah Gadjovich (FLA) LTIR to IR",
     "Injury list: 6 more changes",
     "Lines changed: CAR"
+   ]
+  },
+  {
+   "id": "2026-12-15.12",
+   "date": "2026-12-15",
+   "n": 12,
+   "utc": "2026-12-15T22:46:31Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "No change to goalies, picks, results, injuries, lines or Game Scores"
    ]
   }
  ]

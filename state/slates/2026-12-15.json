@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "NYR @ NJD",
-   "home_win_prob": 0.7019,
+   "home_win_prob": 0.7029,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.6822,
-    "away_prob": 0.3178,
+    "home_prob": 0.6843,
+    "away_prob": 0.3157,
     "books": 6
    },
    "model_home_win_prob": 0.7216,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "CAR @ CBJ",
-   "home_win_prob": 0.3138,
+   "home_win_prob": 0.3158,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.3028,
-    "away_prob": 0.6972,
+    "home_prob": 0.3068,
+    "away_prob": 0.6932,
     "books": 6
    },
    "model_home_win_prob": 0.3248,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "TBL @ PIT",
-   "home_win_prob": 0.4243,
+   "home_win_prob": 0.4254,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4362,
-    "away_prob": 0.5638,
+    "home_prob": 0.4385,
+    "away_prob": 0.5615,
     "books": 6
    },
    "model_home_win_prob": 0.4123,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "CGY @ BUF",
-   "home_win_prob": 0.5557,
+   "home_win_prob": 0.553,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5612,
-    "away_prob": 0.4388,
+    "home_prob": 0.5557,
+    "away_prob": 0.4443,
     "books": 6
    },
    "model_home_win_prob": 0.5503,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "WSH @ DAL",
-   "home_win_prob": 0.5494,
+   "home_win_prob": 0.5461,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.54,
-    "away_prob": 0.46,
+    "home_prob": 0.5336,
+    "away_prob": 0.4664,
     "books": 6
    },
    "model_home_win_prob": 0.5587,
@@ -255,12 +255,12 @@
   },
   {
    "matchup": "NYI @ UTA",
-   "home_win_prob": 0.4607,
+   "home_win_prob": 0.4613,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5108,
-    "away_prob": 0.4892,
+    "home_prob": 0.5119,
+    "away_prob": 0.4881,
     "books": 5
    },
    "model_home_win_prob": 0.4106,
@@ -283,12 +283,12 @@
   },
   {
    "matchup": "WPG @ STL",
-   "home_win_prob": 0.503,
+   "home_win_prob": 0.5013,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.514,
-    "away_prob": 0.486,
+    "home_prob": 0.5108,
+    "away_prob": 0.4892,
     "books": 6
    },
    "model_home_win_prob": 0.4919,
