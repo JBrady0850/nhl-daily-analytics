@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.11",
-   "date": "2026-12-10",
-   "n": 11,
-   "utc": "2026-12-10T22:47:53Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: added Anthony Mantha (NJD, LTIR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 9 more changes",
-    "Lines changed: BUF"
-   ]
-  },
-  {
    "id": "2026-12-10.12",
    "date": "2026-12-10",
    "n": 12,
@@ -955,6 +938,24 @@
     "Injury list: added Ryan Graves (PIT, IR)",
     "Injury list: added Jared McCann (SEA, IR)",
     "Injury list: 6 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-14.13",
+   "date": "2026-12-14",
+   "n": 13,
+   "utc": "2026-12-15T01:46:27Z",
+   "why": "Game-day watch: UTA goalie: Karel Vejmelka (Likely) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart",
+   "changes": [
+    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: 7 more changes",
+    "Lines changed: PHI"
    ]
   }
  ]

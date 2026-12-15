@@ -31,12 +31,12 @@
   },
   {
    "matchup": "UTA @ COL",
-   "home_win_prob": 0.5969,
+   "home_win_prob": 0.5953,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.5881,
-    "away_prob": 0.4119,
+    "home_prob": 0.5848,
+    "away_prob": 0.4152,
     "books": 5
    },
    "model_home_win_prob": 0.6057,
