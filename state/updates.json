@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-11.4",
-   "date": "2026-12-11",
-   "n": 4,
-   "utc": "2026-12-11T17:16:26Z",
-   "why": "Game-day watch: NYR goalie: Joonas Korpisalo (no report) -> Joonas Korpisalo (Likely), reported by Peter Baugh",
-   "changes": [
-    "Injury list: added Alexandre Texier (MTL, DTD)",
-    "Injury list: removed William Carrier (CAR)",
-    "Injury list: removed Cole McWard (TOR)",
-    "Lines changed: PHI"
-   ]
-  },
-  {
    "id": "2026-12-11.5",
    "date": "2026-12-11",
    "n": 5,
@@ -939,6 +926,23 @@
    "changes": [
     "Injury list: John Gibson (DET) DTD to OUT",
     "Lines changed: NYR"
+   ]
+  },
+  {
+   "id": "2026-12-15.8",
+   "date": "2026-12-15",
+   "n": 8,
+   "utc": "2026-12-15T18:03:17Z",
+   "why": "Game-day watch: CAR goalie: Brandon Bussi (no report) -> Pyotr Kochetkov (Likely), reported by Walt Ruff; NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Confirmed), reported by Andrew Crane; SEA goalie: Philipp Grubauer (no report) -> Philipp Grubauer (Likely), reported by Mike Benton...",
+   "changes": [
+    "WPG @ STL: STL win chance 53.1% to 50.1%",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Robert Thomas (STL, OUT)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Brayden Pachal (CGY)",
+    "Injury list: 9 more changes"
    ]
   }
  ]
