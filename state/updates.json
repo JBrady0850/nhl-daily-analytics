@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.14",
-   "date": "2026-12-10",
-   "n": 14,
-   "utc": "2026-12-11T00:46:34Z",
-   "why": "Game-day watch: UTA lineup changed on Daily Faceoff (Cole Bagley)",
-   "changes": [
-    "Injury list: removed Nick Schmaltz (UTA)",
-    "Injury list: removed John Marino (UTA)",
-    "Injury list: Ivan Demidov (MTL) DTD to OUT",
-    "Injury list: Sam O'Reilly (TBL) OUT to IR",
-    "Lines changed: EDM, VGK"
-   ]
-  },
-  {
    "id": "2026-12-10.15",
    "date": "2026-12-10",
    "n": 15,
@@ -958,6 +944,20 @@
     "Injury list: removed Mathieu Olivier (CBJ)",
     "Injury list: removed Brayden Pachal (CGY)",
     "Injury list: removed Gabriel Perreault (NYR)"
+   ]
+  },
+  {
+   "id": "2026-12-15.3",
+   "date": "2026-12-15",
+   "n": 3,
+   "utc": "2026-12-15T15:49:52Z",
+   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Jet Greaves (Likely), reported by Brian Hedger; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; BOS goalie: Jeremy Swayman (no report) -> Jeremy Swayman (Likely); BUF goalie: Ukko-Pekka Luukko...",
+   "changes": [
+    "CBJ goalie: Cam Talbot (projected) to Jet Greaves (projected)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Lines changed: BOS, FLA"
    ]
   }
  ]
