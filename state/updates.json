@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-11.7",
-   "date": "2026-12-11",
-   "n": 7,
-   "utc": "2026-12-11T22:01:08Z",
-   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (Likely) -> Alex Nedeljkovic (Confirmed), reported by Sheng Peng",
-   "changes": [
-    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: 8 more changes",
-    "Lines changed: SEA"
-   ]
-  },
-  {
    "id": "2026-12-11.8",
    "date": "2026-12-11",
    "n": 8,
@@ -946,6 +928,24 @@
     "Injury list: removed Oliver Ekman-Larsson (TOR)",
     "Injury list: removed Alex Iafallo (WPG)",
     "Injury list: Sam O'Reilly (TBL) IR to DTD"
+   ]
+  },
+  {
+   "id": "2026-12-15.11",
+   "date": "2026-12-15",
+   "n": 11,
+   "utc": "2026-12-15T22:01:51Z",
+   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Confirmed), reported by Mike Vogel",
+   "changes": [
+    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
+    "Injury list: added Victor Olofsson (VGK, DTD)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Tyler Toffoli (SJS)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Thatcher Demko (VAN)",
+    "Injury list: Jonah Gadjovich (FLA) LTIR to IR",
+    "Injury list: 6 more changes",
+    "Lines changed: CAR"
    ]
   }
  ]

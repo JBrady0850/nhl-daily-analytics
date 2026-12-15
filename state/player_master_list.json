@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-15",
-"count": 807,
+"count": 803,
 "players": [
 {
 "team": "ANA",
@@ -2997,14 +2997,6 @@
 },
 {
 "team": "NJD",
-"name": "Marc McLaughlin",
-"player_id": "8483397",
-"position": "C",
-"role": "skater",
-"jersey": 21
-},
-{
-"team": "NJD",
 "name": "Nico Hischier",
 "player_id": "8480002",
 "position": "C",
@@ -5261,14 +5253,6 @@
 },
 {
 "team": "TOR",
-"name": "Luke Haymes",
-"player_id": "8485467",
-"position": "C",
-"role": "skater",
-"jersey": 37
-},
-{
-"team": "TOR",
 "name": "Teddy Blueger",
 "player_id": "8476927",
 "position": "C",
@@ -5290,14 +5274,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 8
-},
-{
-"team": "TOR",
-"name": "Cole McWard",
-"player_id": "8484287",
-"position": "D",
-"role": "skater",
-"jersey": 82
 },
 {
 "team": "TOR",
@@ -5349,14 +5325,6 @@
 },
 {
 "team": "TOR",
-"name": "Noah Chadwick",
-"player_id": "8484464",
-"position": "D",
-"role": "skater",
-"jersey": 58
-},
-{
-"team": "TOR",
 "name": "Oliver Ekman-Larsson",
 "player_id": "8475171",
 "position": "D",
@@ -5378,14 +5346,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 41
-},
-{
-"team": "TOR",
-"name": "Artur Akhtyamov",
-"player_id": "8482515",
-"position": "G",
-"role": "goalie",
-"jersey": 70
 },
 {
 "team": "TOR",
@@ -6042,6 +6002,14 @@
 "position": "R",
 "role": "skater",
 "jersey": 42
+},
+{
+"team": "VGK",
+"name": "Jonas Rondbjerg",
+"player_id": "8480007",
+"position": "R",
+"role": "skater",
+"jersey": 46
 },
 {
 "team": "VGK",
