@@ -115,12 +115,12 @@
   },
   {
    "matchup": "FLA @ BOS",
-   "home_win_prob": 0.4121,
+   "home_win_prob": 0.4113,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4822,
-    "away_prob": 0.5178,
+    "home_prob": 0.4808,
+    "away_prob": 0.5192,
     "books": 6
    },
    "model_home_win_prob": 0.3419,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "CGY @ BUF",
-   "home_win_prob": 0.571,
+   "home_win_prob": 0.5707,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5916,
-    "away_prob": 0.4084,
+    "home_prob": 0.5911,
+    "away_prob": 0.4089,
     "books": 6
    },
    "model_home_win_prob": 0.5503,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "WSH @ DAL",
-   "home_win_prob": 0.5461,
+   "home_win_prob": 0.5458,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5336,
-    "away_prob": 0.4664,
+    "home_prob": 0.5329,
+    "away_prob": 0.4671,
     "books": 6
    },
    "model_home_win_prob": 0.5587,
@@ -227,12 +227,12 @@
   },
   {
    "matchup": "LAK @ DET",
-   "home_win_prob": 0.5424,
+   "home_win_prob": 0.5408,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5,
-    "away_prob": 0.5,
+    "home_prob": 0.4967,
+    "away_prob": 0.5033,
     "books": 6
    },
    "model_home_win_prob": 0.5849,
