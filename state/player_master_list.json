@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-15",
-"count": 810,
+"count": 809,
 "players": [
 {
 "team": "ANA",
@@ -2162,14 +2162,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 46
-},
-{
-"team": "EDM",
-"name": "Viljami Marjala",
-"player_id": "8482759",
-"position": "L",
-"role": "skater",
-"jersey": 57
 },
 {
 "team": "EDM",

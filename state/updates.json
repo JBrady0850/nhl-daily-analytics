@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-10.13",
-   "date": "2026-12-10",
-   "n": 13,
-   "utc": "2026-12-10T23:46:34Z",
-   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Confirmed), reported by Benjamin Pierce; TBL lineup changed on Daily Faceoff (Benjamin Pierce); PIT lineup changed on Daily Faceoff (@penguins); CBJ lineup changed on Daily Faceoff (@BlueJacketsNHL); BUF lineup chan...",
-   "changes": [
-    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
-    "Injury list: removed Tyson Kozak (BUF)",
-    "Injury list: removed Nicholas Robertson (PIT)",
-    "Lines changed: BUF, CBJ, PIT, TBL"
-   ]
-  },
-  {
    "id": "2026-12-10.14",
    "date": "2026-12-10",
    "n": 14,
@@ -959,6 +946,18 @@
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: 12 more changes",
     "Lines changed: COL, LAK, NSH, VGK, WPG"
+   ]
+  },
+  {
+   "id": "2026-12-15.2",
+   "date": "2026-12-15",
+   "n": 2,
+   "utc": "2026-12-15T15:48:05Z",
+   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Jet Greaves (Likely), reported by Brian Hedger; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; BOS goalie: Jeremy Swayman (no report) -> Jeremy Swayman (Likely); BUF goalie: Ukko-Pekka Luukko...",
+   "changes": [
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Brayden Pachal (CGY)",
+    "Injury list: removed Gabriel Perreault (NYR)"
    ]
   }
  ]
