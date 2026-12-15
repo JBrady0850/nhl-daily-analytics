@@ -4117,19 +4117,19 @@
 },
 {
 "team": "PHI",
+"name": "Aleksei Kolosov",
+"player_id": "8482783",
+"position": "G",
+"role": "goalie",
+"jersey": 35
+},
+{
+"team": "PHI",
 "name": "Dan Vladar",
 "player_id": "8478435",
 "position": "G",
 "role": "goalie",
 "jersey": 80
-},
-{
-"team": "PHI",
-"name": "Erik Portillo",
-"player_id": "8481707",
-"position": "G",
-"role": "goalie",
-"jersey": 30
 },
 {
 "team": "PHI",

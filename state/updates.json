@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-11.2",
-   "date": "2026-12-11",
-   "n": 2,
-   "utc": "2026-12-11T15:31:28Z",
-   "why": "Game-day watch: NYI goalie: nothing saved -> Semyon Varlamov (Confirmed), reported by Stefen Rosner; CAR goalie: nothing saved -> Brandon Bussi (Likely), reported by Cory Lavalette; CGY goalie: nothing saved -> Devin Cooley (no report); PHI goalie: nothing saved -> Joseph Woll (no report); NYR go...",
-   "changes": [
-    "NYI goalie: Semyon Varlamov (rotation guess) to Semyon Varlamov (confirmed)",
-    "CAR goalie: Pyotr Kochetkov (rotation guess) to Brandon Bussi (projected)",
-    "NYR goalie: Dylan Garand (rotation guess) to Joonas Korpisalo (projected)",
-    "DET goalie: John Gibson (rotation guess) to Daniil Tarasov (confirmed)",
-    "CGY goalie: Devin Cooley (rotation guess) to Devin Cooley (projected)",
-    "PHI goalie: Joseph Woll (rotation guess) to Joseph Woll (projected)",
-    "LAK goalie: Darcy Kuemper (rotation guess) to Darcy Kuemper (projected)",
-    "SJS goalie: Yaroslav Askarov (rotation guess) to Alex Nedeljkovic (projected)",
-    "LAK @ SJS: LAK win chance 52.6% to 55.1%",
-    "Injury list: added Brayden Pachal (CGY, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "6 more changes"
-   ]
-  },
-  {
    "id": "2026-12-11.3",
    "date": "2026-12-11",
    "n": 3,
@@ -945,6 +924,21 @@
    "changes": [
     "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
     "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-15.6",
+   "date": "2026-12-15",
+   "n": 6,
+   "utc": "2026-12-15T17:01:46Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by Brooks Bratten; BOS goalie: Jeremy Swayman (Likely) -> Jeremy Swayman (Confirmed), reported by Scott McLaughlin; CGY goalie: Dustin Wolf (no report) -> Dustin Wolf (Confirmed), reported by Derek Wills; DET...",
+   "changes": [
+    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
+    "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
+    "CGY goalie: Dustin Wolf (projected) to Dustin Wolf (confirmed)",
+    "DET goalie: Michal Postava (projected) to Michal Postava (confirmed)",
+    "Injury list: removed Jonathan Huberdeau (CGY)",
+    "Injury list: removed Jesper Bratt (NJD)"
    ]
   }
  ]
