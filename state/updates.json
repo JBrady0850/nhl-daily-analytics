@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.13",
-   "date": "2026-12-12",
-   "n": 13,
-   "utc": "2026-12-12T20:01:39Z",
-   "why": "Game-day watch: MIN lineup changed on Daily Faceoff (Projected)",
-   "changes": [
-    "Injury list: removed Connor Murphy (EDM)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: 6 more changes",
-    "Lines changed: MIN, VGK"
-   ]
-  },
-  {
    "id": "2026-12-12.14",
    "date": "2026-12-12",
    "n": 14,
@@ -946,6 +929,17 @@
     "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
     "VGK goalie: Carter Hart (projected) to Adin Hill (projected)",
     "Injury list: added Gabriel Perreault (NYR, IR)"
+   ]
+  },
+  {
+   "id": "2026-12-16.12",
+   "date": "2026-12-16",
+   "n": 12,
+   "utc": "2026-12-16T20:46:18Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Iain MacIntyre",
+   "changes": [
+    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
+    "Lines changed: VGK"
    ]
   }
  ]
