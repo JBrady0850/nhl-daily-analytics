@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-16",
-"count": 805,
+"count": 804,
 "players": [
 {
 "team": "ANA",
@@ -473,7 +473,7 @@
 "player_id": "8482073",
 "position": "D",
 "role": "skater",
-"jersey": null
+"jersey": 4
 },
 {
 "team": "BUF",
@@ -2058,14 +2058,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 10
-},
-{
-"team": "EDM",
-"name": "Alec Regula",
-"player_id": "8480831",
-"position": "D",
-"role": "skater",
-"jersey": 75
 },
 {
 "team": "EDM",

@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.3",
-   "date": "2026-12-12",
-   "n": 3,
-   "utc": "2026-12-12T15:46:27Z",
-   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Cam Talbot (Confirmed), reported by Mark Scheig; BUF goalie: Alex Lyon (no report) -> Ukko-Pekka Luukkonen (Likely), reported by Rachel Lenzi",
-   "changes": [
-    "CBJ goalie: Cam Talbot (projected) to Cam Talbot (confirmed)",
-    "BUF goalie: Alex Lyon (projected) to Ukko-Pekka Luukkonen (projected)",
-    "ANA @ BUF: BUF win chance 50.9% to 53.2%",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 4 more changes",
-    "Lines changed: CBJ"
-   ]
-  },
-  {
    "id": "2026-12-12.4",
    "date": "2026-12-12",
    "n": 4,
@@ -948,6 +928,27 @@
     "Injury list: Robert Thomas (STL) OUT to DTD",
     "Injury list: Nikita Kucherov (TBL) OUT to DTD",
     "Injury list: 2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-16.2",
+   "date": "2026-12-16",
+   "n": 2,
+   "utc": "2026-12-16T15:46:32Z",
+   "why": "Game-day watch: NYI goalie: nothing saved -> Semyon Varlamov (no report); COL goalie: nothing saved -> Scott Wedgewood (no report); SJS goalie: nothing saved -> Yaroslav Askarov (no report); VGK goalie: nothing saved -> Carter Hart (no report); VAN goalie: nothing saved -> Leevi Merilainen (no re...",
+   "changes": [
+    "NYI goalie: Semyon Varlamov (rotation guess) to Semyon Varlamov (projected)",
+    "COL goalie: Scott Wedgewood (rotation guess) to Scott Wedgewood (projected)",
+    "VAN goalie: Kevin Lankinen (rotation guess) to Leevi Meril\u00e4inen (projected)",
+    "ANA goalie: Ville Husso (rotation guess) to Ville Husso (projected)",
+    "VAN @ ANA: ANA win chance 63.3% to 65.6%",
+    "SJS goalie: Yaroslav Askarov (rotation guess) to Yaroslav Askarov (projected)",
+    "VGK goalie: Adin Hill (rotation guess) to Carter Hart (projected)",
+    "NYR goalie: Dylan Garand (rotation guess) to Dylan Garand (projected)",
+    "PHI goalie: Joseph Woll (rotation guess) to Joseph Woll (projected)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: added Tyler Toffoli (SJS, DTD)",
+    "6 more changes"
    ]
   }
  ]
