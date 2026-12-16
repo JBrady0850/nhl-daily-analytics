@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.4",
-   "date": "2026-12-12",
-   "n": 4,
-   "utc": "2026-12-12T16:01:19Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Confirmed), reported by Rachel Herzog",
-   "changes": [
-    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
-    "Lines changed: BUF, CHI"
-   ]
-  },
-  {
    "id": "2026-12-12.5",
    "date": "2026-12-12",
    "n": 5,
@@ -949,6 +938,16 @@
     "Injury list: added Gabriel Perreault (NYR, IR)",
     "Injury list: added Tyler Toffoli (SJS, DTD)",
     "6 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-16.3",
+   "date": "2026-12-16",
+   "n": 3,
+   "utc": "2026-12-16T16:16:15Z",
+   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Likely), reported by Jordan Hall",
+   "changes": [
+    "No change to goalies, picks, results, injuries, lines or Game Scores"
    ]
   }
  ]
