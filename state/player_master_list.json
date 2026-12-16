@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-16",
-"count": 802,
+"count": 800,
 "players": [
 {
 "team": "ANA",
@@ -3061,14 +3061,6 @@
 },
 {
 "team": "NJD",
-"name": "Ethan Edwards",
-"player_id": "8482194",
-"position": "D",
-"role": "skater",
-"jersey": 73
-},
-{
-"team": "NJD",
 "name": "Johnathan Kovacevic",
 "player_id": "8480192",
 "position": "D",
@@ -3106,14 +3098,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 34
-},
-{
-"team": "NJD",
-"name": "Ben Steeves",
-"player_id": "8484834",
-"position": "L",
-"role": "skater",
-"jersey": 68
 },
 {
 "team": "NJD",

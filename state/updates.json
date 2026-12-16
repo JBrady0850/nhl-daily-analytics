@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.11",
-   "date": "2026-12-12",
-   "n": 11,
-   "utc": "2026-12-12T18:46:46Z",
-   "why": "Game-day watch: SEA goalie: Philipp Grubauer (no report) -> Philipp Grubauer (Likely), reported by Circling Seattle Sports; PIT goalie: Arturs Silovs (no report) -> Sergei Murashov (Confirmed), reported by King Jemison",
-   "changes": [
-    "PIT goalie: Arturs Silovs (projected) to Sergei Murashov (confirmed)",
-    "Injury list: added Kirill Kaprizov (MIN, IR)",
-    "Injury list: Robert Thomas (STL) DTD to OUT",
-    "Lines changed: MIN"
-   ]
-  },
-  {
    "id": "2026-12-12.12",
    "date": "2026-12-12",
    "n": 12,
@@ -947,6 +934,23 @@
     "Injury list: removed Miles Wood (TOR)",
     "Injury list: 4 more changes",
     "Lines changed: COL"
+   ]
+  },
+  {
+   "id": "2026-12-16.10",
+   "date": "2026-12-16",
+   "n": 10,
+   "utc": "2026-12-16T19:47:27Z",
+   "why": "Game-day watch: VGK goalie: Carter Hart (no report) -> Adin Hill (no report)",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 5 more changes",
+    "Lines changed: NJD"
    ]
   }
  ]
