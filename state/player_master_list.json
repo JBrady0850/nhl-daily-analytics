@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-16",
-"count": 804,
+"count": 803,
 "players": [
 {
 "team": "ANA",
@@ -1418,6 +1418,14 @@
 "position": "C",
 "role": "skater",
 "jersey": 88
+},
+{
+"team": "COL",
+"name": "Matthew DiMarsico",
+"player_id": "8486151",
+"position": "C",
+"role": "skater",
+"jersey": 14
 },
 {
 "team": "COL",
@@ -5053,14 +5061,6 @@
 },
 {
 "team": "TBL",
-"name": "Nick Abruzzese",
-"player_id": "8481720",
-"position": "C",
-"role": "skater",
-"jersey": 80
-},
-{
-"team": "TBL",
 "name": "Yanni Gourde",
 "player_id": "8476826",
 "position": "C",
@@ -5162,14 +5162,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 38
-},
-{
-"team": "TBL",
-"name": "Jakob Pelletier",
-"player_id": "8481592",
-"position": "L",
-"role": "skater",
-"jersey": 22
 },
 {
 "team": "TBL",

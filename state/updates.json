@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.6",
-   "date": "2026-12-12",
-   "n": 6,
-   "utc": "2026-12-12T16:46:13Z",
-   "why": "Game-day watch: DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Bruce LeVine",
-   "changes": [
-    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
-    "Lines changed: EDM"
-   ]
-  },
-  {
    "id": "2026-12-12.7",
    "date": "2026-12-12",
    "n": 7,
@@ -945,6 +934,17 @@
    "changes": [
     "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
     "Lines changed: TBL"
+   ]
+  },
+  {
+   "id": "2026-12-16.5",
+   "date": "2026-12-16",
+   "n": 5,
+   "utc": "2026-12-16T18:02:00Z",
+   "why": "Game-day watch: NYI goalie: Semyon Varlamov (no report) -> Semyon Varlamov (Likely), reported by Stefen Rosner; COL goalie: Scott Wedgewood (no report) -> Ilya Nabokov (Likely), reported by Jesse Montano",
+   "changes": [
+    "COL goalie: Scott Wedgewood (projected) to Ilya Nabokov (projected)",
+    "Lines changed: CBJ, DAL, EDM, STL"
    ]
   }
  ]
