@@ -31,12 +31,12 @@
   },
   {
    "matchup": "VAN @ ANA",
-   "home_win_prob": 0.6586,
+   "home_win_prob": 0.654,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.7031,
-    "away_prob": 0.2969,
+    "home_prob": 0.6938,
+    "away_prob": 0.3062,
     "books": 6
    },
    "model_home_win_prob": 0.6142,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "SJS @ VGK",
-   "home_win_prob": 0.636,
+   "home_win_prob": 0.6351,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6771,
-    "away_prob": 0.3229,
+    "home_prob": 0.6753,
+    "away_prob": 0.3247,
     "books": 6
    },
    "model_home_win_prob": 0.5949,
