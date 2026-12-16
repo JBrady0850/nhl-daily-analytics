@@ -59,22 +59,22 @@
   },
   {
    "matchup": "SJS @ VGK",
-   "home_win_prob": 0.6242,
+   "home_win_prob": 0.642,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6765,
-    "away_prob": 0.3235,
+    "home_prob": 0.6771,
+    "away_prob": 0.3229,
     "books": 6
    },
-   "model_home_win_prob": 0.572,
+   "model_home_win_prob": 0.6069,
    "home_pillars": {
     "p1_form": 9.205,
-    "p2_absence": -3.174,
+    "p2_absence": -1.266,
     "p3_motivation": 0.421,
-    "p4_gvi": -4.212,
+    "p4_gvi": -0.598,
     "p5_friction": 1.11,
-    "adj_raa": 53.35
+    "adj_raa": 58.872
    },
    "away_pillars": {
     "p1_form": -0.654,

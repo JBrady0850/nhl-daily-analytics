@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.12",
-   "date": "2026-12-12",
-   "n": 12,
-   "utc": "2026-12-12T19:31:04Z",
-   "why": "Game-day watch: VAN goalie: Kevin Lankinen (no report) -> Kevin Lankinen (Likely), reported by Brendan Batchelor",
-   "changes": [
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 5 more changes",
-    "Lines changed: VAN"
-   ]
-  },
-  {
    "id": "2026-12-12.13",
    "date": "2026-12-12",
    "n": 13,
@@ -951,6 +934,18 @@
     "Injury list: added Miles Wood (TOR, LTIR)",
     "Injury list: 5 more changes",
     "Lines changed: NJD"
+   ]
+  },
+  {
+   "id": "2026-12-16.11",
+   "date": "2026-12-16",
+   "n": 11,
+   "utc": "2026-12-16T20:01:17Z",
+   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (Likely) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng; VGK goalie: Carter Hart (no report) -> Adin Hill (no report)",
+   "changes": [
+    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
+    "VGK goalie: Carter Hart (projected) to Adin Hill (projected)",
+    "Injury list: added Gabriel Perreault (NYR, IR)"
    ]
   }
  ]
