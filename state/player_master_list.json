@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-16",
-"count": 803,
+"count": 804,
 "players": [
 {
 "team": "ANA",
@@ -2722,6 +2722,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 71
+},
+{
+"team": "MIN",
+"name": "Arthur Kaliyev",
+"player_id": "8481560",
+"position": "R",
+"role": "skater",
+"jersey": 48
 },
 {
 "team": "MIN",

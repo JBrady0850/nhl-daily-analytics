@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.1",
-   "date": "2026-12-12",
-   "n": 1,
-   "utc": "2026-12-12T15:01:34Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Sat, Dec 12: 13 games",
-    "New Game Score (latest finished game): CAR, CGY, DET, LAK, NYI, NYR, PHI, SJS",
-    "Season record: 4 more games settled (513 in all)",
-    "Model learning cycle 47 run",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Alec Regula (EDM, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, IR)",
-    "Injury list: added Quinton Byfield (LAK, DTD)",
-    "Injury list: added Nino Niederreiter (NSH, DTD)",
-    "Injury list: 16 more changes",
-    "Lines changed: CGY, DET, LAK, PHI, PIT"
-   ]
-  },
-  {
    "id": "2026-12-12.2",
    "date": "2026-12-12",
    "n": 2,
@@ -948,6 +927,19 @@
     "Injury list: Jonah Gadjovich (FLA) IR to LTIR",
     "Injury list: 5 more changes",
     "Lines changed: DET, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-15.15",
+   "date": "2026-12-15",
+   "n": 15,
+   "utc": "2026-12-16T01:48:01Z",
+   "why": "Game-day watch: UTA goalie: Sebastian Cossa (no report) -> Sebastian Cossa (Confirmed), reported by Catherine Bogart",
+   "changes": [
+    "Injury list: added Andrei Vasilevskiy (TBL, OUT)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Brayden Pachal (CGY)",
+    "Injury list: removed Gabriel Perreault (NYR)"
    ]
   }
  ]
