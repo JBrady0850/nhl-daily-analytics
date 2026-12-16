@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.8",
-   "date": "2026-12-12",
-   "n": 8,
-   "utc": "2026-12-12T17:32:40Z",
-   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Florida Panthers",
-   "changes": [
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 12 more changes"
-   ]
-  },
-  {
    "id": "2026-12-12.9",
    "date": "2026-12-12",
    "n": 9,
@@ -943,6 +927,25 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: added Miles Wood (TOR, LTIR)",
     "Injury list: 6 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-16.7",
+   "date": "2026-12-16",
+   "n": 7,
+   "utc": "2026-12-16T18:46:21Z",
+   "why": "Game-day watch: COL goalie: Ilya Nabokov (Likely) -> Ilya Nabokov (Confirmed), reported by Conor McGahey; ANA goalie: Ville Husso (no report) -> Ville Husso (Confirmed), reported by Derek Lee; NYR goalie: Dylan Garand (no report) -> Dylan Garand (Likely), reported by Jim Cerny",
+   "changes": [
+    "COL goalie: Ilya Nabokov (projected) to Ilya Nabokov (confirmed)",
+    "ANA goalie: Ville Husso (projected) to Ville Husso (confirmed)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Jared McCann (SEA)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 5 more changes",
+    "Lines changed: EDM, SJS"
    ]
   }
  ]
