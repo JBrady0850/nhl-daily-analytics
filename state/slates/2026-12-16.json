@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-16",
+ "games": [
+  {
+   "matchup": "NYI @ COL",
+   "home_win_prob": 0.6935,
+   "tier": "HIGH",
+   "gate_cleared": true,
+   "market": {
+    "home_prob": 0.6935,
+    "away_prob": 0.3065,
+    "books": 6
+   },
+   "model_home_win_prob": 0.6934,
+   "home_pillars": {
+    "p1_form": 17.728,
+    "p2_absence": -1.651,
+    "p3_motivation": 0.33,
+    "p4_gvi": 1.242,
+    "p5_friction": 2.841,
+    "adj_raa": 70.491
+   },
+   "away_pillars": {
+    "p1_form": -0.672,
+    "p2_absence": -5.545,
+    "p3_motivation": 0.264,
+    "p4_gvi": -0.916,
+    "p5_friction": -2.841,
+    "adj_raa": 40.29
+   }
+  },
+  {
+   "matchup": "SJS @ VGK",
+   "home_win_prob": 0.6358,
+   "tier": "HIGH",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.6766,
+    "away_prob": 0.3234,
+    "books": 6
+   },
+   "model_home_win_prob": 0.5949,
+   "home_pillars": {
+    "p1_form": 9.205,
+    "p2_absence": -3.174,
+    "p3_motivation": 0.421,
+    "p4_gvi": -0.598,
+    "p5_friction": 1.11,
+    "adj_raa": 56.963
+   },
+   "away_pillars": {
+    "p1_form": -0.654,
+    "p2_absence": -4.129,
+    "p3_motivation": 0.696,
+    "p4_gvi": -1.493,
+    "p5_friction": -1.11,
+    "adj_raa": 43.311
+   }
+  },
+  {
+   "matchup": "VAN @ ANA",
+   "home_win_prob": 0.6332,
+   "tier": "HIGH",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.6985,
+    "away_prob": 0.3015,
+    "books": 6
+   },
+   "model_home_win_prob": 0.5679,
+   "home_pillars": {
+    "p1_form": -0.247,
+    "p2_absence": -4.03,
+    "p3_motivation": 0.513,
+    "p4_gvi": -7.348,
+    "p5_friction": 0.555,
+    "adj_raa": 39.444
+   },
+   "away_pillars": {
+    "p1_form": -11.231,
+    "p2_absence": -6.746,
+    "p3_motivation": 0.0,
+    "p4_gvi": -1.417,
+    "p5_friction": -0.555,
+    "adj_raa": 30.051
+   }
+  },
+  {
+   "matchup": "NYR @ PHI",
+   "home_win_prob": 0.606,
+   "tier": "HIGH",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.5787,
+    "away_prob": 0.4213,
+    "books": 6
+   },
+   "model_home_win_prob": 0.6334,
+   "home_pillars": {
+    "p1_form": 1.467,
+    "p2_absence": -4.346,
+    "p3_motivation": 0.0,
+    "p4_gvi": -0.798,
+    "p5_friction": 2.841,
+    "adj_raa": 49.164
+   },
+   "away_pillars": {
+    "p1_form": -9.611,
+    "p2_absence": -6.548,
+    "p3_motivation": 0.421,
+    "p4_gvi": -2.131,
+    "p5_friction": -2.841,
+    "adj_raa": 29.29
+   }
+  }
+ ]
+}

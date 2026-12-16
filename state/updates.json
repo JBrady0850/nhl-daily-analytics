@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.2",
-   "date": "2026-12-12",
-   "n": 2,
-   "utc": "2026-12-12T15:31:42Z",
-   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Likely), reported by Charlie Roumeliotis",
-   "changes": [
-    "Injury list: Nikita Zadorov (BOS) DTD to OUT",
-    "Injury list: Garnet Hathaway (FLA) DTD to OUT",
-    "Lines changed: DET, STL, VGK"
-   ]
-  },
-  {
    "id": "2026-12-12.3",
    "date": "2026-12-12",
    "n": 3,
@@ -940,6 +928,26 @@
     "Injury list: removed Mathieu Olivier (CBJ)",
     "Injury list: removed Brayden Pachal (CGY)",
     "Injury list: removed Gabriel Perreault (NYR)"
+   ]
+  },
+  {
+   "id": "2026-12-16.1",
+   "date": "2026-12-16",
+   "n": 1,
+   "utc": "2026-12-16T15:02:35Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Wed, Dec 16: 4 games",
+    "New Game Score (latest finished game): BOS, BUF, CAR, CBJ, CGY, DAL, DET, FLA, LAK, MIN, NJD, NSH, NYI, NYR, PIT, SEA, STL, TBL, TOR, UTA, WPG, WSH",
+    "Season record: 11 more games settled (546 in all)",
+    "Model learning cycle 50 run",
+    "Injury list: added Jonathan Huberdeau (CGY, DTD)",
+    "Injury list: John Gibson (DET) OUT to DTD",
+    "Injury list: Michael Rasmussen (DET) OUT to DTD",
+    "Injury list: Matthew Tkachuk (FLA) OUT to DTD",
+    "Injury list: Robert Thomas (STL) OUT to DTD",
+    "Injury list: Nikita Kucherov (TBL) OUT to DTD",
+    "Injury list: 2 more changes"
    ]
   }
  ]
