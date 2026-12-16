@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.9",
-   "date": "2026-12-12",
-   "n": 9,
-   "utc": "2026-12-12T17:46:06Z",
-   "why": "Game-day watch: BOS lineup changed on Daily Faceoff (Jack Studley); FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Florida Panthers; COL goalie: Ilya Nabokov (no report) -> Ilya Nabokov (Likely), reported by Evan Rawal; MTL lineup changed on Daily Faceoff (Mar...",
-   "changes": [
-    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Alec Regula (EDM, IR)",
-    "Injury list: added Erik Gustafsson (LAK, IR)",
-    "Injury list: added Nino Niederreiter (NSH, DTD)",
-    "Lines changed: BOS, CBJ, FLA, MTL"
-   ]
-  },
-  {
    "id": "2026-12-12.10",
    "date": "2026-12-12",
    "n": 10,
@@ -946,6 +931,22 @@
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 5 more changes",
     "Lines changed: EDM, SJS"
+   ]
+  },
+  {
+   "id": "2026-12-16.8",
+   "date": "2026-12-16",
+   "n": 8,
+   "utc": "2026-12-16T19:01:16Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Jeff Paterson",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Logan O'Connor (COL, OUT)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Owen Pickering (PIT, OUT)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: 6 more changes"
    ]
   }
  ]
