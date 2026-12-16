@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.5",
-   "date": "2026-12-12",
-   "n": 5,
-   "utc": "2026-12-12T16:31:15Z",
-   "why": "Game-day watch: TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Confirmed), reported by Elliotte Friedman; EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Bob Stauffer; OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Confirmed), reported by Alex Adams",
-   "changes": [
-    "TOR goalie: Anthony Stolarz (projected) to Anthony Stolarz (confirmed)",
-    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
-    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
-    "Injury list: Kaiden Guhle (MTL) OUT to IR",
-    "Injury list: Zack Bolduc (MTL) IR to OUT"
-   ]
-  },
-  {
    "id": "2026-12-12.6",
    "date": "2026-12-12",
    "n": 6,
@@ -948,6 +934,17 @@
    "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Likely), reported by Jordan Hall",
    "changes": [
     "No change to goalies, picks, results, injuries, lines or Game Scores"
+   ]
+  },
+  {
+   "id": "2026-12-16.4",
+   "date": "2026-12-16",
+   "n": 4,
+   "utc": "2026-12-16T16:31:34Z",
+   "why": "Game-day watch: PHI goalie: Joseph Woll (Likely) -> Joseph Woll (Confirmed), reported by Jordan Hall",
+   "changes": [
+    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
+    "Lines changed: TBL"
    ]
   }
  ]

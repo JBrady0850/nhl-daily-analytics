@@ -31,12 +31,12 @@
   },
   {
    "matchup": "VAN @ ANA",
-   "home_win_prob": 0.6563,
+   "home_win_prob": 0.6564,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6985,
-    "away_prob": 0.3015,
+    "home_prob": 0.6986,
+    "away_prob": 0.3014,
     "books": 6
    },
    "model_home_win_prob": 0.6142,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "SJS @ VGK",
-   "home_win_prob": 0.6303,
+   "home_win_prob": 0.6308,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6766,
-    "away_prob": 0.3234,
+    "home_prob": 0.6775,
+    "away_prob": 0.3225,
     "books": 6
    },
    "model_home_win_prob": 0.5841,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "NYR @ PHI",
-   "home_win_prob": 0.6063,
+   "home_win_prob": 0.6056,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5793,
-    "away_prob": 0.4207,
+    "home_prob": 0.5777,
+    "away_prob": 0.4223,
     "books": 6
    },
    "model_home_win_prob": 0.6334,
