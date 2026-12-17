@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.19",
-   "date": "2026-12-12",
-   "n": 19,
-   "utc": "2026-12-12T23:46:40Z",
-   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart; CHI goalie: Spencer Knight (Likely) -> Spencer Knight (Confirmed), reported by Chicago Blackhawks; CHI lineup changed on Daily Faceoff (Scott Powers); FLA lineup changed on Daily Fa...",
-   "changes": [
-    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
-    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
-    "Final: WPG 1, MIN 3, the pick won",
-    "Final: PIT 2, TBL 1 in a shootout, the pick lost",
-    "ANA goalie: Ville Husso (projected) to Ville Husso (confirmed)",
-    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
-    "New Game Score (latest finished game): MIN, PIT, TBL, WPG",
-    "Game Score rescored with newer inputs: BOS, CBJ, MTL, NJD",
-    "Injury list: added John Gibson (DET, DTD)",
-    "Injury list: added Simon Edvinsson (DET, DTD)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "5 more changes"
-   ]
-  },
-  {
    "id": "2026-12-12.20",
    "date": "2026-12-12",
    "n": 20,
@@ -946,6 +925,17 @@
     "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
     "Injury list: added Trent Miner (COL, OUT)",
     "Injury list: added Tom Willander (VAN, OUT)"
+   ]
+  },
+  {
+   "id": "2026-12-16.18",
+   "date": "2026-12-16",
+   "n": 18,
+   "utc": "2026-12-17T02:52:25Z",
+   "why": "Game-day watch: VGK lineup changed on Daily Faceoff (SinBin Vegas)",
+   "changes": [
+    "Injury list: Victor Olofsson (VGK) DTD to OUT",
+    "Lines changed: VGK"
    ]
   }
  ]
