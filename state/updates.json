@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.16",
-   "date": "2026-12-12",
-   "n": 16,
-   "utc": "2026-12-12T22:30:58Z",
-   "why": "Game-day watch: CHI lineup changed on Daily Faceoff (Last Game (2026-12-10))",
-   "changes": [
-    "Injury list: removed Elias Pettersson (VAN)",
-    "Injury list: Nikita Zadorov (BOS) OUT to IR",
-    "Lines changed: CHI"
-   ]
-  },
-  {
    "id": "2026-12-12.17",
    "date": "2026-12-12",
    "n": 17,
@@ -931,6 +919,24 @@
     "Injury list: removed Miles Wood (TOR)",
     "Injury list: 4 more changes",
     "Lines changed: PHI"
+   ]
+  },
+  {
+   "id": "2026-12-16.15",
+   "date": "2026-12-16",
+   "n": 15,
+   "utc": "2026-12-17T01:46:01Z",
+   "why": "Game-day watch: NYI goalie: Semyon Varlamov (Likely) -> Semyon Varlamov (Confirmed), reported by Stefen Rosner; NYI lineup changed on Daily Faceoff (Andrew Gross)",
+   "changes": [
+    "NYI goalie: Semyon Varlamov (projected) to Semyon Varlamov (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Tony DeAngelo (NYI, DTD)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 6 more changes",
+    "Lines changed: NYI"
    ]
   }
  ]
