@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.20",
-   "date": "2026-12-12",
-   "n": 20,
-   "utc": "2026-12-13T01:31:15Z",
-   "why": "Game-day watch: LAK lineup changed on Daily Faceoff (Projected)",
-   "changes": [
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 9 more changes",
-    "Lines changed: LAK, VGK"
-   ]
-  },
-  {
    "id": "2026-12-12.21",
    "date": "2026-12-12",
    "n": 21,
@@ -936,6 +919,26 @@
    "changes": [
     "Injury list: Victor Olofsson (VGK) DTD to OUT",
     "Lines changed: VGK"
+   ]
+  },
+  {
+   "id": "2026-12-17.1",
+   "date": "2026-12-17",
+   "n": 1,
+   "utc": "2026-12-17T15:01:50Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Thu, Dec 17: 8 games",
+    "New Game Score (latest finished game): ANA, COL, NYI, NYR, PHI, SJS, VAN, VGK",
+    "Season record: 4 more games settled (550 in all)",
+    "Model learning cycle 51 run",
+    "Injury list: added Jeff Malott (ANA, DTD)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Brayden Pachal (CGY, DTD)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Jared McCann (SEA, IR)",
+    "Injury list: 15 more changes"
    ]
   }
  ]
