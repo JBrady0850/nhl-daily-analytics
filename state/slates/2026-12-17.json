@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CAR @ UTA",
-   "home_win_prob": 0.3582,
+   "home_win_prob": 0.358,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.3566,
-    "away_prob": 0.6434,
+    "home_prob": 0.3562,
+    "away_prob": 0.6438,
     "books": 5
    },
    "model_home_win_prob": 0.3598,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "DAL @ EDM",
-   "home_win_prob": 0.5325,
+   "home_win_prob": 0.5303,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4978,
-    "away_prob": 0.5022,
+    "home_prob": 0.4934,
+    "away_prob": 0.5066,
     "books": 6
    },
    "model_home_win_prob": 0.5672,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "LAK @ PIT",
-   "home_win_prob": 0.5155,
+   "home_win_prob": 0.5154,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5261,
-    "away_prob": 0.4739,
+    "home_prob": 0.5259,
+    "away_prob": 0.4741,
     "books": 6
    },
    "model_home_win_prob": 0.5049,

@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-17",
-"count": 800,
+"count": 801,
 "players": [
 {
 "team": "ANA",
@@ -4858,6 +4858,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 25
+},
+{
+"team": "STL",
+"name": "Calle Rosen",
+"player_id": "8480157",
+"position": "D",
+"role": "skater",
+"jersey": 43
 },
 {
 "team": "STL",

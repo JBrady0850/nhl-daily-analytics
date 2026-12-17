@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-13.3",
-   "date": "2026-12-13",
-   "n": 3,
-   "utc": "2026-12-13T17:16:04Z",
-   "why": "Game-day watch: BOS lineup changed on Daily Faceoff (Jim McBride)",
-   "changes": [
-    "Injury list: added Hampus Lindholm (BOS, OUT)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: 8 more changes",
-    "Lines changed: BOS"
-   ]
-  },
-  {
    "id": "2026-12-13.4",
    "date": "2026-12-13",
    "n": 4,
@@ -920,6 +903,22 @@
     "CGY goalie: Devin Cooley (projected) to Dustin Wolf (confirmed)",
     "Injury list: added Boone Jenner (WSH, OUT)",
     "Lines changed: WSH"
+   ]
+  },
+  {
+   "id": "2026-12-17.6",
+   "date": "2026-12-17",
+   "n": 6,
+   "utc": "2026-12-17T17:01:34Z",
+   "why": "Game-day watch: LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
+   "changes": [
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: 7 more changes"
    ]
   }
  ]
