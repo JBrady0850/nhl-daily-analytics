@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.18",
-   "date": "2026-12-12",
-   "n": 18,
-   "utc": "2026-12-12T23:01:05Z",
-   "why": "Game-day watch: DET goalie: John Gibson (no report) -> Daniil Tarasov (Confirmed), reported by Kara Wolf Bauer",
-   "changes": [
-    "DET goalie: John Gibson (projected) to Daniil Tarasov (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-12.19",
    "date": "2026-12-12",
    "n": 19,
@@ -944,6 +934,18 @@
     "Injury list: removed Miles Wood (TOR)",
     "Injury list: 4 more changes",
     "Lines changed: COL, VAN"
+   ]
+  },
+  {
+   "id": "2026-12-16.17",
+   "date": "2026-12-16",
+   "n": 17,
+   "utc": "2026-12-17T02:46:09Z",
+   "why": "Game-day watch: VGK goalie: Adin Hill (no report) -> Adin Hill (Confirmed), reported by @SinBinVegas",
+   "changes": [
+    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
+    "Injury list: added Trent Miner (COL, OUT)",
+    "Injury list: added Tom Willander (VAN, OUT)"
    ]
   }
  ]
