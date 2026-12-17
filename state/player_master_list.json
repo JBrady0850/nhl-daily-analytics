@@ -2173,6 +2173,14 @@
 },
 {
 "team": "EDM",
+"name": "Justin Brazeau",
+"player_id": "8479638",
+"position": "R",
+"role": "skater",
+"jersey": null
+},
+{
+"team": "EDM",
 "name": "Kasperi Kapanen",
 "player_id": "8477953",
 "position": "R",
@@ -4378,14 +4386,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 59
-},
-{
-"team": "PIT",
-"name": "Justin Brazeau",
-"player_id": "8479638",
-"position": "R",
-"role": "skater",
-"jersey": 16
 },
 {
 "team": "PIT",
