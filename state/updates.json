@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.15",
-   "date": "2026-12-12",
-   "n": 15,
-   "utc": "2026-12-12T20:46:12Z",
-   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by Max Herz",
-   "changes": [
-    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
-    "Final: NJD 5, BOS 3, the pick won",
-    "WPG goalie: Nico Daws (projected) to Nico Daws (confirmed)",
-    "Final: MTL 5, CBJ 2, the pick won",
-    "New Game Score (latest finished game): BOS, CBJ, MTL, NJD",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Alec Regula (EDM, IR)",
-    "Injury list: added Erik Gustafsson (LAK, IR)",
-    "Injury list: added Nino Niederreiter (NSH, DTD)",
-    "Injury list: Jake DeBrusk (VAN) DTD to IR",
-    "Lines changed: MIN, TBL"
-   ]
-  },
-  {
    "id": "2026-12-12.16",
    "date": "2026-12-12",
    "n": 16,
@@ -934,6 +914,23 @@
    "why": "Scheduled update (4:45 PM Central)",
    "changes": [
     "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-16.14",
+   "date": "2026-12-16",
+   "n": 14,
+   "utc": "2026-12-17T00:16:31Z",
+   "why": "Game-day watch: PHI lineup changed on Daily Faceoff (Jordan Hall)",
+   "changes": [
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Jared McCann (SEA)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: 4 more changes",
+    "Lines changed: PHI"
    ]
   }
  ]
