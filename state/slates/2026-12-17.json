@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CAR @ UTA",
-   "home_win_prob": 0.358,
+   "home_win_prob": 0.3605,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.3562,
-    "away_prob": 0.6438,
+    "home_prob": 0.3612,
+    "away_prob": 0.6388,
     "books": 5
    },
    "model_home_win_prob": 0.3598,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "SEA @ CBJ",
-   "home_win_prob": 0.5955,
+   "home_win_prob": 0.5958,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6307,
-    "away_prob": 0.3693,
+    "home_prob": 0.6315,
+    "away_prob": 0.3685,
     "books": 6
    },
    "model_home_win_prob": 0.5602,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "DET @ WSH",
-   "home_win_prob": 0.5642,
+   "home_win_prob": 0.5638,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.637,
-    "away_prob": 0.363,
+    "home_prob": 0.6364,
+    "away_prob": 0.3636,
     "books": 6
    },
    "model_home_win_prob": 0.4913,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "DAL @ EDM",
-   "home_win_prob": 0.5303,
+   "home_win_prob": 0.5323,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4934,
-    "away_prob": 0.5066,
+    "home_prob": 0.4973,
+    "away_prob": 0.5027,
     "books": 6
    },
    "model_home_win_prob": 0.5672,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "LAK @ PIT",
-   "home_win_prob": 0.5154,
+   "home_win_prob": 0.5147,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5259,
-    "away_prob": 0.4741,
+    "home_prob": 0.5244,
+    "away_prob": 0.4756,
     "books": 6
    },
    "model_home_win_prob": 0.5049,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "STL @ BOS",
-   "home_win_prob": 0.501,
+   "home_win_prob": 0.5021,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5561,
-    "away_prob": 0.4439,
+    "home_prob": 0.5584,
+    "away_prob": 0.4416,
     "books": 6
    },
    "model_home_win_prob": 0.4459,

@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-17",
-"count": 801,
+"count": 802,
 "players": [
 {
 "team": "ANA",
@@ -2177,7 +2177,7 @@
 "player_id": "8479638",
 "position": "R",
 "role": "skater",
-"jersey": null
+"jersey": 15
 },
 {
 "team": "EDM",
@@ -5138,6 +5138,14 @@
 "position": "G",
 "role": "goalie",
 "jersey": 35
+},
+{
+"team": "TBL",
+"name": "Mads Sogaard",
+"player_id": "8481544",
+"position": "G",
+"role": "goalie",
+"jersey": 30
 },
 {
 "team": "TBL",

@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-13.4",
-   "date": "2026-12-13",
-   "n": 4,
-   "utc": "2026-12-13T17:47:23Z",
-   "why": "Game-day watch: CAR lineup changed on Daily Faceoff (Walt Ruff)",
-   "changes": [
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: removed Gabriel Perreault (NYR)"
-   ]
-  },
-  {
    "id": "2026-12-13.5",
    "date": "2026-12-13",
    "n": 5,
@@ -919,6 +908,18 @@
     "Injury list: removed Igor Shesterkin (NYR)",
     "Injury list: removed Joe Veleno (NYR)",
     "Injury list: 7 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-17.7",
+   "date": "2026-12-17",
+   "n": 7,
+   "utc": "2026-12-17T18:16:47Z",
+   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Edmonton Oilers",
+   "changes": [
+    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
+    "Injury list: removed Jonathan Huberdeau (CGY)",
+    "Lines changed: CGY"
    ]
   }
  ]
