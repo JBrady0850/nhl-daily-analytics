@@ -157,6 +157,14 @@
 },
 {
 "team": "ANA",
+"name": "Nico Myatovic",
+"player_id": "8484201",
+"position": "L",
+"role": "skater",
+"jersey": 48
+},
+{
+"team": "ANA",
 "name": "Beckett Sennecke",
 "player_id": "8484762",
 "position": "R",
@@ -1418,14 +1426,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 88
-},
-{
-"team": "COL",
-"name": "Matthew DiMarsico",
-"player_id": "8486151",
-"position": "C",
-"role": "skater",
-"jersey": 14
 },
 {
 "team": "COL",
