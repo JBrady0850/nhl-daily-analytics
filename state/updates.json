@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-13.5",
-   "date": "2026-12-13",
-   "n": 5,
-   "utc": "2026-12-13T20:46:11Z",
-   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Jet Greaves (Confirmed), reported by Dave Maetzold",
-   "changes": [
-    "Final: BOS 1, CAR 4, the pick won",
-    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
-    "New Game Score (latest finished game): BOS, CAR",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Travis Konecny (PHI, DTD)",
-    "Injury list: added Cam York (PHI, DTD)",
-    "Injury list: removed Kyle Keyser (SJS)",
-    "Lines changed: BOS, CAR, TBL"
-   ]
-  },
-  {
    "id": "2026-12-13.6",
    "date": "2026-12-13",
    "n": 6,
@@ -920,6 +902,24 @@
     "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
     "Injury list: removed Jonathan Huberdeau (CGY)",
     "Lines changed: CGY"
+   ]
+  },
+  {
+   "id": "2026-12-17.8",
+   "date": "2026-12-17",
+   "n": 8,
+   "utc": "2026-12-17T18:31:10Z",
+   "why": "Game-day watch: CAR goalie: Brandon Bussi (no report) -> Brandon Bussi (Likely), reported by Brogan Houston; UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Likely), reported by Cole Bagley; DAL goalie: Jake Oettinger (no report) -> Casey DeSmith (Confirmed), reported by Jason Gregor",
+   "changes": [
+    "DAL goalie: Jake Oettinger (projected) to Casey DeSmith (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: 7 more changes",
+    "Lines changed: UTA"
    ]
   }
  ]
