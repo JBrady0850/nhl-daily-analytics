@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.17",
-   "date": "2026-12-12",
-   "n": 17,
-   "utc": "2026-12-12T22:46:17Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-12-12.18",
    "date": "2026-12-12",
    "n": 18,
@@ -937,6 +927,23 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 6 more changes",
     "Lines changed: NYI"
+   ]
+  },
+  {
+   "id": "2026-12-16.16",
+   "date": "2026-12-16",
+   "n": 16,
+   "utc": "2026-12-17T01:57:21Z",
+   "why": "Game-day watch: COL lineup changed on Daily Faceoff (Colleen Flynn); VAN lineup changed on Daily Faceoff (Brendan Batchelor)",
+   "changes": [
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Jared McCann (SEA)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: 4 more changes",
+    "Lines changed: COL, VAN"
    ]
   }
  ]
