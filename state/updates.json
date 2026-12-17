@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-13.1",
-   "date": "2026-12-13",
-   "n": 1,
-   "utc": "2026-12-13T15:01:02Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Sun, Dec 13: 4 games",
-    "New Game Score (latest finished game): COL, DAL, DET, FLA, LAK, NSH, SEA, STL, TOR, VAN, VGK, WSH",
-    "Game Score rescored with newer inputs: ANA, BUF, CHI, EDM, OTT, PIT, TBL, UTA",
-    "Season record: 13 more games settled (526 in all)",
-    "Model learning cycle 48 run",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Brock Nelson (COL, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: Tyler Myers (DAL) DTD to OUT",
-    "Injury list: John Gibson (DET) OUT to DTD",
-    "Injury list: Quinton Byfield (LAK) OUT to DTD",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-13.2",
    "date": "2026-12-13",
    "n": 2,
@@ -934,6 +913,21 @@
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: added Joe Veleno (NYR, LTIR)",
     "Injury list: 6 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-17.4",
+   "date": "2026-12-17",
+   "n": 4,
+   "utc": "2026-12-17T16:32:05Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Cam Talbot (Confirmed), reported by Dave Maetzold; PIT goalie: Sergei Murashov (Likely) -> Sergei Murashov (Confirmed), reported by Josh Getzoff",
+   "changes": [
+    "CBJ goalie: Jet Greaves (projected) to Cam Talbot (confirmed)",
+    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
+    "STL @ BOS pick: STL 51.0% to BOS 50.0%",
+    "Injury list: added Blake Lizotte (PIT, OUT)",
+    "Injury list: Andrei Vasilevskiy (TBL) DTD to OUT",
+    "Lines changed: BOS, NJD, PIT, TBL"
    ]
   }
  ]
