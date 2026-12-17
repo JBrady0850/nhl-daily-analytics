@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-13.8",
-   "date": "2026-12-13",
-   "n": 8,
-   "utc": "2026-12-13T22:30:59Z",
-   "why": "Game-day watch: CBJ lineup changed on Daily Faceoff (@BlueJacketsNHL )",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: 7 more changes",
-    "Lines changed: CBJ"
-   ]
-  },
-  {
    "id": "2026-12-13.9",
    "date": "2026-12-13",
    "n": 9,
@@ -926,6 +909,26 @@
     "Injury list: removed Igor Shesterkin (NYR)",
     "Injury list: removed Joe Veleno (NYR)",
     "Injury list: 6 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-17.11",
+   "date": "2026-12-17",
+   "n": 11,
+   "utc": "2026-12-17T23:46:12Z",
+   "why": "Game-day watch: TBL lineup changed on Daily Faceoff (Benjamin Pierce); SEA goalie: Philipp Grubauer (no report) -> Philipp Grubauer (Confirmed), reported by Mark Scheig; WSH goalie: Logan Thompson (Likely) -> Logan Thompson (Confirmed), reported by Sammi Silber; WSH lineup changed on Daily Faceof...",
+   "changes": [
+    "SEA goalie: Philipp Grubauer (projected) to Philipp Grubauer (confirmed)",
+    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
+    "LAK goalie: Darcy Kuemper (projected) to Darcy Kuemper (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: 7 more changes",
+    "Lines changed: TBL, WSH"
    ]
   }
  ]
