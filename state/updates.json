@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-13.7",
-   "date": "2026-12-13",
-   "n": 7,
-   "utc": "2026-12-13T22:01:23Z",
-   "why": "Game-day watch: TOR goalie: Sergei Bobrovsky (no report) -> Sergei Bobrovsky (Confirmed), reported by Arun Srinivasan",
-   "changes": [
-    "TOR goalie: Sergei Bobrovsky (projected) to Sergei Bobrovsky (confirmed)",
-    "Lines changed: TOR"
-   ]
-  },
-  {
    "id": "2026-12-13.8",
    "date": "2026-12-13",
    "n": 8,
@@ -920,6 +909,23 @@
     "Injury list: Trent Frederic (EDM) OUT to IR",
     "Injury list: 1 more changes",
     "Lines changed: CBJ, COL, DAL, LAK"
+   ]
+  },
+  {
+   "id": "2026-12-17.10",
+   "date": "2026-12-17",
+   "n": 10,
+   "utc": "2026-12-17T23:01:46Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by Jeremy Rutherford",
+   "changes": [
+    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: 6 more changes"
    ]
   }
  ]
