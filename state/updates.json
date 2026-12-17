@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-12.21",
-   "date": "2026-12-12",
-   "n": 21,
-   "utc": "2026-12-13T01:46:21Z",
-   "why": "Game-day watch: COL goalie: Ilya Nabokov (Likely) -> Ilya Nabokov (Confirmed), reported by Meghan Angley",
-   "changes": [
-    "COL goalie: Ilya Nabokov (projected) to Ilya Nabokov (confirmed)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: 4 more changes"
-   ]
-  },
-  {
    "id": "2026-12-12.22",
    "date": "2026-12-12",
    "n": 22,
@@ -939,6 +922,20 @@
     "Injury list: added Ryan Graves (PIT, IR)",
     "Injury list: added Jared McCann (SEA, IR)",
     "Injury list: 15 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-17.2",
+   "date": "2026-12-17",
+   "n": 2,
+   "utc": "2026-12-17T15:31:53Z",
+   "why": "Game-day watch: CGY goalie: Dustin Wolf (no report) -> Devin Cooley (no report); TBL goalie: Andrei Vasilevskiy (no report) -> Dennis Hildeby (no report); PIT goalie: Arturs Silovs (no report) -> Sergei Murashov (no report)",
+   "changes": [
+    "CGY goalie: Dustin Wolf (projected) to Devin Cooley (projected)",
+    "TBL goalie: Andrei Vasilevskiy (projected) to Dennis Hildeby (projected)",
+    "CGY @ TBL: TBL win chance 61.1% to 57.6%",
+    "PIT goalie: Arturs Silovs (projected) to Sergei Murashov (projected)",
+    "Lines changed: NYR"
    ]
   }
  ]
