@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-13.2",
-   "date": "2026-12-13",
-   "n": 2,
-   "utc": "2026-12-13T17:01:21Z",
-   "why": "Game-day watch: BOS goalie: Michael DiPietro (no report) -> Michael DiPietro (Confirmed), reported by Jim McBride; CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Confirmed), reported by Cory Lavalette; CAR lineup changed on Daily Faceoff (Walt Ruff); NYR goalie: Dylan Garand (no repo...",
-   "changes": [
-    "BOS goalie: Michael DiPietro (projected) to Michael DiPietro (confirmed)",
-    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
-    "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Nikolaj Ehlers (CAR)",
-    "Injury list: removed Kevin Korchinski (CHI)",
-    "Injury list: removed Kyle Capobianco (DAL)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: 11 more changes",
-    "Lines changed: COL, MIN, VAN"
-   ]
-  },
-  {
    "id": "2026-12-13.3",
    "date": "2026-12-13",
    "n": 3,
@@ -928,6 +908,18 @@
     "Injury list: added Blake Lizotte (PIT, OUT)",
     "Injury list: Andrei Vasilevskiy (TBL) DTD to OUT",
     "Lines changed: BOS, NJD, PIT, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-17.5",
+   "date": "2026-12-17",
+   "n": 5,
+   "utc": "2026-12-17T16:46:21Z",
+   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Dustin Wolf (Confirmed), reported by Derek Wills",
+   "changes": [
+    "CGY goalie: Devin Cooley (projected) to Dustin Wolf (confirmed)",
+    "Injury list: added Boone Jenner (WSH, OUT)",
+    "Lines changed: WSH"
    ]
   }
  ]
