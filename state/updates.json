@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-13.10",
-   "date": "2026-12-13",
-   "n": 10,
-   "utc": "2026-12-14T00:01:19Z",
-   "why": "Game-day watch: STL goalie: Jordan Binnington (no report) -> Jordan Binnington (Confirmed), reported by Lou Korac; STL lineup changed on Daily Faceoff (St. Louis Blues)",
-   "changes": [
-    "ANA goalie: Lukas Dostal (projected) to Ville Husso (confirmed)",
-    "STL goalie: Jordan Binnington (projected) to Jordan Binnington (confirmed)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Jared McCann (SEA)",
-    "Injury list: 8 more changes",
-    "Lines changed: NYR, STL"
-   ]
-  },
-  {
    "id": "2026-12-13.11",
    "date": "2026-12-13",
    "n": 11,
@@ -933,6 +914,25 @@
     "Injury list: removed Robert Thomas (STL)",
     "Injury list: John Gibson (DET) DTD to OUT",
     "Lines changed: CBJ, STL, TOR"
+   ]
+  },
+  {
+   "id": "2026-12-17.13",
+   "date": "2026-12-17",
+   "n": 13,
+   "utc": "2026-12-18T01:46:32Z",
+   "why": "Game-day watch: CAR goalie: Brandon Bussi (Likely) -> Brandon Bussi (Confirmed), reported by @Canes; UTA goalie: Karel Vejmelka (Likely) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart; UTA lineup changed on Daily Faceoff (Utah Mammoth)",
+   "changes": [
+    "CAR goalie: Brandon Bussi (projected) to Brandon Bussi (confirmed)",
+    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: 7 more changes",
+    "Lines changed: UTA"
    ]
   }
  ]
