@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CHI @ OTT",
-   "home_win_prob": 0.7184,
+   "home_win_prob": 0.7178,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.756,
-    "away_prob": 0.244,
+    "home_prob": 0.7548,
+    "away_prob": 0.2452,
     "books": 6
    },
    "model_home_win_prob": 0.6808,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "SEA @ PIT",
-   "home_win_prob": 0.6247,
+   "home_win_prob": 0.626,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6274,
-    "away_prob": 0.3726,
+    "home_prob": 0.6299,
+    "away_prob": 0.3701,
     "books": 6
    },
    "model_home_win_prob": 0.6221,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "NYI @ VGK",
-   "home_win_prob": 0.5909,
+   "home_win_prob": 0.5924,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6164,
-    "away_prob": 0.3836,
+    "home_prob": 0.6194,
+    "away_prob": 0.3806,
     "books": 6
    },
    "model_home_win_prob": 0.5655,
@@ -115,15 +115,15 @@
   },
   {
    "matchup": "NSH @ NYR",
-   "home_win_prob": 0.4682,
+   "home_win_prob": 0.4627,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4918,
-    "away_prob": 0.5082,
+    "home_prob": 0.49,
+    "away_prob": 0.51,
     "books": 6
    },
-   "model_home_win_prob": 0.4446,
+   "model_home_win_prob": 0.4353,
    "home_pillars": {
     "p1_form": -6.433,
     "p2_absence": -6.377,
@@ -136,9 +136,9 @@
     "p1_form": -3.246,
     "p2_absence": -0.0,
     "p3_motivation": 0.0,
-    "p4_gvi": -4.245,
+    "p4_gvi": -2.799,
     "p5_friction": 0.0,
-    "adj_raa": 42.51
+    "adj_raa": 43.956
    }
   },
   {
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "ANA @ MIN",
-   "home_win_prob": 0.5275,
+   "home_win_prob": 0.5283,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6205,
-    "away_prob": 0.3795,
+    "home_prob": 0.6222,
+    "away_prob": 0.3778,
     "books": 6
    },
    "model_home_win_prob": 0.4345,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "MTL @ BUF",
-   "home_win_prob": 0.4854,
+   "home_win_prob": 0.4846,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.472,
-    "away_prob": 0.528,
+    "home_prob": 0.4704,
+    "away_prob": 0.5296,
     "books": 6
    },
    "model_home_win_prob": 0.4988,

@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.3",
-   "date": "2026-12-14",
-   "n": 3,
-   "utc": "2026-12-14T16:16:19Z",
-   "why": "Game-day watch: VAN goalie: nothing saved -> Kevin Lankinen (no report); SJS goalie: nothing saved -> Alex Nedeljkovic (no report); UTA goalie: nothing saved -> Karel Vejmelka (no report); COL goalie: nothing saved -> Ilya Nabokov (no report); BUF goalie: nothing saved -> Colten Ellis (no report)...",
-   "changes": [
-    "VAN goalie: Kevin Lankinen (rotation guess) to Kevin Lankinen (projected)",
-    "SJS goalie: Alex Nedeljkovic (rotation guess) to Alex Nedeljkovic (projected)",
-    "BUF goalie: Ukko-Pekka Luukkonen (rotation guess) to Colten Ellis (projected)",
-    "OTT goalie: Linus Ullmark (rotation guess) to Linus Ullmark (projected)",
-    "UTA goalie: Karel Vejmelka (rotation guess) to Karel Vejmelka (projected)",
-    "COL goalie: Ilya Nabokov (rotation guess) to Ilya Nabokov (projected)",
-    "FLA goalie: Jacob Markstrom (rotation guess) to Akira Schmid (projected)",
-    "PHI goalie: Joseph Woll (rotation guess) to Joseph Woll (confirmed)",
-    "EDM goalie: Devon Levi (rotation guess) to Devon Levi (projected)",
-    "MTL goalie: Jakub Dobes (rotation guess) to Jakub Dobes (confirmed)",
-    "Injury list: added Alec Regula (EDM, IR)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-14.4",
    "date": "2026-12-14",
    "n": 4,
@@ -932,6 +911,23 @@
    "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by Will James; BUF goalie: Colten Ellis (no report) -> Colten Ellis (Likely), reported by Rachel Lenzi",
    "changes": [
     "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-18.4",
+   "date": "2026-12-18",
+   "n": 4,
+   "utc": "2026-12-18T16:16:30Z",
+   "why": "Game-day watch: NSH goalie: Justus Annunen (no report) -> Juuse Saros (Confirmed), reported by Brooks Bratten; NYR goalie: Joonas Korpisalo (no report) -> Joonas Korpisalo (Likely), reported by Colin Stephenson",
+   "changes": [
+    "NSH goalie: Justus Annunen (projected) to Juuse Saros (confirmed)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: removed Max Domi (TOR)",
+    "Injury list: removed Thatcher Demko (VAN)",
+    "Injury list: removed Nick Bjugstad (WPG)",
+    "Injury list: 2 more changes"
    ]
   }
  ]
