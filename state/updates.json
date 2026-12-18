@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-13.11",
-   "date": "2026-12-13",
-   "n": 11,
-   "utc": "2026-12-14T00:45:55Z",
-   "why": "Game-day watch: TBL goalie: Dennis Hildeby (no report) -> Dennis Hildeby (Confirmed), reported by Matthew DeFranks; TBL lineup changed on Daily Faceoff (Benjamin Pierce); STL lineup changed on Daily Faceoff (Matthew DeFranks)",
-   "changes": [
-    "TBL goalie: Dennis Hildeby (projected) to Dennis Hildeby (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: 7 more changes",
-    "Lines changed: CGY, NYI, PHI, STL, TBL"
-   ]
-  },
-  {
    "id": "2026-12-14.1",
    "date": "2026-12-14",
    "n": 1,
@@ -933,6 +915,26 @@
     "Injury list: removed Joe Veleno (NYR)",
     "Injury list: 7 more changes",
     "Lines changed: UTA"
+   ]
+  },
+  {
+   "id": "2026-12-18.1",
+   "date": "2026-12-18",
+   "n": 1,
+   "utc": "2026-12-18T15:01:40Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Fri, Dec 18: 8 games",
+    "New Game Score (latest finished game): BOS, CAR, CBJ, CGY, DAL, DET, EDM, LAK, NJD, PIT, SEA, STL, TBL, TOR, UTA, WSH",
+    "Season record: 8 more games settled (558 in all)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Nate Danielson (DET, DTD)",
+    "Injury list: added Shakir Mukhamadullin (EDM, DTD)",
+    "Injury list: added Darcy Kuemper (LAK, DTD)",
+    "Injury list: added Tony DeAngelo (NYI, DTD)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: 16 more changes",
+    "Lines changed: CHI"
    ]
   }
  ]
