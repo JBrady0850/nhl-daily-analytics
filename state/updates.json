@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.5",
-   "date": "2026-12-14",
-   "n": 5,
-   "utc": "2026-12-14T17:16:28Z",
-   "why": "Game-day watch: OTT goalie: Linus Ullmark (no report) -> Samuel Ersson (Confirmed), reported by Bruce Garrioch",
-   "changes": [
-    "OTT goalie: Linus Ullmark (projected) to Samuel Ersson (confirmed)",
-    "BUF @ OTT: OTT win chance 58.5% to 56.3%",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: 5 more changes",
-    "Lines changed: DET, EDM, FLA"
-   ]
-  },
-  {
    "id": "2026-12-14.6",
    "date": "2026-12-14",
    "n": 6,
@@ -921,6 +902,23 @@
    "why": "Game-day watch: MTL goalie: Jakub Dobes (no report) -> Jakub Dobes (Confirmed), reported by Marc Denis",
    "changes": [
     "MTL goalie: Jakub Dobes (projected) to Jakub Dobes (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-18.6",
+   "date": "2026-12-18",
+   "n": 6,
+   "utc": "2026-12-18T17:16:21Z",
+   "why": "Game-day watch: NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Confirmed), reported by Andrew Crane",
+   "changes": [
+    "NYR goalie: Joonas Korpisalo (projected) to Joonas Korpisalo (confirmed)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: added Max Domi (TOR, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: added Nick Bjugstad (WPG, LTIR)",
+    "Injury list: 2 more changes"
    ]
   }
  ]

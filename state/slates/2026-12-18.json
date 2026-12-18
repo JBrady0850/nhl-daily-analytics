@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CHI @ OTT",
-   "home_win_prob": 0.7155,
+   "home_win_prob": 0.7145,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7502,
-    "away_prob": 0.2498,
+    "home_prob": 0.7481,
+    "away_prob": 0.2519,
     "books": 6
    },
    "model_home_win_prob": 0.6808,
