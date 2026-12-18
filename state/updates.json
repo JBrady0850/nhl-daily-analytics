@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.4",
-   "date": "2026-12-14",
-   "n": 4,
-   "utc": "2026-12-14T16:46:25Z",
-   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Jason Gregor",
-   "changes": [
-    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Jared McCann (SEA)",
-    "Injury list: 5 more changes"
-   ]
-  },
-  {
    "id": "2026-12-14.5",
    "date": "2026-12-14",
    "n": 5,
@@ -928,6 +911,16 @@
     "Injury list: removed Thatcher Demko (VAN)",
     "Injury list: removed Nick Bjugstad (WPG)",
     "Injury list: 2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-18.5",
+   "date": "2026-12-18",
+   "n": 5,
+   "utc": "2026-12-18T17:01:25Z",
+   "why": "Game-day watch: MTL goalie: Jakub Dobes (no report) -> Jakub Dobes (Confirmed), reported by Marc Denis",
+   "changes": [
+    "MTL goalie: Jakub Dobes (projected) to Jakub Dobes (confirmed)"
    ]
   }
  ]
