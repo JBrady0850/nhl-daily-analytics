@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.13",
-   "date": "2026-12-14",
-   "n": 13,
-   "utc": "2026-12-15T01:46:27Z",
-   "why": "Game-day watch: UTA goalie: Karel Vejmelka (Likely) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart",
-   "changes": [
-    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
-    "Injury list: added Alec Regula (EDM, IR)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: 7 more changes",
-    "Lines changed: PHI"
-   ]
-  },
-  {
    "id": "2026-12-15.1",
    "date": "2026-12-15",
    "n": 1,
@@ -917,6 +899,16 @@
     "Injury list: removed Miles Wood (TOR)",
     "Injury list: 5 more changes",
     "Lines changed: PIT"
+   ]
+  },
+  {
+   "id": "2026-12-18.14",
+   "date": "2026-12-18",
+   "n": 14,
+   "utc": "2026-12-18T22:46:31Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "No change to goalies, picks, results, injuries, lines or Game Scores"
    ]
   }
  ]
