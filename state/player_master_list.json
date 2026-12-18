@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-18",
-"count": 801,
+"count": 802,
 "players": [
 {
 "team": "ANA",
@@ -322,6 +322,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 27
+},
+{
+"team": "BOS",
+"name": "Henri Jokiharju",
+"player_id": "8480035",
+"position": "D",
+"role": "skater",
+"jersey": 20
 },
 {
 "team": "BOS",
