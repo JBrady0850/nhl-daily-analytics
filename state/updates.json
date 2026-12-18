@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.2",
-   "date": "2026-12-15",
-   "n": 2,
-   "utc": "2026-12-15T15:48:05Z",
-   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Jet Greaves (Likely), reported by Brian Hedger; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; BOS goalie: Jeremy Swayman (no report) -> Jeremy Swayman (Likely); BUF goalie: Ukko-Pekka Luukko...",
-   "changes": [
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: removed Brayden Pachal (CGY)",
-    "Injury list: removed Gabriel Perreault (NYR)"
-   ]
-  },
-  {
    "id": "2026-12-15.3",
    "date": "2026-12-15",
    "n": 3,
@@ -898,6 +886,24 @@
    "why": "Game-day watch: DET goalie: Daniil Tarasov (no report) -> John Gibson (Confirmed), reported by Adam Kimelman",
    "changes": [
     "DET goalie: Daniil Tarasov (projected) to John Gibson (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-18.16",
+   "date": "2026-12-18",
+   "n": 16,
+   "utc": "2026-12-18T23:46:08Z",
+   "why": "Game-day watch: SEA goalie: Joey Daccord (no report) -> Joey Daccord (Confirmed), reported by Josh Getzoff; SEA lineup changed on Daily Faceoff (@sound_hockey); PIT lineup changed on Daily Faceoff (@penguins)",
+   "changes": [
+    "SEA goalie: Joey Daccord (projected) to Joey Daccord (confirmed)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Evgeni Malkin (PIT, OUT)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: added Max Domi (TOR, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: 3 more changes",
+    "Lines changed: PIT, SEA"
    ]
   }
  ]
