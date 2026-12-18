@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.2",
-   "date": "2026-12-14",
-   "n": 2,
-   "utc": "2026-12-14T16:02:47Z",
-   "why": "Game-day watch: VAN goalie: nothing saved -> Kevin Lankinen (no report); SJS goalie: nothing saved -> Alex Nedeljkovic (no report); UTA goalie: nothing saved -> Karel Vejmelka (no report); COL goalie: nothing saved -> Ilya Nabokov (no report); BUF goalie: nothing saved -> Colten Ellis (no report)...",
-   "changes": [
-    "Injury list: removed Travis Konecny (PHI)",
-    "Injury list: Nikita Kucherov (TBL) OUT to DTD",
-    "Injury list: Anthony Cirelli (TBL) OUT to DTD"
-   ]
-  },
-  {
    "id": "2026-12-14.3",
    "date": "2026-12-14",
    "n": 3,
@@ -934,6 +922,16 @@
     "Injury list: added Thatcher Demko (VAN, IR)",
     "Injury list: added Nick Bjugstad (WPG, LTIR)",
     "Injury list: 2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-18.3",
+   "date": "2026-12-18",
+   "n": 3,
+   "utc": "2026-12-18T15:46:28Z",
+   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by Will James; BUF goalie: Colten Ellis (no report) -> Colten Ellis (Likely), reported by Rachel Lenzi",
+   "changes": [
+    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)"
    ]
   }
  ]
