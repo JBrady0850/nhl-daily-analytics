@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.10",
-   "date": "2026-12-14",
-   "n": 10,
-   "utc": "2026-12-14T19:46:36Z",
-   "why": "Game-day watch: VAN goalie: Kevin Lankinen (no report) -> Kevin Lankinen (Likely), reported by Brendan Batchelor; SJS goalie: Alex Nedeljkovic (no report) -> Yaroslav Askarov (Likely), reported by Max Miller; UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Likely), reported by Utah Mammoth",
-   "changes": [
-    "SJS goalie: Alex Nedeljkovic (projected) to Yaroslav Askarov (projected)",
-    "Injury list: added Alec Regula (EDM, IR)",
-    "Injury list: added Tyler Toffoli (SJS, OUT)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: 8 more changes",
-    "Lines changed: CHI, COL, MIN, SJS"
-   ]
-  },
-  {
    "id": "2026-12-14.11",
    "date": "2026-12-14",
    "n": 11,
@@ -914,6 +896,23 @@
     "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
     "Injury list: Darcy Kuemper (LAK) DTD to IR",
     "Lines changed: BOS, COL, NYI, WPG"
+   ]
+  },
+  {
+   "id": "2026-12-18.11",
+   "date": "2026-12-18",
+   "n": 11,
+   "utc": "2026-12-18T20:01:21Z",
+   "why": "Game-day watch: VGK goalie: Carter Hart (no report) -> Carter Hart (Likely), reported by Sin Bin Vegas; ANA goalie: Ville Husso (no report) -> Ville Husso (Likely), reported by Heather Rule",
+   "changes": [
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: added Max Domi (TOR, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: added Nick Bjugstad (WPG, LTIR)",
+    "Injury list: 3 more changes",
+    "Lines changed: ANA, COL, SEA"
    ]
   }
  ]

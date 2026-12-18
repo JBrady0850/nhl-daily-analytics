@@ -31,7 +31,7 @@
   },
   {
    "matchup": "SEA @ PIT",
-   "home_win_prob": 0.626,
+   "home_win_prob": 0.6231,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
@@ -39,7 +39,7 @@
     "away_prob": 0.3701,
     "books": 6
    },
-   "model_home_win_prob": 0.6222,
+   "model_home_win_prob": 0.6163,
    "home_pillars": {
     "p1_form": 2.561,
     "p2_absence": -3.704,
@@ -50,21 +50,21 @@
    },
    "away_pillars": {
     "p1_form": -8.401,
-    "p2_absence": -5.379,
+    "p2_absence": -4.424,
     "p3_motivation": 0.0,
     "p4_gvi": -5.421,
     "p5_friction": 0.0,
-    "adj_raa": 30.8
+    "adj_raa": 31.754
    }
   },
   {
    "matchup": "NYI @ VGK",
-   "home_win_prob": 0.5927,
+   "home_win_prob": 0.5934,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6199,
-    "away_prob": 0.3801,
+    "home_prob": 0.6213,
+    "away_prob": 0.3787,
     "books": 6
    },
    "model_home_win_prob": 0.5655,
@@ -142,6 +142,34 @@
    }
   },
   {
+   "matchup": "ANA @ MIN",
+   "home_win_prob": 0.535,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.6262,
+    "away_prob": 0.3738,
+    "books": 6
+   },
+   "model_home_win_prob": 0.4438,
+   "home_pillars": {
+    "p1_form": 1.844,
+    "p2_absence": -5.703,
+    "p3_motivation": 0.0,
+    "p4_gvi": -9.997,
+    "p5_friction": 0.0,
+    "adj_raa": 36.145
+   },
+   "away_pillars": {
+    "p1_form": 2.947,
+    "p2_absence": -3.707,
+    "p3_motivation": 0.0,
+    "p4_gvi": -3.371,
+    "p5_friction": 0.0,
+    "adj_raa": 45.869
+   }
+  },
+  {
    "matchup": "CAR @ COL",
    "home_win_prob": 0.4688,
    "tier": "LOW",
@@ -167,34 +195,6 @@
     "p4_gvi": 3.03,
     "p5_friction": 0.0,
     "adj_raa": 72.339
-   }
-  },
-  {
-   "matchup": "ANA @ MIN",
-   "home_win_prob": 0.5303,
-   "tier": "LOW",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.6262,
-    "away_prob": 0.3738,
-    "books": 6
-   },
-   "model_home_win_prob": 0.4345,
-   "home_pillars": {
-    "p1_form": 1.844,
-    "p2_absence": -5.703,
-    "p3_motivation": 0.0,
-    "p4_gvi": -9.997,
-    "p5_friction": 0.0,
-    "adj_raa": 36.145
-   },
-   "away_pillars": {
-    "p1_form": 2.947,
-    "p2_absence": -2.261,
-    "p3_motivation": 0.0,
-    "p4_gvi": -3.371,
-    "p5_friction": 0.0,
-    "adj_raa": 47.315
    }
   },
   {
