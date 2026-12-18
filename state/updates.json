@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.12",
-   "date": "2026-12-14",
-   "n": 12,
-   "utc": "2026-12-14T23:47:32Z",
-   "why": "Game-day watch: PHI lineup changed on Daily Faceoff (Jackie Spiegel)",
-   "changes": [
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: 6 more changes"
-   ]
-  },
-  {
    "id": "2026-12-14.13",
    "date": "2026-12-14",
    "n": 13,
@@ -915,6 +899,24 @@
     "Injury list: removed Gabriel Perreault (NYR)",
     "Injury list: removed Elmer Soderblom (PIT)",
     "Injury list: removed Victor Olofsson (VGK)"
+   ]
+  },
+  {
+   "id": "2026-12-18.13",
+   "date": "2026-12-18",
+   "n": 13,
+   "utc": "2026-12-18T22:43:38Z",
+   "why": "Game-day watch: PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Seth Rorabaugh; PIT lineup changed on Daily Faceoff (Projected)",
+   "changes": [
+    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)",
+    "Injury list: added Tony DeAngelo (NYI, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: added Victor Olofsson (VGK, DTD)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: 5 more changes",
+    "Lines changed: PIT"
    ]
   }
  ]
