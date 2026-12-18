@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CHI @ OTT",
-   "home_win_prob": 0.7183,
+   "home_win_prob": 0.7184,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7558,
-    "away_prob": 0.2442,
+    "home_prob": 0.756,
+    "away_prob": 0.244,
     "books": 6
    },
    "model_home_win_prob": 0.6808,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "SEA @ PIT",
-   "home_win_prob": 0.624,
+   "home_win_prob": 0.6247,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.626,
-    "away_prob": 0.374,
+    "home_prob": 0.6274,
+    "away_prob": 0.3726,
     "books": 6
    },
    "model_home_win_prob": 0.6221,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "NYI @ VGK",
-   "home_win_prob": 0.5913,
+   "home_win_prob": 0.5909,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.617,
-    "away_prob": 0.383,
+    "home_prob": 0.6164,
+    "away_prob": 0.3836,
     "books": 6
    },
    "model_home_win_prob": 0.5655,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "ANA @ MIN",
-   "home_win_prob": 0.5281,
+   "home_win_prob": 0.5275,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6217,
-    "away_prob": 0.3783,
+    "home_prob": 0.6205,
+    "away_prob": 0.3795,
     "books": 6
    },
    "model_home_win_prob": 0.4345,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "MTL @ BUF",
-   "home_win_prob": 0.4871,
+   "home_win_prob": 0.4878,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4755,
-    "away_prob": 0.5245,
+    "home_prob": 0.4768,
+    "away_prob": 0.5232,
     "books": 6
    },
    "model_home_win_prob": 0.4988,

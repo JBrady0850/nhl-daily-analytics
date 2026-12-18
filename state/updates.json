@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.1",
-   "date": "2026-12-14",
-   "n": 1,
-   "utc": "2026-12-14T15:02:40Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Mon, Dec 14: 5 games",
-    "New Game Score (latest finished game): ANA, CBJ, NYR, STL, TBL, TOR",
-    "Game Score rescored with newer inputs: BOS, CAR",
-    "Season record: 4 more games settled (530 in all)",
-    "Model learning cycle 49 run",
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: removed Gabriel Perreault (NYR)",
-    "Injury list: Hampus Lindholm (BOS) OUT to DTD",
-    "Injury list: Lars Eller (FLA) OUT to DTD"
-   ]
-  },
-  {
    "id": "2026-12-14.2",
    "date": "2026-12-14",
    "n": 2,
@@ -935,6 +917,23 @@
     "Injury list: added Alexander Romanov (NYI, IR)",
     "Injury list: 16 more changes",
     "Lines changed: CHI"
+   ]
+  },
+  {
+   "id": "2026-12-18.2",
+   "date": "2026-12-18",
+   "n": 2,
+   "utc": "2026-12-18T15:31:26Z",
+   "why": "Game-day watch: OTT goalie: Linus Ullmark (Likely) -> Linus Ullmark (Confirmed), reported by TSN 1200",
+   "changes": [
+    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: added Max Domi (TOR, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: added Nick Bjugstad (WPG, LTIR)",
+    "Injury list: 2 more changes"
    ]
   }
  ]
