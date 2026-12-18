@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-18",
-"count": 802,
+"count": 801,
 "players": [
 {
 "team": "ANA",
@@ -202,14 +202,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 19
-},
-{
-"team": "BOS",
-"name": "Alex Steeves",
-"player_id": "8482634",
-"position": "C",
-"role": "skater",
-"jersey": 21
 },
 {
 "team": "BOS",

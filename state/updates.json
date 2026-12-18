@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.7",
-   "date": "2026-12-14",
-   "n": 7,
-   "utc": "2026-12-14T17:46:41Z",
-   "why": "Game-day watch: COL goalie: Ilya Nabokov (no report) -> Scott Wedgewood (Likely), reported by Evan Rawal",
-   "changes": [
-    "COL goalie: Ilya Nabokov (projected) to Scott Wedgewood (projected)",
-    "Injury list: removed Lars Eller (FLA)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: 6 more changes",
-    "Lines changed: CGY, MTL, NJD"
-   ]
-  },
-  {
    "id": "2026-12-14.8",
    "date": "2026-12-14",
    "n": 8,
@@ -921,6 +903,25 @@
     "Injury list: added Charlie McAvoy (BOS, DTD)",
     "Injury list: removed Tony DeAngelo (NYI)",
     "Injury list: removed Gabriel Perreault (NYR)"
+   ]
+  },
+  {
+   "id": "2026-12-18.8",
+   "date": "2026-12-18",
+   "n": 8,
+   "utc": "2026-12-18T18:01:43Z",
+   "why": "Game-day watch: COL goalie: Scott Wedgewood (no report) -> Scott Wedgewood (Confirmed), reported by Jesse Montano",
+   "changes": [
+    "CHI goalie: Drew Commesso (projected) to Drew Commesso (confirmed)",
+    "COL goalie: Scott Wedgewood (projected) to Scott Wedgewood (confirmed)",
+    "Injury list: added Tony DeAngelo (NYI, DTD)",
+    "Injury list: added Gabriel Perreault (NYR, IR)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: removed Max Domi (TOR)",
+    "Injury list: 4 more changes",
+    "Lines changed: NYR"
    ]
   }
  ]
