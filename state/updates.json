@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-14.9",
-   "date": "2026-12-14",
-   "n": 9,
-   "utc": "2026-12-14T19:32:35Z",
-   "why": "Game-day watch: VAN goalie: Kevin Lankinen (no report) -> Kevin Lankinen (Likely), reported by Brendan Batchelor; SJS goalie: Alex Nedeljkovic (no report) -> Yaroslav Askarov (Likely), reported by Max Miller",
-   "changes": [
-    "Injury list: removed Alec Regula (EDM)",
-    "Injury list: Porter Martone (PHI) DTD to OUT",
-    "Lines changed: TBL"
-   ]
-  },
-  {
    "id": "2026-12-14.10",
    "date": "2026-12-14",
    "n": 10,
@@ -914,6 +902,18 @@
     "Injury list: Rickard Rakell (PIT) DTD to IR",
     "Injury list: Blake Lizotte (PIT) DTD to IR",
     "Lines changed: EDM"
+   ]
+  },
+  {
+   "id": "2026-12-18.10",
+   "date": "2026-12-18",
+   "n": 10,
+   "utc": "2026-12-18T19:31:24Z",
+   "why": "Game-day watch: NYI goalie: Ilya Sorokin (Likely) -> Ilya Sorokin (Confirmed), reported by Stefen Rosner",
+   "changes": [
+    "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
+    "Injury list: Darcy Kuemper (LAK) DTD to IR",
+    "Lines changed: BOS, COL, NYI, WPG"
    ]
   }
  ]

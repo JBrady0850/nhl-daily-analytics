@@ -2493,6 +2493,14 @@
 },
 {
 "team": "LAK",
+"name": "Carter George",
+"player_id": "8484857",
+"position": "G",
+"role": "goalie",
+"jersey": 40
+},
+{
+"team": "LAK",
 "name": "Darcy Kuemper",
 "player_id": "8475311",
 "position": "G",
@@ -4466,14 +4474,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 10
-},
-{
-"team": "SEA",
-"name": "Oscar Fisker Molgaard",
-"player_id": "8484168",
-"position": "C",
-"role": "skater",
-"jersey": 78
 },
 {
 "team": "SEA",
