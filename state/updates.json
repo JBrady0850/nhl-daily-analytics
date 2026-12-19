@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.4",
-   "date": "2026-12-16",
-   "n": 4,
-   "utc": "2026-12-16T16:31:34Z",
-   "why": "Game-day watch: PHI goalie: Joseph Woll (Likely) -> Joseph Woll (Confirmed), reported by Jordan Hall",
-   "changes": [
-    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
-    "Lines changed: TBL"
-   ]
-  },
-  {
    "id": "2026-12-16.5",
    "date": "2026-12-16",
    "n": 5,
@@ -899,6 +888,17 @@
     "WPG goalie: Stuart Skinner (projected) to Stuart Skinner (confirmed)",
     "Injury list: Tyler Seguin (DAL) OUT to IR",
     "Lines changed: NYR"
+   ]
+  },
+  {
+   "id": "2026-12-19.13",
+   "date": "2026-12-19",
+   "n": 13,
+   "utc": "2026-12-19T19:03:44Z",
+   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Curtis Pashelka",
+   "changes": [
+    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
+    "Injury list: Ryan Pulock (NYI) OUT to IR"
    ]
   }
  ]
