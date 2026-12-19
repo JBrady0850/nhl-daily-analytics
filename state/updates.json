@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.6",
-   "date": "2026-12-16",
-   "n": 6,
-   "utc": "2026-12-16T18:32:34Z",
-   "why": "Game-day watch: ANA goalie: Ville Husso (no report) -> Ville Husso (Confirmed), reported by Derek Lee; NYR goalie: Dylan Garand (no report) -> Dylan Garand (Likely), reported by Jim Cerny",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: 6 more changes"
-   ]
-  },
-  {
    "id": "2026-12-16.7",
    "date": "2026-12-16",
    "n": 7,
@@ -908,6 +892,20 @@
     "Injury list: removed Joe Veleno (NYR)",
     "Injury list: 10 more changes",
     "Lines changed: EDM, UTA"
+   ]
+  },
+  {
+   "id": "2026-12-19.15",
+   "date": "2026-12-19",
+   "n": 15,
+   "utc": "2026-12-19T22:46:24Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Final: CGY 1, FLA 4, the pick won",
+    "New Game Score (latest finished game): CGY, FLA",
+    "Injury list: removed Pavel Dorofeyev (NYR)",
+    "Injury list: Boone Jenner (WSH) OUT to IR",
+    "Lines changed: PIT"
    ]
   }
  ]

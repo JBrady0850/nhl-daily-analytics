@@ -3709,14 +3709,6 @@
 },
 {
 "team": "NYR",
-"name": "Anton Blidh",
-"player_id": "8477320",
-"position": "L",
-"role": "skater",
-"jersey": 25
-},
-{
-"team": "NYR",
 "name": "Tye Kartye",
 "player_id": "8481789",
 "position": "L",
@@ -4354,6 +4346,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 14
+},
+{
+"team": "PIT",
+"name": "Bill Zonnon",
+"player_id": "8485351",
+"position": "R",
+"role": "skater",
+"jersey": 23
 },
 {
 "team": "PIT",
