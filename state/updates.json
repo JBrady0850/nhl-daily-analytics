@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.10",
-   "date": "2026-12-15",
-   "n": 10,
-   "utc": "2026-12-15T18:46:15Z",
-   "why": "Game-day watch: STL goalie: Joel Hofer (Likely) -> Joel Hofer (Confirmed), reported by Lou Korac",
-   "changes": [
-    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
-    "Injury list: removed Oliver Ekman-Larsson (TOR)",
-    "Injury list: removed Alex Iafallo (WPG)",
-    "Injury list: Sam O'Reilly (TBL) IR to DTD"
-   ]
-  },
-  {
    "id": "2026-12-15.11",
    "date": "2026-12-15",
    "n": 11,
@@ -905,6 +892,16 @@
     "Injury list: removed Nikita Grebenkin (PHI)",
     "Injury list: 6 more changes",
     "Lines changed: FLA"
+   ]
+  },
+  {
+   "id": "2026-12-19.4",
+   "date": "2026-12-19",
+   "n": 4,
+   "utc": "2026-12-19T16:01:22Z",
+   "why": "Game-day watch: BOS lineup changed on Daily Faceoff (Jack Studley)",
+   "changes": [
+    "Lines changed: BOS, CBJ, COL, TOR"
    ]
   }
  ]

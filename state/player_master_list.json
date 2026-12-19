@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-19",
-"count": 803,
+"count": 802,
 "players": [
 {
 "team": "ANA",
@@ -1578,14 +1578,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 68
-},
-{
-"team": "COL",
-"name": "Fabian Lysell",
-"player_id": "8482763",
-"position": "R",
-"role": "skater",
-"jersey": 22
 },
 {
 "team": "COL",

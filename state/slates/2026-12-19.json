@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CGY @ FLA",
-   "home_win_prob": 0.6302,
+   "home_win_prob": 0.6313,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6866,
-    "away_prob": 0.3134,
+    "home_prob": 0.6888,
+    "away_prob": 0.3112,
     "books": 6
    },
    "model_home_win_prob": 0.5738,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "TBL @ TOR",
-   "home_win_prob": 0.436,
+   "home_win_prob": 0.4373,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4275,
-    "away_prob": 0.5725,
+    "home_prob": 0.4299,
+    "away_prob": 0.5701,
     "books": 6
    },
    "model_home_win_prob": 0.4446,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "STL @ WSH",
-   "home_win_prob": 0.5546,
+   "home_win_prob": 0.5552,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.61,
-    "away_prob": 0.39,
+    "home_prob": 0.6112,
+    "away_prob": 0.3888,
     "books": 6
    },
    "model_home_win_prob": 0.4992,
