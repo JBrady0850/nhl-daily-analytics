@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.9",
-   "date": "2026-12-15",
-   "n": 9,
-   "utc": "2026-12-15T18:16:25Z",
-   "why": "Game-day watch: CAR goalie: Brandon Bussi (no report) -> Pyotr Kochetkov (Likely), reported by Walt Ruff; NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Confirmed), reported by Andrew Crane; SEA goalie: Philipp Grubauer (no report) -> Philipp Grubauer (Likely), reported by Mike Benton...",
-   "changes": [
-    "NYR goalie: Joonas Korpisalo (projected) to Joonas Korpisalo (confirmed)",
-    "CAR goalie: Brandon Bussi (projected) to Pyotr Kochetkov (projected)",
-    "TOR goalie: Anthony Stolarz (projected) to Anthony Stolarz (confirmed)",
-    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
-    "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Brayden Pachal (CGY, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: removed Evan Rodrigues (NJD)",
-    "Lines changed: DAL, STL, TOR"
-   ]
-  },
-  {
    "id": "2026-12-15.10",
    "date": "2026-12-15",
    "n": 10,
@@ -904,6 +885,26 @@
     "NJD goalie: Connor Hellebuyck (projected) to Jake Allen (confirmed)",
     "BOS @ NJD: NJD win chance 61.7% to 57.4%",
     "Injury list: added Spencer Knight (CHI, DTD)"
+   ]
+  },
+  {
+   "id": "2026-12-19.3",
+   "date": "2026-12-19",
+   "n": 3,
+   "utc": "2026-12-19T15:46:21Z",
+   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by George Richards; CBJ goalie: Cam Talbot (no report) -> Jet Greaves (Likely), reported by Mark Scheig",
+   "changes": [
+    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
+    "CBJ goalie: Cam Talbot (projected) to Jet Greaves (projected)",
+    "LAK @ CBJ pick: LAK 52.3% to CBJ 50.1%",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: 6 more changes",
+    "Lines changed: FLA"
    ]
   }
  ]
