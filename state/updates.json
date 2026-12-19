@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.11",
-   "date": "2026-12-15",
-   "n": 11,
-   "utc": "2026-12-15T22:01:51Z",
-   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Confirmed), reported by Mike Vogel",
-   "changes": [
-    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
-    "Injury list: added Victor Olofsson (VGK, DTD)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Tyler Toffoli (SJS)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Thatcher Demko (VAN)",
-    "Injury list: Jonah Gadjovich (FLA) LTIR to IR",
-    "Injury list: 6 more changes",
-    "Lines changed: CAR"
-   ]
-  },
-  {
    "id": "2026-12-15.12",
    "date": "2026-12-15",
    "n": 12,
@@ -902,6 +884,16 @@
    "why": "Game-day watch: BOS lineup changed on Daily Faceoff (Jack Studley)",
    "changes": [
     "Lines changed: BOS, CBJ, COL, TOR"
+   ]
+  },
+  {
+   "id": "2026-12-19.5",
+   "date": "2026-12-19",
+   "n": 5,
+   "utc": "2026-12-19T16:16:22Z",
+   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Likely), reported by Sammi Silber",
+   "changes": [
+    "Lines changed: BUF, COL, MTL"
    ]
   }
  ]
