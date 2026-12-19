@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.2",
-   "date": "2026-12-16",
-   "n": 2,
-   "utc": "2026-12-16T15:46:32Z",
-   "why": "Game-day watch: NYI goalie: nothing saved -> Semyon Varlamov (no report); COL goalie: nothing saved -> Scott Wedgewood (no report); SJS goalie: nothing saved -> Yaroslav Askarov (no report); VGK goalie: nothing saved -> Carter Hart (no report); VAN goalie: nothing saved -> Leevi Merilainen (no re...",
-   "changes": [
-    "NYI goalie: Semyon Varlamov (rotation guess) to Semyon Varlamov (projected)",
-    "COL goalie: Scott Wedgewood (rotation guess) to Scott Wedgewood (projected)",
-    "VAN goalie: Kevin Lankinen (rotation guess) to Leevi Meril\u00e4inen (projected)",
-    "ANA goalie: Ville Husso (rotation guess) to Ville Husso (projected)",
-    "VAN @ ANA: ANA win chance 63.3% to 65.6%",
-    "SJS goalie: Yaroslav Askarov (rotation guess) to Yaroslav Askarov (projected)",
-    "VGK goalie: Adin Hill (rotation guess) to Carter Hart (projected)",
-    "NYR goalie: Dylan Garand (rotation guess) to Dylan Garand (projected)",
-    "PHI goalie: Joseph Woll (rotation guess) to Joseph Woll (projected)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Tyler Toffoli (SJS, DTD)",
-    "6 more changes"
-   ]
-  },
-  {
    "id": "2026-12-16.3",
    "date": "2026-12-16",
    "n": 3,
@@ -900,6 +879,24 @@
     "Injury list: removed Alec Regula (EDM)",
     "Injury list: removed Kirill Kaprizov (MIN)",
     "Injury list: Tyler Seguin (DAL) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-19.11",
+   "date": "2026-12-19",
+   "n": 11,
+   "utc": "2026-12-19T18:01:18Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Jeff Paterson; MTL goalie: Jacob Fowler (no report) -> Jacob Fowler (Confirmed), reported by Renaud Lavoie; LAK goalie: Anton Forsberg (Likely) -> Anton Forsberg (Confirmed), reported by Zach Dooley",
+   "changes": [
+    "CGY goalie: Devin Cooley (projected) to Devin Cooley (confirmed)",
+    "MTL goalie: Jacob Fowler (projected) to Jacob Fowler (confirmed)",
+    "LAK goalie: Anton Forsberg (projected) to Anton Forsberg (confirmed)",
+    "LAK @ CBJ pick: CBJ 50.2% to LAK 50.3%",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: added Kirill Kaprizov (MIN, IR)",
+    "Injury list: removed Matthew Tkachuk (FLA)",
+    "Lines changed: CGY, TBL"
    ]
   }
  ]
