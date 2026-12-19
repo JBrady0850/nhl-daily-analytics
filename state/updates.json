@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.13",
-   "date": "2026-12-15",
-   "n": 13,
-   "utc": "2026-12-15T23:46:41Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (Likely) -> Connor Hellebuyck (Confirmed), reported by Amanda Stein; CAR goalie: Pyotr Kochetkov (Likely) -> Pyotr Kochetkov (Confirmed), reported by Mark Scheig; CBJ lineup changed on Daily Faceoff (Mark Scheig); TBL goalie: Andrei Vasilevskiy (no re...",
-   "changes": [
-    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
-    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
-    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
-    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
-    "WPG @ STL pick: STL 50.1% to WPG 50.2%",
-    "Lines changed: CBJ, CGY"
-   ]
-  },
-  {
    "id": "2026-12-15.14",
    "date": "2026-12-15",
    "n": 14,
@@ -903,6 +888,19 @@
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: 6 more changes",
     "Lines changed: NSH"
+   ]
+  },
+  {
+   "id": "2026-12-19.7",
+   "date": "2026-12-19",
+   "n": 7,
+   "utc": "2026-12-19T16:46:01Z",
+   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Dennis Hildeby (no report)",
+   "changes": [
+    "TBL goalie: Andrei Vasilevskiy (projected) to Dennis Hildeby (projected)",
+    "TBL @ TOR: TBL win chance 56.3% to 53.8%",
+    "Injury list: added Andrei Vasilevskiy (TBL, DTD)",
+    "Injury list: removed Charlie McAvoy (BOS)"
    ]
   }
  ]
