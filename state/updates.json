@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.6",
-   "date": "2026-12-15",
-   "n": 6,
-   "utc": "2026-12-15T17:01:46Z",
-   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by Brooks Bratten; BOS goalie: Jeremy Swayman (Likely) -> Jeremy Swayman (Confirmed), reported by Scott McLaughlin; CGY goalie: Dustin Wolf (no report) -> Dustin Wolf (Confirmed), reported by Derek Wills; DET...",
-   "changes": [
-    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
-    "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
-    "CGY goalie: Dustin Wolf (projected) to Dustin Wolf (confirmed)",
-    "DET goalie: Michal Postava (projected) to Michal Postava (confirmed)",
-    "Injury list: removed Jonathan Huberdeau (CGY)",
-    "Injury list: removed Jesper Bratt (NJD)"
-   ]
-  },
-  {
    "id": "2026-12-15.7",
    "date": "2026-12-15",
    "n": 7,
@@ -904,6 +889,16 @@
     "Injury list: removed Thatcher Demko (VAN)",
     "Injury list: removed Nick Bjugstad (WPG)",
     "Injury list: 2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-18.20",
+   "date": "2026-12-18",
+   "n": 20,
+   "utc": "2026-12-19T01:46:33Z",
+   "why": "Game-day watch: COL lineup changed on Daily Faceoff (Evan Rawal)",
+   "changes": [
+    "Lines changed: COL"
    ]
   }
  ]
