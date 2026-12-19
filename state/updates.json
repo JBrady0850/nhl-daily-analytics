@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.7",
-   "date": "2026-12-16",
-   "n": 7,
-   "utc": "2026-12-16T18:46:21Z",
-   "why": "Game-day watch: COL goalie: Ilya Nabokov (Likely) -> Ilya Nabokov (Confirmed), reported by Conor McGahey; ANA goalie: Ville Husso (no report) -> Ville Husso (Confirmed), reported by Derek Lee; NYR goalie: Dylan Garand (no report) -> Dylan Garand (Likely), reported by Jim Cerny",
-   "changes": [
-    "COL goalie: Ilya Nabokov (projected) to Ilya Nabokov (confirmed)",
-    "ANA goalie: Ville Husso (projected) to Ville Husso (confirmed)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Jared McCann (SEA)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: 5 more changes",
-    "Lines changed: EDM, SJS"
-   ]
-  },
-  {
    "id": "2026-12-16.8",
    "date": "2026-12-16",
    "n": 8,
@@ -906,6 +887,19 @@
     "Injury list: removed Pavel Dorofeyev (NYR)",
     "Injury list: Boone Jenner (WSH) OUT to IR",
     "Lines changed: PIT"
+   ]
+  },
+  {
+   "id": "2026-12-19.16",
+   "date": "2026-12-19",
+   "n": 16,
+   "utc": "2026-12-19T23:16:28Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by Jeremy Rutherford; STL lineup changed on Daily Faceoff (Chris Pinkert)",
+   "changes": [
+    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
+    "STL @ WSH: WSH win chance 55.9% to 57.9%",
+    "Injury list: Pavel Buchnevich (STL) DTD to OUT",
+    "Lines changed: STL"
    ]
   }
  ]
