@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.4",
-   "date": "2026-12-15",
-   "n": 4,
-   "utc": "2026-12-15T16:01:48Z",
-   "why": "Game-day watch: PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Likely), reported by Dan Potash",
-   "changes": [
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Thatcher Demko (VAN)",
-    "Injury list: Jonah Gadjovich (FLA) LTIR to IR",
-    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
-    "Injury list: Joe Veleno (NYR) LTIR to IR",
-    "Injury list: 4 more changes"
-   ]
-  },
-  {
    "id": "2026-12-15.5",
    "date": "2026-12-15",
    "n": 5,
@@ -904,6 +888,16 @@
     "Injury list: removed Michael Rasmussen (DET)",
     "Injury list: Nate Danielson (DET) DTD to OUT",
     "Lines changed: DET"
+   ]
+  },
+  {
+   "id": "2026-12-18.18",
+   "date": "2026-12-18",
+   "n": 18,
+   "utc": "2026-12-19T00:55:36Z",
+   "why": "Game-day watch: MIN goalie: Filip Gustavsson (Likely) -> Filip Gustavsson (Confirmed), reported by Michael Russo",
+   "changes": [
+    "MIN goalie: Filip Gustavsson (projected) to Filip Gustavsson (confirmed)"
    ]
   }
  ]
