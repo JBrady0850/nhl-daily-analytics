@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.14",
-   "date": "2026-12-15",
-   "n": 14,
-   "utc": "2026-12-16T00:46:43Z",
-   "why": "Game-day watch: SEA goalie: Philipp Grubauer (Likely) -> Philipp Grubauer (Confirmed), reported by Brooks Bratten; WPG goalie: Stuart Skinner (Likely) -> Stuart Skinner (Confirmed), reported by Lou Korac",
-   "changes": [
-    "SEA goalie: Philipp Grubauer (projected) to Philipp Grubauer (confirmed)",
-    "WPG goalie: Stuart Skinner (projected) to Stuart Skinner (confirmed)",
-    "WPG @ STL pick: WPG 50.2% to STL 50.2%",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Thatcher Demko (VAN, IR)",
-    "Injury list: removed Anthony Cirelli (TBL)",
-    "Injury list: removed Sam O'Reilly (TBL)",
-    "Injury list: Jonah Gadjovich (FLA) IR to LTIR",
-    "Injury list: 5 more changes",
-    "Lines changed: DET, TBL"
-   ]
-  },
-  {
    "id": "2026-12-15.15",
    "date": "2026-12-15",
    "n": 15,
@@ -901,6 +881,24 @@
     "TBL @ TOR: TBL win chance 56.3% to 53.8%",
     "Injury list: added Andrei Vasilevskiy (TBL, DTD)",
     "Injury list: removed Charlie McAvoy (BOS)"
+   ]
+  },
+  {
+   "id": "2026-12-19.8",
+   "date": "2026-12-19",
+   "n": 8,
+   "utc": "2026-12-19T17:01:27Z",
+   "why": "Game-day watch: TBL goalie: Dennis Hildeby (no report) -> Dennis Hildeby (Confirmed), reported by Terry Koshan; LAK goalie: Anton Forsberg (no report) -> Anton Forsberg (Likely), reported by Mark Scheig",
+   "changes": [
+    "TBL goalie: Dennis Hildeby (projected) to Dennis Hildeby (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: 7 more changes",
+    "Lines changed: NJD"
    ]
   }
  ]
