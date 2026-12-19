@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "CGY @ FLA",
-   "home_win_prob": 0.6332,
+   "home_win_prob": 0.6333,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6927,
-    "away_prob": 0.3073,
+    "home_prob": 0.6928,
+    "away_prob": 0.3072,
     "books": 6
    },
    "model_home_win_prob": 0.5738,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "BOS @ NJD",
-   "home_win_prob": 0.5694,
+   "home_win_prob": 0.5674,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6253,
-    "away_prob": 0.3747,
+    "home_prob": 0.6213,
+    "away_prob": 0.3787,
     "books": 6
    },
    "model_home_win_prob": 0.5135,
@@ -87,7 +87,7 @@
   },
   {
    "matchup": "TBL @ TOR",
-   "home_win_prob": 0.4373,
+   "home_win_prob": 0.4372,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
@@ -95,7 +95,7 @@
     "away_prob": 0.5701,
     "books": 6
    },
-   "model_home_win_prob": 0.4446,
+   "model_home_win_prob": 0.4444,
    "home_pillars": {
     "p1_form": -11.305,
     "p2_absence": -0.756,
@@ -106,21 +106,21 @@
    },
    "away_pillars": {
     "p1_form": 4.583,
-    "p2_absence": -5.719,
+    "p2_absence": -5.689,
     "p3_motivation": 0.0,
     "p4_gvi": -0.19,
     "p5_friction": 0.0,
-    "adj_raa": 48.674
+    "adj_raa": 48.704
    }
   },
   {
    "matchup": "STL @ WSH",
-   "home_win_prob": 0.5552,
+   "home_win_prob": 0.5549,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6112,
-    "away_prob": 0.3888,
+    "home_prob": 0.6105,
+    "away_prob": 0.3895,
     "books": 6
    },
    "model_home_win_prob": 0.4992,
@@ -143,15 +143,15 @@
   },
   {
    "matchup": "MTL @ MIN",
-   "home_win_prob": 0.5405,
+   "home_win_prob": 0.5409,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5834,
-    "away_prob": 0.4166,
+    "home_prob": 0.5837,
+    "away_prob": 0.4163,
     "books": 6
    },
-   "model_home_win_prob": 0.4977,
+   "model_home_win_prob": 0.498,
    "home_pillars": {
     "p1_form": 1.844,
     "p2_absence": -5.55,
@@ -162,21 +162,21 @@
    },
    "away_pillars": {
     "p1_form": -1.817,
-    "p2_absence": -2.792,
+    "p2_absence": -2.835,
     "p3_motivation": 0.0,
     "p4_gvi": -1.249,
     "p5_friction": 0.0,
-    "adj_raa": 44.142
+    "adj_raa": 44.1
    }
   },
   {
    "matchup": "DAL @ WPG",
-   "home_win_prob": 0.464,
+   "home_win_prob": 0.4636,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4335,
-    "away_prob": 0.5665,
+    "home_prob": 0.4326,
+    "away_prob": 0.5674,
     "books": 6
    },
    "model_home_win_prob": 0.4945,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "UTA @ EDM",
-   "home_win_prob": 0.5053,
+   "home_win_prob": 0.5055,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5214,
-    "away_prob": 0.4786,
+    "home_prob": 0.5217,
+    "away_prob": 0.4783,
     "books": 5
    },
    "model_home_win_prob": 0.4892,

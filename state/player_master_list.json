@@ -2925,14 +2925,6 @@
 },
 {
 "team": "MTL",
-"name": "Florian Xhekaj",
-"player_id": "8484403",
-"position": "L",
-"role": "skater",
-"jersey": 63
-},
-{
-"team": "MTL",
 "name": "Juraj Slafkovsk\u00fd",
 "player_id": "8483515",
 "position": "L",
@@ -5146,6 +5138,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 38
+},
+{
+"team": "TBL",
+"name": "Jakob Pelletier",
+"player_id": "8481592",
+"position": "L",
+"role": "skater",
+"jersey": 22
 },
 {
 "team": "TBL",
