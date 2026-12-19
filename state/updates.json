@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.3",
-   "date": "2026-12-16",
-   "n": 3,
-   "utc": "2026-12-16T16:16:15Z",
-   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Likely), reported by Jordan Hall",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-12-16.4",
    "date": "2026-12-16",
    "n": 4,
@@ -897,6 +887,18 @@
     "Injury list: added Kirill Kaprizov (MIN, IR)",
     "Injury list: removed Matthew Tkachuk (FLA)",
     "Lines changed: CGY, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-19.12",
+   "date": "2026-12-19",
+   "n": 12,
+   "utc": "2026-12-19T18:31:03Z",
+   "why": "Game-day watch: WPG goalie: Stuart Skinner (Likely) -> Stuart Skinner (Confirmed), reported by Jamie Thomas",
+   "changes": [
+    "WPG goalie: Stuart Skinner (projected) to Stuart Skinner (confirmed)",
+    "Injury list: Tyler Seguin (DAL) OUT to IR",
+    "Lines changed: NYR"
    ]
   }
  ]
