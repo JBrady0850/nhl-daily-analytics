@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-19",
-"count": 801,
+"count": 800,
 "players": [
 {
 "team": "ANA",
@@ -3549,14 +3549,6 @@
 },
 {
 "team": "NYR",
-"name": "Glenn Gawdin",
-"player_id": "8478446",
-"position": "C",
-"role": "skater",
-"jersey": 15
-},
-{
-"team": "NYR",
 "name": "J.T. Miller",
 "player_id": "8476468",
 "position": "C",
@@ -4298,6 +4290,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 58
+},
+{
+"team": "PIT",
+"name": "Nick Blankenburg",
+"player_id": "8483565",
+"position": "D",
+"role": "skater",
+"jersey": null
 },
 {
 "team": "PIT",
@@ -5298,14 +5298,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 44
-},
-{
-"team": "TOR",
-"name": "Nick Blankenburg",
-"player_id": "8483565",
-"position": "D",
-"role": "skater",
-"jersey": 3
 },
 {
 "team": "TOR",

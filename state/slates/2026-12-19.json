@@ -87,12 +87,12 @@
   },
   {
    "matchup": "STL @ WSH",
-   "home_win_prob": 0.558,
+   "home_win_prob": 0.5578,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6169,
-    "away_prob": 0.3831,
+    "home_prob": 0.6164,
+    "away_prob": 0.3836,
     "books": 6
    },
    "model_home_win_prob": 0.4992,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "DAL @ WPG",
-   "home_win_prob": 0.4649,
+   "home_win_prob": 0.4647,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4218,
-    "away_prob": 0.5782,
+    "home_prob": 0.4213,
+    "away_prob": 0.5787,
     "books": 6
    },
    "model_home_win_prob": 0.5081,
@@ -182,11 +182,11 @@
    "model_home_win_prob": 0.5008,
    "home_pillars": {
     "p1_form": -11.305,
-    "p2_absence": -0.756,
+    "p2_absence": -0.76,
     "p3_motivation": 0.0,
     "p4_gvi": 1.131,
     "p5_friction": 0.0,
-    "adj_raa": 39.071
+    "adj_raa": 39.066
    },
    "away_pillars": {
     "p1_form": 4.583,
@@ -199,40 +199,40 @@
   },
   {
    "matchup": "UTA @ EDM",
-   "home_win_prob": 0.5037,
+   "home_win_prob": 0.5069,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5182,
-    "away_prob": 0.4818,
+    "home_prob": 0.5078,
+    "away_prob": 0.4922,
     "books": 5
    },
-   "model_home_win_prob": 0.4892,
+   "model_home_win_prob": 0.506,
    "home_pillars": {
     "p1_form": 5.526,
-    "p2_absence": -2.103,
+    "p2_absence": -3.169,
     "p3_motivation": 0.0,
     "p4_gvi": 2.139,
     "p5_friction": 0.0,
-    "adj_raa": 55.563
+    "adj_raa": 54.497
    },
    "away_pillars": {
     "p1_form": 4.12,
-    "p2_absence": -0.581,
+    "p2_absence": -4.22,
     "p3_motivation": 0.0,
     "p4_gvi": 4.755,
     "p5_friction": 0.0,
-    "adj_raa": 58.293
+    "adj_raa": 54.654
    }
   },
   {
    "matchup": "LAK @ CBJ",
-   "home_win_prob": 0.4979,
+   "home_win_prob": 0.4974,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4943,
-    "away_prob": 0.5057,
+    "home_prob": 0.4935,
+    "away_prob": 0.5065,
     "books": 6
    },
    "model_home_win_prob": 0.5014,
