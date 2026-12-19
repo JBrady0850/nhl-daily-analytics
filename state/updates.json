@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.3",
-   "date": "2026-12-15",
-   "n": 3,
-   "utc": "2026-12-15T15:49:52Z",
-   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Jet Greaves (Likely), reported by Brian Hedger; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; BOS goalie: Jeremy Swayman (no report) -> Jeremy Swayman (Likely); BUF goalie: Ukko-Pekka Luukko...",
-   "changes": [
-    "CBJ goalie: Cam Talbot (projected) to Jet Greaves (projected)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Brayden Pachal (CGY, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Lines changed: BOS, FLA"
-   ]
-  },
-  {
    "id": "2026-12-15.4",
    "date": "2026-12-15",
    "n": 4,
@@ -904,6 +890,20 @@
     "Injury list: added Thatcher Demko (VAN, IR)",
     "Injury list: 3 more changes",
     "Lines changed: PIT, SEA"
+   ]
+  },
+  {
+   "id": "2026-12-18.17",
+   "date": "2026-12-18",
+   "n": 17,
+   "utc": "2026-12-19T00:16:16Z",
+   "why": "Game-day watch: BUF goalie: Colten Ellis (Likely) -> Colten Ellis (Confirmed), reported by Mike Harrington",
+   "changes": [
+    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
+    "Injury list: removed John Gibson (DET)",
+    "Injury list: removed Michael Rasmussen (DET)",
+    "Injury list: Nate Danielson (DET) DTD to OUT",
+    "Lines changed: DET"
    ]
   }
  ]
