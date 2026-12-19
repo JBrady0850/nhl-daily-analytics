@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-15.5",
-   "date": "2026-12-15",
-   "n": 5,
-   "utc": "2026-12-15T16:16:35Z",
-   "why": "Game-day watch: CBJ goalie: Jet Greaves (Likely) -> Jet Greaves (Confirmed), reported by Aaron Portzline; PIT goalie: Arturs Silovs (Likely) -> Arturs Silovs (Confirmed), reported by Josh Getzoff",
-   "changes": [
-    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
-    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-15.6",
    "date": "2026-12-15",
    "n": 6,
@@ -898,6 +887,23 @@
    "why": "Game-day watch: MIN goalie: Filip Gustavsson (Likely) -> Filip Gustavsson (Confirmed), reported by Michael Russo",
    "changes": [
     "MIN goalie: Filip Gustavsson (projected) to Filip Gustavsson (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-18.19",
+   "date": "2026-12-18",
+   "n": 19,
+   "utc": "2026-12-19T01:43:59Z",
+   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Confirmed), reported by @Canes",
+   "changes": [
+    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: removed Max Domi (TOR)",
+    "Injury list: removed Thatcher Demko (VAN)",
+    "Injury list: removed Nick Bjugstad (WPG)",
+    "Injury list: 2 more changes"
    ]
   }
  ]
