@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-17.2",
-   "date": "2026-12-17",
-   "n": 2,
-   "utc": "2026-12-17T15:31:53Z",
-   "why": "Game-day watch: CGY goalie: Dustin Wolf (no report) -> Devin Cooley (no report); TBL goalie: Andrei Vasilevskiy (no report) -> Dennis Hildeby (no report); PIT goalie: Arturs Silovs (no report) -> Sergei Murashov (no report)",
-   "changes": [
-    "CGY goalie: Dustin Wolf (projected) to Devin Cooley (projected)",
-    "TBL goalie: Andrei Vasilevskiy (projected) to Dennis Hildeby (projected)",
-    "CGY @ TBL: TBL win chance 61.1% to 57.6%",
-    "PIT goalie: Arturs Silovs (projected) to Sergei Murashov (projected)",
-    "Lines changed: NYR"
-   ]
-  },
-  {
    "id": "2026-12-17.3",
    "date": "2026-12-17",
    "n": 3,
@@ -916,6 +902,18 @@
     "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
     "Injury list: Bo Horvat (NYI) DTD to OUT",
     "Injury list: Mitchell Chaffee (NYI) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-20.11",
+   "date": "2026-12-20",
+   "n": 11,
+   "utc": "2026-12-20T23:46:16Z",
+   "why": "Game-day watch: NYR lineup changed on Daily Faceoff (Jonny Lazarus); NYI lineup changed on Daily Faceoff (Stefen Rosner)",
+   "changes": [
+    "Game Score rescored with newer inputs: BOS, CHI, OTT, PHI",
+    "Injury list: removed Sean Durzi (NYR)",
+    "Lines changed: NYI"
    ]
   }
  ]
