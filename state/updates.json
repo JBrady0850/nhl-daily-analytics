@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.15",
-   "date": "2026-12-16",
-   "n": 15,
-   "utc": "2026-12-17T01:46:01Z",
-   "why": "Game-day watch: NYI goalie: Semyon Varlamov (Likely) -> Semyon Varlamov (Confirmed), reported by Stefen Rosner; NYI lineup changed on Daily Faceoff (Andrew Gross)",
-   "changes": [
-    "NYI goalie: Semyon Varlamov (projected) to Semyon Varlamov (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Tony DeAngelo (NYI, DTD)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: 6 more changes",
-    "Lines changed: NYI"
-   ]
-  },
-  {
    "id": "2026-12-16.16",
    "date": "2026-12-16",
    "n": 16,
@@ -918,6 +900,17 @@
     "Injury list: added Tony DeAngelo (NYI, DTD)",
     "Injury list: Will Borgen (BOS) DTD to OUT",
     "Lines changed: DAL"
+   ]
+  },
+  {
+   "id": "2026-12-20.6",
+   "date": "2026-12-20",
+   "n": 6,
+   "utc": "2026-12-20T17:46:05Z",
+   "why": "Game-day watch: PHI lineup changed on Daily Faceoff (Gabriela Carroll); BOS lineup changed on Daily Faceoff (Jack Studley)",
+   "changes": [
+    "Injury list: Mikko Rantanen (DAL) OUT to IR",
+    "Lines changed: BOS, PHI, TOR"
    ]
   }
  ]
