@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.12",
-   "date": "2026-12-16",
-   "n": 12,
-   "utc": "2026-12-16T20:46:18Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Iain MacIntyre",
-   "changes": [
-    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
-    "Lines changed: VGK"
-   ]
-  },
-  {
    "id": "2026-12-16.13",
    "date": "2026-12-16",
    "n": 13,
@@ -914,6 +903,20 @@
     "New Game Score (latest finished game): CHI, OTT",
     "Injury list: Jason Zucker (BUF) DTD to OUT",
     "Lines changed: BUF"
+   ]
+  },
+  {
+   "id": "2026-12-20.3",
+   "date": "2026-12-20",
+   "n": 3,
+   "utc": "2026-12-20T16:47:38Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Justus Annunen (Confirmed), reported by Brooks Bratten; EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Janson Duench",
+   "changes": [
+    "DAL @ WPG: WPG win chance 50.5% to 52.7%",
+    "Injury list: added Owen Tippett (PHI, OUT)",
+    "Injury list: removed Alec Regula (EDM)",
+    "Injury list: removed Tony DeAngelo (NYI)",
+    "Injury list: Mikko Rantanen (DAL) DTD to OUT"
    ]
   }
  ]
