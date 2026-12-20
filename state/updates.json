@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.11",
-   "date": "2026-12-16",
-   "n": 11,
-   "utc": "2026-12-16T20:01:17Z",
-   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (Likely) -> Yaroslav Askarov (Confirmed), reported by Sheng Peng; VGK goalie: Carter Hart (no report) -> Adin Hill (no report)",
-   "changes": [
-    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
-    "VGK goalie: Carter Hart (projected) to Adin Hill (projected)",
-    "Injury list: added Gabriel Perreault (NYR, IR)"
-   ]
-  },
-  {
    "id": "2026-12-16.12",
    "date": "2026-12-16",
    "n": 12,
@@ -911,6 +899,21 @@
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: added Joe Veleno (NYR, LTIR)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-20.2",
+   "date": "2026-12-20",
+   "n": 2,
+   "utc": "2026-12-20T16:16:13Z",
+   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Aleksei Kolosov (Confirmed), reported by Gabriela Carroll",
+   "changes": [
+    "Final: OTT 5, CHI 2, the pick won",
+    "PHI goalie: Joseph Woll (projected) to Aleksei Kolosov (confirmed)",
+    "PHI @ BOS: PHI win chance 56.5% to 54.0%",
+    "New Game Score (latest finished game): CHI, OTT",
+    "Injury list: Jason Zucker (BUF) DTD to OUT",
+    "Lines changed: BUF"
    ]
   }
  ]

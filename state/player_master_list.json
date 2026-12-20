@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-20",
-"count": 798,
+"count": 800,
 "players": [
 {
 "team": "ANA",
@@ -1778,6 +1778,22 @@
 "position": "R",
 "role": "skater",
 "jersey": 25
+},
+{
+"team": "DAL",
+"name": "Dylan Hryckowian",
+"player_id": "8486130",
+"position": "R",
+"role": "skater",
+"jersey": 46
+},
+{
+"team": "DAL",
+"name": "Matthew Seminoff",
+"player_id": "8483514",
+"position": "R",
+"role": "skater",
+"jersey": 43
 },
 {
 "team": "DAL",
