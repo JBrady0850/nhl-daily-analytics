@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.13",
-   "date": "2026-12-16",
-   "n": 13,
-   "utc": "2026-12-16T22:46:07Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-16.14",
    "date": "2026-12-16",
    "n": 14,
@@ -917,6 +907,16 @@
     "Injury list: removed Alec Regula (EDM)",
     "Injury list: removed Tony DeAngelo (NYI)",
     "Injury list: Mikko Rantanen (DAL) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-20.4",
+   "date": "2026-12-20",
+   "n": 4,
+   "utc": "2026-12-20T17:02:42Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Justus Annunen (Confirmed), reported by Brooks Bratten; EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Janson Duench; NYR goalie: Dylan Garand (no report) -> Dylan Garand (Confirmed), reported by Andrew Crane; BOS g...",
+   "changes": [
+    "No change to goalies, picks, results, injuries, lines or Game Scores"
    ]
   }
  ]
