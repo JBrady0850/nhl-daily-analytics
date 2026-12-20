@@ -1,7 +1,7 @@
 {
 "season": "20262027",
-"generated": "2026-12-19",
-"count": 800,
+"generated": "2026-12-20",
+"count": 799,
 "players": [
 {
 "team": "ANA",
@@ -6306,14 +6306,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 79
-},
-{
-"team": "WSH",
-"name": "Clay Stevenson",
-"player_id": "8483532",
-"position": "G",
-"role": "goalie",
-"jersey": 33
 },
 {
 "team": "WSH",

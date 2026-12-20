@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.9",
-   "date": "2026-12-16",
-   "n": 9,
-   "utc": "2026-12-16T19:31:32Z",
-   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Likely), reported by Sheng Peng",
-   "changes": [
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Jared McCann (SEA)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: 4 more changes",
-    "Lines changed: COL"
-   ]
-  },
-  {
    "id": "2026-12-16.10",
    "date": "2026-12-16",
    "n": 10,
@@ -904,6 +887,26 @@
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: 7 more changes",
     "Lines changed: MIN"
+   ]
+  },
+  {
+   "id": "2026-12-19.18",
+   "date": "2026-12-19",
+   "n": 18,
+   "utc": "2026-12-20T02:46:23Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Sheng Peng; VAN lineup changed on Daily Faceoff (Brendan Batchelor)",
+   "changes": [
+    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
+    "Final: STL 5, WSH 2, the pick lost",
+    "New Game Score (latest finished game): STL, WSH",
+    "Injury list: added Mikko Rantanen (DAL, DTD)",
+    "Injury list: added Nils Lundkvist (DAL, DTD)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: 9 more changes",
+    "Lines changed: DAL, MIN, MTL, TBL, VAN, WPG, WSH"
    ]
   }
  ]
