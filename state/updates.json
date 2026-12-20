@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.18",
-   "date": "2026-12-16",
-   "n": 18,
-   "utc": "2026-12-17T02:52:25Z",
-   "why": "Game-day watch: VGK lineup changed on Daily Faceoff (SinBin Vegas)",
-   "changes": [
-    "Injury list: Victor Olofsson (VGK) DTD to OUT",
-    "Lines changed: VGK"
-   ]
-  },
-  {
    "id": "2026-12-17.1",
    "date": "2026-12-17",
    "n": 1,
@@ -916,6 +905,25 @@
     "Injury list: removed Max Domi (TOR)",
     "Injury list: 6 more changes",
     "Lines changed: DET, TBL, WPG"
+   ]
+  },
+  {
+   "id": "2026-12-20.9",
+   "date": "2026-12-20",
+   "n": 9,
+   "utc": "2026-12-20T22:46:13Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "LAK goalie: Carter George (projected) to Carter George (confirmed)",
+    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: added Max Domi (TOR, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: 8 more changes",
+    "Lines changed: BUF, DAL, NJD, NYI, UTA"
    ]
   }
  ]

@@ -55,22 +55,22 @@
   },
   {
    "matchup": "NSH @ NJD",
-   "home_win_prob": 0.5754,
+   "home_win_prob": 0.5804,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5816,
-    "away_prob": 0.4184,
+    "home_prob": 0.5833,
+    "away_prob": 0.4167,
     "books": 6
    },
-   "model_home_win_prob": 0.5692,
+   "model_home_win_prob": 0.5774,
    "home_pillars": {
     "p1_form": 4.124,
-    "p2_absence": -3.709,
+    "p2_absence": -2.419,
     "p3_motivation": 0.0,
     "p4_gvi": 1.7,
     "p5_friction": 0.0,
-    "adj_raa": 52.115
+    "adj_raa": 53.405
    },
    "away_pillars": {
     "p1_form": -3.246,
@@ -79,34 +79,6 @@
     "p4_gvi": -4.245,
     "p5_friction": 0.0,
     "adj_raa": 42.51
-   }
-  },
-  {
-   "matchup": "LAK @ BUF",
-   "home_win_prob": 0.5615,
-   "tier": "MODERATE",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.5942,
-    "away_prob": 0.4058,
-    "books": 6
-   },
-   "model_home_win_prob": 0.5287,
-   "home_pillars": {
-    "p1_form": -0.387,
-    "p2_absence": -5.678,
-    "p3_motivation": 0.0,
-    "p4_gvi": 1.979,
-    "p5_friction": 0.0,
-    "adj_raa": 45.913
-   },
-   "away_pillars": {
-    "p1_form": 1.085,
-    "p2_absence": -0.0,
-    "p3_motivation": 0.0,
-    "p4_gvi": -8.5,
-    "p5_friction": 0.0,
-    "adj_raa": 42.585
    }
   },
   {
@@ -138,31 +110,31 @@
    }
   },
   {
-   "matchup": "NYR @ NYI",
-   "home_win_prob": 0.5486,
+   "matchup": "LAK @ BUF",
+   "home_win_prob": 0.5598,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.528,
-    "away_prob": 0.472,
+    "home_prob": 0.591,
+    "away_prob": 0.409,
     "books": 6
    },
-   "model_home_win_prob": 0.5692,
+   "model_home_win_prob": 0.5287,
    "home_pillars": {
-    "p1_form": -0.349,
-    "p2_absence": -6.166,
+    "p1_form": -0.387,
+    "p2_absence": -5.678,
     "p3_motivation": 0.0,
-    "p4_gvi": 4.167,
+    "p4_gvi": 1.979,
     "p5_friction": 0.0,
-    "adj_raa": 47.652
+    "adj_raa": 45.913
    },
    "away_pillars": {
-    "p1_form": -6.628,
-    "p2_absence": -3.104,
+    "p1_form": 1.085,
+    "p2_absence": -0.0,
     "p3_motivation": 0.0,
-    "p4_gvi": -2.213,
+    "p4_gvi": -8.5,
     "p5_friction": 0.0,
-    "adj_raa": 38.055
+    "adj_raa": 42.585
    }
   },
   {
@@ -191,6 +163,34 @@
     "p4_gvi": -6.833,
     "p5_friction": 0.0,
     "adj_raa": 41.24
+   }
+  },
+  {
+   "matchup": "NYR @ NYI",
+   "home_win_prob": 0.5303,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.5212,
+    "away_prob": 0.4788,
+    "books": 6
+   },
+   "model_home_win_prob": 0.5394,
+   "home_pillars": {
+    "p1_form": -0.349,
+    "p2_absence": -10.778,
+    "p3_motivation": 0.0,
+    "p4_gvi": 4.167,
+    "p5_friction": 0.0,
+    "adj_raa": 43.04
+   },
+   "away_pillars": {
+    "p1_form": -6.628,
+    "p2_absence": -3.104,
+    "p3_motivation": 0.0,
+    "p4_gvi": -2.213,
+    "p5_friction": 0.0,
+    "adj_raa": 38.055
    }
   },
   {
