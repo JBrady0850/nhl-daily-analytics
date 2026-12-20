@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "SEA @ COL",
-   "home_win_prob": 0.7078,
+   "home_win_prob": 0.7194,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7355,
-    "away_prob": 0.2645,
+    "home_prob": 0.7588,
+    "away_prob": 0.2412,
     "books": 6
    },
    "model_home_win_prob": 0.68,
@@ -55,12 +55,12 @@
   },
   {
    "matchup": "NSH @ NJD",
-   "home_win_prob": 0.5825,
+   "home_win_prob": 0.5795,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5958,
-    "away_prob": 0.4042,
+    "home_prob": 0.5898,
+    "away_prob": 0.4102,
     "books": 6
    },
    "model_home_win_prob": 0.5692,
@@ -83,12 +83,12 @@
   },
   {
    "matchup": "LAK @ BUF",
-   "home_win_prob": 0.5628,
+   "home_win_prob": 0.5615,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5969,
-    "away_prob": 0.4031,
+    "home_prob": 0.5942,
+    "away_prob": 0.4058,
     "books": 6
    },
    "model_home_win_prob": 0.5287,
@@ -111,12 +111,12 @@
   },
   {
    "matchup": "ANA @ EDM",
-   "home_win_prob": 0.5612,
+   "home_win_prob": 0.5613,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5642,
-    "away_prob": 0.4358,
+    "home_prob": 0.5645,
+    "away_prob": 0.4355,
     "books": 6
    },
    "model_home_win_prob": 0.5581,
@@ -167,12 +167,12 @@
   },
   {
    "matchup": "TBL @ DET",
-   "home_win_prob": 0.543,
+   "home_win_prob": 0.5464,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4894,
-    "away_prob": 0.5106,
+    "home_prob": 0.4962,
+    "away_prob": 0.5038,
     "books": 6
    },
    "model_home_win_prob": 0.5965,
@@ -223,12 +223,12 @@
   },
   {
    "matchup": "DAL @ WPG",
-   "home_win_prob": 0.5206,
+   "home_win_prob": 0.5243,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4709,
-    "away_prob": 0.5291,
+    "home_prob": 0.4783,
+    "away_prob": 0.5217,
     "books": 6
    },
    "model_home_win_prob": 0.5703,

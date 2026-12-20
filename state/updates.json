@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.16",
-   "date": "2026-12-16",
-   "n": 16,
-   "utc": "2026-12-17T01:57:21Z",
-   "why": "Game-day watch: COL lineup changed on Daily Faceoff (Colleen Flynn); VAN lineup changed on Daily Faceoff (Brendan Batchelor)",
-   "changes": [
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Jared McCann (SEA)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: 4 more changes",
-    "Lines changed: COL, VAN"
-   ]
-  },
-  {
    "id": "2026-12-16.17",
    "date": "2026-12-16",
    "n": 17,
@@ -911,6 +894,20 @@
    "changes": [
     "Injury list: Mikko Rantanen (DAL) OUT to IR",
     "Lines changed: BOS, PHI, TOR"
+   ]
+  },
+  {
+   "id": "2026-12-20.7",
+   "date": "2026-12-20",
+   "n": 7,
+   "utc": "2026-12-20T21:16:19Z",
+   "why": "Game-day watch: LAK goalie: Carter George (no report) -> Carter George (no report), reported by Zach Dooley",
+   "changes": [
+    "Final: PHI 4, BOS 1, the pick won",
+    "New Game Score (latest finished game): BOS, PHI",
+    "Injury list: removed Nathan MacKinnon (COL)",
+    "Injury list: Jason Zucker (BUF) OUT to IR",
+    "Injury list: Yaroslav Askarov (SJS) DTD to IR"
    ]
   }
  ]

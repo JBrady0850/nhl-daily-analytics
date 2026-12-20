@@ -597,6 +597,14 @@
 },
 {
 "team": "BUF",
+"name": "Jason Polin",
+"player_id": "8484255",
+"position": "R",
+"role": "skater",
+"jersey": 41
+},
+{
+"team": "BUF",
 "name": "Josh Doan",
 "player_id": "8482659",
 "position": "R",
@@ -1330,14 +1338,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 30
-},
-{
-"team": "CHI",
-"name": "Spencer Martin",
-"player_id": "8477484",
-"position": "G",
-"role": "goalie",
-"jersey": null
 },
 {
 "team": "CHI",
@@ -2146,14 +2146,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 30
-},
-{
-"team": "EDM",
-"name": "Tristan Jarry",
-"player_id": "8477465",
-"position": "G",
-"role": "goalie",
-"jersey": 35
 },
 {
 "team": "EDM",
@@ -4297,7 +4289,7 @@
 "player_id": "8483565",
 "position": "D",
 "role": "skater",
-"jersey": null
+"jersey": 77
 },
 {
 "team": "PIT",
@@ -4730,6 +4722,14 @@
 "position": "G",
 "role": "goalie",
 "jersey": 33
+},
+{
+"team": "SJS",
+"name": "Eric Comrie",
+"player_id": "8477480",
+"position": "G",
+"role": "goalie",
+"jersey": 1
 },
 {
 "team": "SJS",
