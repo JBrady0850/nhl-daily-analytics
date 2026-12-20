@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.17",
-   "date": "2026-12-16",
-   "n": 17,
-   "utc": "2026-12-17T02:46:09Z",
-   "why": "Game-day watch: VGK goalie: Adin Hill (no report) -> Adin Hill (Confirmed), reported by @SinBinVegas",
-   "changes": [
-    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
-    "Injury list: added Trent Miner (COL, OUT)",
-    "Injury list: added Tom Willander (VAN, OUT)"
-   ]
-  },
-  {
    "id": "2026-12-16.18",
    "date": "2026-12-16",
    "n": 18,
@@ -908,6 +896,26 @@
     "Injury list: removed Nathan MacKinnon (COL)",
     "Injury list: Jason Zucker (BUF) OUT to IR",
     "Injury list: Yaroslav Askarov (SJS) DTD to IR"
+   ]
+  },
+  {
+   "id": "2026-12-20.8",
+   "date": "2026-12-20",
+   "n": 8,
+   "utc": "2026-12-20T21:46:27Z",
+   "why": "Game-day watch: TBL goalie: Mads Sogaard (no report) -> Mads Sogaard (Confirmed), reported by Gabby Shirley; TBL lineup changed on Daily Faceoff (Gabby Shirley); DET goalie: Michal Postava (no report) -> Michal Postava (Confirmed), reported by Michael Whitaker; DET lineup changed on Daily Faceoff...",
+   "changes": [
+    "TBL goalie: Mads Sogaard (projected) to Mads Sogaard (confirmed)",
+    "DET goalie: Michal Postava (projected) to Michal Postava (confirmed)",
+    "WPG goalie: Nico Daws (projected) to Stuart Skinner (confirmed)",
+    "Injury list: added Ben Chiarot (DET, DTD)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: removed Max Domi (TOR)",
+    "Injury list: 6 more changes",
+    "Lines changed: DET, TBL, WPG"
    ]
   }
  ]
