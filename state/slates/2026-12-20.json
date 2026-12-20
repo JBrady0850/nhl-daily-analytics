@@ -83,12 +83,12 @@
   },
   {
    "matchup": "ANA @ EDM",
-   "home_win_prob": 0.5613,
+   "home_win_prob": 0.561,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5645,
-    "away_prob": 0.4355,
+    "home_prob": 0.5638,
+    "away_prob": 0.4362,
     "books": 6
    },
    "model_home_win_prob": 0.5581,
@@ -111,12 +111,12 @@
   },
   {
    "matchup": "LAK @ BUF",
-   "home_win_prob": 0.5598,
+   "home_win_prob": 0.5471,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.591,
-    "away_prob": 0.409,
+    "home_prob": 0.5654,
+    "away_prob": 0.4346,
     "books": 6
    },
    "model_home_win_prob": 0.5287,
@@ -166,34 +166,6 @@
    }
   },
   {
-   "matchup": "NYR @ NYI",
-   "home_win_prob": 0.5303,
-   "tier": "LOW",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.5212,
-    "away_prob": 0.4788,
-    "books": 6
-   },
-   "model_home_win_prob": 0.5394,
-   "home_pillars": {
-    "p1_form": -0.349,
-    "p2_absence": -10.778,
-    "p3_motivation": 0.0,
-    "p4_gvi": 4.167,
-    "p5_friction": 0.0,
-    "adj_raa": 43.04
-   },
-   "away_pillars": {
-    "p1_form": -6.628,
-    "p2_absence": -3.104,
-    "p3_motivation": 0.0,
-    "p4_gvi": -2.213,
-    "p5_friction": 0.0,
-    "adj_raa": 38.055
-   }
-  },
-  {
    "matchup": "PHI @ BOS",
    "home_win_prob": 0.4712,
    "tier": "LOW",
@@ -219,6 +191,34 @@
     "p4_gvi": -5.836,
     "p5_friction": 0.0,
     "adj_raa": 42.266
+   }
+  },
+  {
+   "matchup": "NYR @ NYI",
+   "home_win_prob": 0.5245,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.5096,
+    "away_prob": 0.4904,
+    "books": 6
+   },
+   "model_home_win_prob": 0.5394,
+   "home_pillars": {
+    "p1_form": -0.349,
+    "p2_absence": -10.778,
+    "p3_motivation": 0.0,
+    "p4_gvi": 4.167,
+    "p5_friction": 0.0,
+    "adj_raa": 43.04
+   },
+   "away_pillars": {
+    "p1_form": -6.628,
+    "p2_absence": -3.104,
+    "p3_motivation": 0.0,
+    "p4_gvi": -2.213,
+    "p5_friction": 0.0,
+    "adj_raa": 38.055
    }
   },
   {
