@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.14",
-   "date": "2026-12-16",
-   "n": 14,
-   "utc": "2026-12-17T00:16:31Z",
-   "why": "Game-day watch: PHI lineup changed on Daily Faceoff (Jordan Hall)",
-   "changes": [
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Jared McCann (SEA)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: 4 more changes",
-    "Lines changed: PHI"
-   ]
-  },
-  {
    "id": "2026-12-16.15",
    "date": "2026-12-16",
    "n": 15,
@@ -917,6 +900,24 @@
    "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Justus Annunen (Confirmed), reported by Brooks Bratten; EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Janson Duench; NYR goalie: Dylan Garand (no report) -> Dylan Garand (Confirmed), reported by Andrew Crane; BOS g...",
    "changes": [
     "No change to goalies, picks, results, injuries, lines or Game Scores"
+   ]
+  },
+  {
+   "id": "2026-12-20.5",
+   "date": "2026-12-20",
+   "n": 5,
+   "utc": "2026-12-20T17:15:59Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Justus Annunen (Confirmed), reported by Brooks Bratten; EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Janson Duench; NYR goalie: Dylan Garand (no report) -> Dylan Garand (Confirmed), reported by Andrew Crane; BOS g...",
+   "changes": [
+    "NSH goalie: Juuse Saros (projected) to Justus Annunen (confirmed)",
+    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
+    "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)",
+    "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
+    "DAL goalie: Casey DeSmith (projected) to Casey DeSmith (confirmed)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: added Tony DeAngelo (NYI, DTD)",
+    "Injury list: Will Borgen (BOS) DTD to OUT",
+    "Lines changed: DAL"
    ]
   }
  ]
