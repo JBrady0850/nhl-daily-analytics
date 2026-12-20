@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-16.10",
-   "date": "2026-12-16",
-   "n": 10,
-   "utc": "2026-12-16T19:47:27Z",
-   "why": "Game-day watch: VGK goalie: Carter Hart (no report) -> Adin Hill (no report)",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Jared McCann (SEA, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: 5 more changes",
-    "Lines changed: NJD"
-   ]
-  },
-  {
    "id": "2026-12-16.11",
    "date": "2026-12-16",
    "n": 11,
@@ -907,6 +890,27 @@
     "Injury list: removed Igor Shesterkin (NYR)",
     "Injury list: 9 more changes",
     "Lines changed: DAL, MIN, MTL, TBL, VAN, WPG, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-20.1",
+   "date": "2026-12-20",
+   "n": 1,
+   "utc": "2026-12-20T15:01:05Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Sun, Dec 20: 9 games",
+    "New Game Score (latest finished game): CBJ, DAL, LAK, MIN, MTL, SJS, TBL, TOR, VAN, WPG",
+    "Game Score rescored with newer inputs: STL, WSH",
+    "Season record: 9 more games settled (575 in all)",
+    "Model learning cycle 53 run",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Tony DeAngelo (NYI, DTD)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "2 more changes"
    ]
   }
  ]
