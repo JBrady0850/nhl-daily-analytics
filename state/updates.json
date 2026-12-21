@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.3",
-   "date": "2026-12-18",
-   "n": 3,
-   "utc": "2026-12-18T15:46:28Z",
-   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by Will James; BUF goalie: Colten Ellis (no report) -> Colten Ellis (Likely), reported by Rachel Lenzi",
-   "changes": [
-    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-18.4",
    "date": "2026-12-18",
    "n": 4,
@@ -901,6 +891,26 @@
     "Injury list: removed Joe Veleno (NYR)",
     "Injury list: removed Ryan Graves (PIT)",
     "Injury list: 5 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-21.13",
+   "date": "2026-12-21",
+   "n": 13,
+   "utc": "2026-12-21T21:59:40Z",
+   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by Jordan Hall",
+   "changes": [
+    "Final: WSH 3, TOR 0, the pick won",
+    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
+    "New Game Score (latest finished game): TOR, WSH",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Matvei Michkov (PHI, OUT)",
+    "Injury list: 6 more changes",
+    "Lines changed: CGY, PHI"
    ]
   }
  ]
