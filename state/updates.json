@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-17.6",
-   "date": "2026-12-17",
-   "n": 6,
-   "utc": "2026-12-17T17:01:34Z",
-   "why": "Game-day watch: LAK goalie: Darcy Kuemper (no report) -> Darcy Kuemper (Likely), reported by Zach Dooley",
-   "changes": [
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: 7 more changes"
-   ]
-  },
-  {
    "id": "2026-12-17.7",
    "date": "2026-12-17",
    "n": 7,
@@ -928,6 +912,23 @@
     "Injury list: removed Joe Veleno (NYR)",
     "Injury list: 8 more changes",
     "Lines changed: BOS, CHI, DAL, DET, NYR, SEA, WPG"
+   ]
+  },
+  {
+   "id": "2026-12-21.3",
+   "date": "2026-12-21",
+   "n": 3,
+   "utc": "2026-12-21T16:46:12Z",
+   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Cam Talbot (Confirmed), reported by Dave Maetzold",
+   "changes": [
+    "CBJ goalie: Cam Talbot (projected) to Cam Talbot (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: 8 more changes"
    ]
   }
  ]

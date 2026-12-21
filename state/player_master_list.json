@@ -2593,7 +2593,7 @@
 "player_id": "8484231",
 "position": "C",
 "role": "skater",
-"jersey": null
+"jersey": 15
 },
 {
 "team": "MIN",
@@ -6133,11 +6133,11 @@
 },
 {
 "team": "WPG",
-"name": "Isaac Poulter",
-"player_id": "8483659",
+"name": "Domenic DiVincentiis",
+"player_id": "8483711",
 "position": "G",
 "role": "goalie",
-"jersey": 30
+"jersey": 50
 },
 {
 "team": "WPG",
