@@ -59,12 +59,12 @@
   },
   {
    "matchup": "CAR @ VGK",
-   "home_win_prob": 0.3941,
+   "home_win_prob": 0.3943,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4009,
-    "away_prob": 0.5991,
+    "home_prob": 0.4014,
+    "away_prob": 0.5986,
     "books": 6
    },
    "model_home_win_prob": 0.3872,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "WSH @ TOR",
-   "home_win_prob": 0.4468,
+   "home_win_prob": 0.4462,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4263,
-    "away_prob": 0.5737,
+    "home_prob": 0.4251,
+    "away_prob": 0.5749,
     "books": 6
    },
    "model_home_win_prob": 0.4673,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "CBJ @ PHI",
-   "home_win_prob": 0.5151,
+   "home_win_prob": 0.5171,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4908,
-    "away_prob": 0.5092,
+    "home_prob": 0.4947,
+    "away_prob": 0.5053,
     "books": 6
    },
    "model_home_win_prob": 0.5394,

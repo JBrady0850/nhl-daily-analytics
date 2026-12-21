@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-17.5",
-   "date": "2026-12-17",
-   "n": 5,
-   "utc": "2026-12-17T16:46:21Z",
-   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Dustin Wolf (Confirmed), reported by Derek Wills",
-   "changes": [
-    "CGY goalie: Devin Cooley (projected) to Dustin Wolf (confirmed)",
-    "Injury list: added Boone Jenner (WSH, OUT)",
-    "Lines changed: WSH"
-   ]
-  },
-  {
    "id": "2026-12-17.6",
    "date": "2026-12-17",
    "n": 6,
@@ -922,6 +910,24 @@
     "Injury list: added Jonah Gadjovich (FLA, LTIR)",
     "Injury list: added Ilya Sorokin (NYI, DTD)",
     "Injury list: 16 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-21.2",
+   "date": "2026-12-21",
+   "n": 2,
+   "utc": "2026-12-21T16:01:27Z",
+   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Rob Darragh",
+   "changes": [
+    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
+    "Injury list: added Tristan Jarry (EDM, IR-NR)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: 8 more changes",
+    "Lines changed: BOS, CHI, DAL, DET, NYR, SEA, WPG"
    ]
   }
  ]

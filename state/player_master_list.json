@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-21",
-"count": 799,
+"count": 798,
 "players": [
 {
 "team": "ANA",
@@ -594,14 +594,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 22
-},
-{
-"team": "BUF",
-"name": "Jason Polin",
-"player_id": "8484255",
-"position": "R",
-"role": "skater",
-"jersey": 41
 },
 {
 "team": "BUF",
@@ -2597,11 +2589,11 @@
 },
 {
 "team": "MIN",
-"name": "Dylan Gambrell",
-"player_id": "8479580",
+"name": "Charlie Stramel",
+"player_id": "8484231",
 "position": "C",
 "role": "skater",
-"jersey": 23
+"jersey": null
 },
 {
 "team": "MIN",
