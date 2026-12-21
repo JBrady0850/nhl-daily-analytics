@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-17.12",
-   "date": "2026-12-17",
-   "n": 12,
-   "utc": "2026-12-18T00:16:22Z",
-   "why": "Game-day watch: TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Confirmed), reported by David Alter; TOR lineup changed on Daily Faceoff (David Alter); NJD goalie: Connor Hellebuyck (Likely) -> Connor Hellebuyck (Confirmed), reported by Amanda Stein",
-   "changes": [
-    "TOR goalie: Anthony Stolarz (projected) to Anthony Stolarz (confirmed)",
-    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
-    "Injury list: removed Robert Thomas (STL)",
-    "Injury list: John Gibson (DET) DTD to OUT",
-    "Lines changed: CBJ, STL, TOR"
-   ]
-  },
-  {
    "id": "2026-12-17.13",
    "date": "2026-12-17",
    "n": 13,
@@ -924,6 +910,16 @@
     "Injury list: added Ryan Graves (PIT, IR)",
     "Injury list: 6 more changes",
     "Lines changed: DET, PIT, STL, TOR, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-21.9",
+   "date": "2026-12-21",
+   "n": 9,
+   "utc": "2026-12-21T18:46:20Z",
+   "why": "Game-day watch: WSH lineup changed on Daily Faceoff (Mike Vogel); TOR lineup changed on Daily Faceoff (David Alter)",
+   "changes": [
+    "Lines changed: TOR, WSH"
    ]
   }
  ]
