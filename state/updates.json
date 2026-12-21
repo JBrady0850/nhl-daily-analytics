@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-17.3",
-   "date": "2026-12-17",
-   "n": 3,
-   "utc": "2026-12-17T16:01:37Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; TBL goalie: Dennis Hildeby (no report) -> Dennis Hildeby (Confirmed), reported by Erik Erlendsson; WSH goalie: Logan Thompson (no report) -> Logan Thompson (Likely), reported by Samm...",
-   "changes": [
-    "TBL goalie: Dennis Hildeby (projected) to Dennis Hildeby (confirmed)",
-    "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: 6 more changes"
-   ]
-  },
-  {
    "id": "2026-12-17.4",
    "date": "2026-12-17",
    "n": 4,
@@ -914,6 +896,26 @@
     "Game Score rescored with newer inputs: BOS, CHI, OTT, PHI",
     "Injury list: removed Sean Durzi (NYR)",
     "Lines changed: NYI"
+   ]
+  },
+  {
+   "id": "2026-12-20.12",
+   "date": "2026-12-20",
+   "n": 12,
+   "utc": "2026-12-21T00:46:40Z",
+   "why": "Game-day watch: COL lineup changed on Daily Faceoff (Colleen Flynn)",
+   "changes": [
+    "Final: TBL 1, DET 4, the pick won",
+    "Final: DAL 5, WPG 3, the pick lost",
+    "New Game Score (latest finished game): DAL, DET, TBL, WPG",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: removed Max Domi (TOR)",
+    "Injury list: removed Thatcher Demko (VAN)",
+    "Injury list: 4 more changes",
+    "Lines changed: ANA"
    ]
   }
  ]
