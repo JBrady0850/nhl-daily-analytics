@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.2",
-   "date": "2026-12-18",
-   "n": 2,
-   "utc": "2026-12-18T15:31:26Z",
-   "why": "Game-day watch: OTT goalie: Linus Ullmark (Likely) -> Linus Ullmark (Confirmed), reported by TSN 1200",
-   "changes": [
-    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: added Max Domi (TOR, LTIR)",
-    "Injury list: added Thatcher Demko (VAN, IR)",
-    "Injury list: added Nick Bjugstad (WPG, LTIR)",
-    "Injury list: 2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-18.3",
    "date": "2026-12-18",
    "n": 3,
@@ -901,6 +884,23 @@
    "why": "Game-day watch: CAR goalie: Brandon Bussi (no report) -> Brandon Bussi (Likely), reported by Walt Ruff",
    "changes": [
     "Lines changed: CBJ"
+   ]
+  },
+  {
+   "id": "2026-12-21.12",
+   "date": "2026-12-21",
+   "n": 12,
+   "utc": "2026-12-21T20:16:29Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Tyson Cole",
+   "changes": [
+    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: 5 more changes"
    ]
   }
  ]
