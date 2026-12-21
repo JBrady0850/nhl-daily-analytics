@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-17.11",
-   "date": "2026-12-17",
-   "n": 11,
-   "utc": "2026-12-17T23:46:12Z",
-   "why": "Game-day watch: TBL lineup changed on Daily Faceoff (Benjamin Pierce); SEA goalie: Philipp Grubauer (no report) -> Philipp Grubauer (Confirmed), reported by Mark Scheig; WSH goalie: Logan Thompson (Likely) -> Logan Thompson (Confirmed), reported by Sammi Silber; WSH lineup changed on Daily Faceof...",
-   "changes": [
-    "SEA goalie: Philipp Grubauer (projected) to Philipp Grubauer (confirmed)",
-    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
-    "LAK goalie: Darcy Kuemper (projected) to Darcy Kuemper (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: 7 more changes",
-    "Lines changed: TBL, WSH"
-   ]
-  },
-  {
    "id": "2026-12-17.12",
    "date": "2026-12-17",
    "n": 12,
@@ -927,6 +907,23 @@
    "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Tyson Cole",
    "changes": [
     "No change to goalies, picks, results, injuries, lines or Game Scores"
+   ]
+  },
+  {
+   "id": "2026-12-21.8",
+   "date": "2026-12-21",
+   "n": 8,
+   "utc": "2026-12-21T18:16:16Z",
+   "why": "Game-day watch: WSH lineup changed on Daily Faceoff (Mike Vogel); TOR lineup changed on Daily Faceoff (Andre Leal)",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: 6 more changes",
+    "Lines changed: DET, PIT, STL, TOR, WSH"
    ]
   }
  ]
