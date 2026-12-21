@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.1",
-   "date": "2026-12-18",
-   "n": 1,
-   "utc": "2026-12-18T15:01:40Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Fri, Dec 18: 8 games",
-    "New Game Score (latest finished game): BOS, CAR, CBJ, CGY, DAL, DET, EDM, LAK, NJD, PIT, SEA, STL, TBL, TOR, UTA, WSH",
-    "Season record: 8 more games settled (558 in all)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Nate Danielson (DET, DTD)",
-    "Injury list: added Shakir Mukhamadullin (EDM, DTD)",
-    "Injury list: added Darcy Kuemper (LAK, DTD)",
-    "Injury list: added Tony DeAngelo (NYI, DTD)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: 16 more changes",
-    "Lines changed: CHI"
-   ]
-  },
-  {
    "id": "2026-12-18.2",
    "date": "2026-12-18",
    "n": 2,
@@ -911,6 +891,16 @@
    "why": "Game-day watch: VGK goalie: Adin Hill (no report) -> Adin Hill (Confirmed), reported by Jesse Granger",
    "changes": [
     "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-21.11",
+   "date": "2026-12-21",
+   "n": 11,
+   "utc": "2026-12-21T20:01:31Z",
+   "why": "Game-day watch: CAR goalie: Brandon Bussi (no report) -> Brandon Bussi (Likely), reported by Walt Ruff",
+   "changes": [
+    "Lines changed: CBJ"
    ]
   }
  ]

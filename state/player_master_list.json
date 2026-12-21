@@ -605,6 +605,14 @@
 },
 {
 "team": "BUF",
+"name": "Jason Polin",
+"player_id": "8484255",
+"position": "R",
+"role": "skater",
+"jersey": 41
+},
+{
+"team": "BUF",
 "name": "Josh Doan",
 "player_id": "8482659",
 "position": "R",
@@ -5114,14 +5122,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 35
-},
-{
-"team": "TBL",
-"name": "Mads Sogaard",
-"player_id": "8481544",
-"position": "G",
-"role": "goalie",
-"jersey": 30
 },
 {
 "team": "TBL",
