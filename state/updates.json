@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-17.4",
-   "date": "2026-12-17",
-   "n": 4,
-   "utc": "2026-12-17T16:32:05Z",
-   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Cam Talbot (Confirmed), reported by Dave Maetzold; PIT goalie: Sergei Murashov (Likely) -> Sergei Murashov (Confirmed), reported by Josh Getzoff",
-   "changes": [
-    "CBJ goalie: Jet Greaves (projected) to Cam Talbot (confirmed)",
-    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
-    "STL @ BOS pick: STL 51.0% to BOS 50.0%",
-    "Injury list: added Blake Lizotte (PIT, OUT)",
-    "Injury list: Andrei Vasilevskiy (TBL) DTD to OUT",
-    "Lines changed: BOS, NJD, PIT, TBL"
-   ]
-  },
-  {
    "id": "2026-12-17.5",
    "date": "2026-12-17",
    "n": 5,
@@ -916,6 +901,27 @@
     "Injury list: removed Thatcher Demko (VAN)",
     "Injury list: 4 more changes",
     "Lines changed: ANA"
+   ]
+  },
+  {
+   "id": "2026-12-21.1",
+   "date": "2026-12-21",
+   "n": 1,
+   "utc": "2026-12-21T15:01:13Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Mon, Dec 21: 5 games",
+    "New Game Score (latest finished game): ANA, BUF, COL, EDM, LAK, NJD, NSH, NYI, NYR, SEA",
+    "Game Score rescored with newer inputs: DAL, DET, TBL, WPG",
+    "Season record: 9 more games settled (584 in all)",
+    "Model learning cycle 54 run",
+    "Injury list: added Ryan Poehling (ANA, DTD)",
+    "Injury list: added Beck Malenstyn (BUF, DTD)",
+    "Injury list: added Jiri Kulich (BUF, OUT)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Ilya Sorokin (NYI, DTD)",
+    "Injury list: 16 more changes"
    ]
   }
  ]

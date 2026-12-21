@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-21",
-"count": 801,
+"count": 799,
 "players": [
 {
 "team": "ANA",
@@ -2146,14 +2146,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 30
-},
-{
-"team": "EDM",
-"name": "Matt Tomkins",
-"player_id": "8477035",
-"position": "G",
-"role": "goalie",
-"jersey": 90
 },
 {
 "team": "EDM",
@@ -4850,14 +4842,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 25
-},
-{
-"team": "STL",
-"name": "Calle Rosen",
-"player_id": "8480157",
-"position": "D",
-"role": "skater",
-"jersey": 43
 },
 {
 "team": "STL",
