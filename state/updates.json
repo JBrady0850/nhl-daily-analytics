@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-17.13",
-   "date": "2026-12-17",
-   "n": 13,
-   "utc": "2026-12-18T01:46:32Z",
-   "why": "Game-day watch: CAR goalie: Brandon Bussi (Likely) -> Brandon Bussi (Confirmed), reported by @Canes; UTA goalie: Karel Vejmelka (Likely) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart; UTA lineup changed on Daily Faceoff (Utah Mammoth)",
-   "changes": [
-    "CAR goalie: Brandon Bussi (projected) to Brandon Bussi (confirmed)",
-    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: 7 more changes",
-    "Lines changed: UTA"
-   ]
-  },
-  {
    "id": "2026-12-18.1",
    "date": "2026-12-18",
    "n": 1,
@@ -920,6 +901,16 @@
    "why": "Game-day watch: WSH lineup changed on Daily Faceoff (Mike Vogel); TOR lineup changed on Daily Faceoff (David Alter)",
    "changes": [
     "Lines changed: TOR, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-21.10",
+   "date": "2026-12-21",
+   "n": 10,
+   "utc": "2026-12-21T19:31:10Z",
+   "why": "Game-day watch: VGK goalie: Adin Hill (no report) -> Adin Hill (Confirmed), reported by Jesse Granger",
+   "changes": [
+    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)"
    ]
   }
  ]

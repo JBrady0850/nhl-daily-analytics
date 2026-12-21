@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-21",
-"count": 798,
+"count": 797,
 "players": [
 {
 "team": "ANA",
@@ -6122,14 +6122,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 4
-},
-{
-"team": "WPG",
-"name": "Tyrel Bauer",
-"player_id": "8482459",
-"position": "D",
-"role": "skater",
-"jersey": 77
 },
 {
 "team": "WPG",
