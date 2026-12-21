@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "UTA @ VAN",
-   "home_win_prob": 0.2895,
+   "home_win_prob": 0.2915,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.2864,
-    "away_prob": 0.7136,
+    "home_prob": 0.2905,
+    "away_prob": 0.7095,
     "books": 5
    },
    "model_home_win_prob": 0.2926,
@@ -31,12 +31,12 @@
   },
   {
    "matchup": "STL @ FLA",
-   "home_win_prob": 0.6363,
+   "home_win_prob": 0.6355,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6651,
-    "away_prob": 0.3349,
+    "home_prob": 0.6633,
+    "away_prob": 0.3367,
     "books": 6
    },
    "model_home_win_prob": 0.6076,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "CAR @ VGK",
-   "home_win_prob": 0.3967,
+   "home_win_prob": 0.3963,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4063,
-    "away_prob": 0.5937,
+    "home_prob": 0.4055,
+    "away_prob": 0.5945,
     "books": 6
    },
    "model_home_win_prob": 0.3872,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "CBJ @ PHI",
-   "home_win_prob": 0.5021,
+   "home_win_prob": 0.5025,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4847,
-    "away_prob": 0.5153,
+    "home_prob": 0.4855,
+    "away_prob": 0.5145,
     "books": 6
    },
    "model_home_win_prob": 0.5195,

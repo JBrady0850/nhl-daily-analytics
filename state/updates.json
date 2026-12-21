@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.6",
-   "date": "2026-12-18",
-   "n": 6,
-   "utc": "2026-12-18T17:16:21Z",
-   "why": "Game-day watch: NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Confirmed), reported by Andrew Crane",
-   "changes": [
-    "NYR goalie: Joonas Korpisalo (projected) to Joonas Korpisalo (confirmed)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: added Max Domi (TOR, LTIR)",
-    "Injury list: added Thatcher Demko (VAN, IR)",
-    "Injury list: added Nick Bjugstad (WPG, LTIR)",
-    "Injury list: 2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-18.7",
    "date": "2026-12-18",
    "n": 7,
@@ -911,6 +894,16 @@
    "why": "Scheduled update (4:45 PM Central)",
    "changes": [
     "No change to goalies, picks, results, injuries, lines or Game Scores"
+   ]
+  },
+  {
+   "id": "2026-12-21.16",
+   "date": "2026-12-21",
+   "n": 16,
+   "utc": "2026-12-21T23:46:17Z",
+   "why": "Game-day watch: FLA lineup changed on Daily Faceoff (Jameson Olive); PHI lineup changed on Daily Faceoff (Jordan Hall)",
+   "changes": [
+    "Lines changed: FLA, PHI, UTA"
    ]
   }
  ]
