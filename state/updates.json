@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-17.7",
-   "date": "2026-12-17",
-   "n": 7,
-   "utc": "2026-12-17T18:16:47Z",
-   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Edmonton Oilers",
-   "changes": [
-    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
-    "Injury list: removed Jonathan Huberdeau (CGY)",
-    "Lines changed: CGY"
-   ]
-  },
-  {
    "id": "2026-12-17.8",
    "date": "2026-12-17",
    "n": 8,
@@ -929,6 +917,23 @@
     "Injury list: added Joe Veleno (NYR, LTIR)",
     "Injury list: added Ryan Graves (PIT, IR)",
     "Injury list: 8 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-21.4",
+   "date": "2026-12-21",
+   "n": 4,
+   "utc": "2026-12-21T17:01:30Z",
+   "why": "Game-day watch: TOR goalie: Anthony Stolarz (no report) -> Sergei Bobrovsky (Confirmed), reported by Arun Srinivasan",
+   "changes": [
+    "TOR goalie: Anthony Stolarz (projected) to Sergei Bobrovsky (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: 5 more changes"
    ]
   }
  ]
