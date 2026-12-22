@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.1",
-   "date": "2026-12-19",
-   "n": 1,
-   "utc": "2026-12-19T15:01:04Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Sat, Dec 19: 9 games",
-    "New Game Score (latest finished game): ANA, BUF, CAR, COL, DET, MIN, MTL, NSH, NYI, NYR, PHI, PIT, SEA, VGK",
-    "Game Score rescored with newer inputs: CHI, OTT",
-    "Season record: 8 more games settled (566 in all)",
-    "Model learning cycle 52 run",
-    "Injury list: added Jason Zucker (BUF, DTD)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Brayden Pachal (CGY, DTD)",
-    "Injury list: added Alec Regula (EDM, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Bo Horvat (NYI, DTD)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-19.2",
    "date": "2026-12-19",
    "n": 2,
@@ -923,6 +902,18 @@
    "why": "Scheduled update (4:45 PM Central)",
    "changes": [
     "BOS @ NYI pick: NYI 50.1% to BOS 50.1%",
+    "Lines changed: TBL"
+   ]
+  },
+  {
+   "id": "2026-12-22.13",
+   "date": "2026-12-22",
+   "n": 13,
+   "utc": "2026-12-22T23:01:18Z",
+   "why": "Game-day watch: TBL lineup changed on Daily Faceoff (Projected); BOS goalie: Michael DiPietro (no report) -> Jeremy Swayman (Confirmed), reported by Russ Macias",
+   "changes": [
+    "BOS goalie: Michael DiPietro (projected) to Jeremy Swayman (confirmed)",
+    "BOS @ NYI pick: BOS 50.1% to NYI 52.8%",
     "Lines changed: TBL"
    ]
   }
