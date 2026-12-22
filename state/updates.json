@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.7",
-   "date": "2026-12-18",
-   "n": 7,
-   "utc": "2026-12-18T17:47:47Z",
-   "why": "Game-day watch: CHI goalie: Drew Commesso (Likely) -> Drew Commesso (Confirmed), reported by Tracey Myers; COL goalie: Scott Wedgewood (no report) -> Scott Wedgewood (Confirmed), reported by Jesse Montano",
-   "changes": [
-    "Injury list: added Will Borgen (BOS, OUT)",
-    "Injury list: added Charlie McAvoy (BOS, DTD)",
-    "Injury list: removed Tony DeAngelo (NYI)",
-    "Injury list: removed Gabriel Perreault (NYR)"
-   ]
-  },
-  {
    "id": "2026-12-18.8",
    "date": "2026-12-18",
    "n": 8,
@@ -904,6 +891,17 @@
    "why": "Game-day watch: FLA lineup changed on Daily Faceoff (Jameson Olive); PHI lineup changed on Daily Faceoff (Jordan Hall)",
    "changes": [
     "Lines changed: FLA, PHI, UTA"
+   ]
+  },
+  {
+   "id": "2026-12-21.17",
+   "date": "2026-12-21",
+   "n": 17,
+   "utc": "2026-12-22T01:46:28Z",
+   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart; UTA lineup changed on Daily Faceoff (Utah Mammoth); VAN lineup changed on Daily Faceoff (Brendan Batchelor)",
+   "changes": [
+    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
+    "Lines changed: VAN"
    ]
   }
  ]
