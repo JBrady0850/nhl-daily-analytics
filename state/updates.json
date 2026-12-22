@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.2",
-   "date": "2026-12-19",
-   "n": 2,
-   "utc": "2026-12-19T15:31:06Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (no report) -> Jake Allen (Confirmed), reported by Amanda Stein; TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Likely), reported by David Alter; WPG goalie: Stuart Skinner (no report) -> Stuart Skinner (Likely), reported by Mitchell Clinton",
-   "changes": [
-    "NJD goalie: Connor Hellebuyck (projected) to Jake Allen (confirmed)",
-    "BOS @ NJD: NJD win chance 61.7% to 57.4%",
-    "Injury list: added Spencer Knight (CHI, DTD)"
-   ]
-  },
-  {
    "id": "2026-12-19.3",
    "date": "2026-12-19",
    "n": 3,
@@ -915,6 +903,25 @@
     "BOS goalie: Michael DiPietro (projected) to Jeremy Swayman (confirmed)",
     "BOS @ NYI pick: BOS 50.1% to NYI 52.8%",
     "Lines changed: TBL"
+   ]
+  },
+  {
+   "id": "2026-12-22.14",
+   "date": "2026-12-22",
+   "n": 14,
+   "utc": "2026-12-22T23:46:39Z",
+   "why": "Game-day watch: TOR goalie: Anthony Stolarz (Likely) -> Sergei Bobrovsky (Confirmed), reported by David Alter; TOR lineup changed on Daily Faceoff (David Alter); NYR lineup changed on Daily Faceoff (Vince Mercogliano); TBL lineup changed on Daily Faceoff (Gabby Shirley); CBJ lineup changed on Dai...",
+   "changes": [
+    "TOR goalie: Anthony Stolarz (projected) to Sergei Bobrovsky (confirmed)",
+    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Thatcher Demko (VAN)",
+    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
+    "Injury list: Joe Veleno (NYR) LTIR to IR",
+    "Injury list: 3 more changes",
+    "Lines changed: CBJ, NYR, TBL, TOR"
    ]
   }
  ]
