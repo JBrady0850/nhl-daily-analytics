@@ -4509,6 +4509,14 @@
 },
 {
 "team": "SEA",
+"name": "Ville Ottavainen",
+"player_id": "8482866",
+"position": "D",
+"role": "skater",
+"jersey": 46
+},
+{
+"team": "SEA",
 "name": "Vince Dunn",
 "player_id": "8478407",
 "position": "D",
@@ -6266,14 +6274,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 38
-},
-{
-"team": "WSH",
-"name": "Ryan Chesley",
-"player_id": "8483430",
-"position": "D",
-"role": "skater",
-"jersey": 41
 },
 {
 "team": "WSH",
