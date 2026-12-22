@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.15",
-   "date": "2026-12-18",
-   "n": 15,
-   "utc": "2026-12-18T23:01:24Z",
-   "why": "Game-day watch: DET goalie: Daniil Tarasov (no report) -> John Gibson (Confirmed), reported by Adam Kimelman",
-   "changes": [
-    "DET goalie: Daniil Tarasov (projected) to John Gibson (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-18.16",
    "date": "2026-12-18",
    "n": 16,
@@ -914,6 +904,24 @@
    "why": "Game-day watch: DAL goalie: Jake Oettinger (Likely) -> Jake Oettinger (Confirmed), reported by Brien Rea",
    "changes": [
     "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-22.7",
+   "date": "2026-12-22",
+   "n": 7,
+   "utc": "2026-12-22T18:01:31Z",
+   "why": "Game-day watch: CGY goalie: Dustin Wolf (no report) -> Dustin Wolf (Confirmed), reported by Derek Wills; SEA goalie: Philipp Grubauer (no report) -> Philipp Grubauer (Likely), reported by Mike Benton",
+   "changes": [
+    "CGY goalie: Dustin Wolf (projected) to Dustin Wolf (confirmed)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: removed Tyler Myers (DAL)",
+    "Injury list: removed Chris Kreider (MTL)",
+    "Injury list: 5 more changes",
+    "Lines changed: ANA, DAL, MTL, WPG"
    ]
   }
  ]
