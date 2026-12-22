@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.12",
-   "date": "2026-12-18",
-   "n": 12,
-   "utc": "2026-12-18T22:32:36Z",
-   "why": "Game-day watch: PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Seth Rorabaugh; PIT lineup changed on Daily Faceoff (Projected)",
-   "changes": [
-    "Final: CHI 5, OTT 1, the pick lost",
-    "New Game Score (latest finished game): CHI, OTT",
-    "Injury list: added Zayne Parekh (CGY, OUT)",
-    "Injury list: removed Tony DeAngelo (NYI)",
-    "Injury list: removed Gabriel Perreault (NYR)",
-    "Injury list: removed Elmer Soderblom (PIT)",
-    "Injury list: removed Victor Olofsson (VGK)"
-   ]
-  },
-  {
    "id": "2026-12-18.13",
    "date": "2026-12-18",
    "n": 13,
@@ -916,6 +900,21 @@
     "Injury list: Igor Shesterkin (NYR) IR to LTIR",
     "Injury list: Joe Veleno (NYR) IR to LTIR",
     "Injury list: 3 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-22.4",
+   "date": "2026-12-22",
+   "n": 4,
+   "utc": "2026-12-22T16:46:29Z",
+   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (Likely) -> Connor Hellebuyck (Confirmed), reported by Kristy Flannery; DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Likely), reported by Bruce LeVine; LAK goalie: Anton Forsberg (no report) -> Anton Forsberg (Likely), reported by Zach Do...",
+   "changes": [
+    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
+    "MTL goalie: Jakub Dobes (projected) to Jacob Fowler (confirmed)",
+    "Injury list: added Ukko-Pekka Luukkonen (BUF, OUT)",
+    "Injury list: added Samuel Girard (PIT, OUT)",
+    "Injury list: Evgeni Malkin (PIT) DTD to OUT",
+    "Lines changed: BUF"
    ]
   }
  ]
