@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.17",
-   "date": "2026-12-18",
-   "n": 17,
-   "utc": "2026-12-19T00:16:16Z",
-   "why": "Game-day watch: BUF goalie: Colten Ellis (Likely) -> Colten Ellis (Confirmed), reported by Mike Harrington",
-   "changes": [
-    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
-    "Injury list: removed John Gibson (DET)",
-    "Injury list: removed Michael Rasmussen (DET)",
-    "Injury list: Nate Danielson (DET) DTD to OUT",
-    "Lines changed: DET"
-   ]
-  },
-  {
    "id": "2026-12-18.18",
    "date": "2026-12-18",
    "n": 18,
@@ -916,6 +902,18 @@
     "LAK goalie: Anton Forsberg (projected) to Anton Forsberg (confirmed)",
     "Injury list: added Kevin Fiala (LAK, OUT)",
     "Lines changed: LAK"
+   ]
+  },
+  {
+   "id": "2026-12-22.9",
+   "date": "2026-12-22",
+   "n": 9,
+   "utc": "2026-12-22T18:31:24Z",
+   "why": "Game-day watch: ANA goalie: Ville Husso (no report) -> Ville Husso (Confirmed), reported by Derek Lee",
+   "changes": [
+    "ANA goalie: Ville Husso (projected) to Ville Husso (confirmed)",
+    "Injury list: removed Kyle Connor (WPG)",
+    "Injury list: Elias Salomonsson (WPG) DTD to OUT"
    ]
   }
  ]
