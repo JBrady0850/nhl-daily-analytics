@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.20",
-   "date": "2026-12-18",
-   "n": 20,
-   "utc": "2026-12-19T01:46:33Z",
-   "why": "Game-day watch: COL lineup changed on Daily Faceoff (Evan Rawal)",
-   "changes": [
-    "Lines changed: COL"
-   ]
-  },
-  {
    "id": "2026-12-19.1",
    "date": "2026-12-19",
    "n": 1,
@@ -923,6 +913,17 @@
     "Injury list: Igor Shesterkin (NYR) IR to LTIR",
     "Injury list: 5 more changes",
     "Lines changed: CBJ"
+   ]
+  },
+  {
+   "id": "2026-12-22.12",
+   "date": "2026-12-22",
+   "n": 12,
+   "utc": "2026-12-22T22:46:22Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "BOS @ NYI pick: NYI 50.1% to BOS 50.1%",
+    "Lines changed: TBL"
    ]
   }
  ]
