@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.18",
-   "date": "2026-12-18",
-   "n": 18,
-   "utc": "2026-12-19T00:55:36Z",
-   "why": "Game-day watch: MIN goalie: Filip Gustavsson (Likely) -> Filip Gustavsson (Confirmed), reported by Michael Russo",
-   "changes": [
-    "MIN goalie: Filip Gustavsson (projected) to Filip Gustavsson (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-18.19",
    "date": "2026-12-18",
    "n": 19,
@@ -914,6 +904,24 @@
     "ANA goalie: Ville Husso (projected) to Ville Husso (confirmed)",
     "Injury list: removed Kyle Connor (WPG)",
     "Injury list: Elias Salomonsson (WPG) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-22.10",
+   "date": "2026-12-22",
+   "n": 10,
+   "utc": "2026-12-22T20:01:40Z",
+   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Confirmed), reported by Sheng Peng",
+   "changes": [
+    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
+    "Injury list: added Tyrel Bauer (WPG, IR-NR)",
+    "Injury list: removed Ryan Poehling (ANA)",
+    "Injury list: removed Beck Malenstyn (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 8 more changes",
+    "Lines changed: BOS, CBJ, DAL, DET, MTL, PIT, STL"
    ]
   }
  ]
