@@ -31,12 +31,12 @@
   },
   {
    "matchup": "CGY @ DAL",
-   "home_win_prob": 0.5985,
+   "home_win_prob": 0.5987,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6694,
-    "away_prob": 0.3306,
+    "home_prob": 0.6698,
+    "away_prob": 0.3302,
     "books": 6
    },
    "model_home_win_prob": 0.5276,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "STL @ TBL",
-   "home_win_prob": 0.5837,
+   "home_win_prob": 0.584,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6683,
-    "away_prob": 0.3317,
+    "home_prob": 0.669,
+    "away_prob": 0.331,
     "books": 6
    },
    "model_home_win_prob": 0.499,
@@ -170,13 +170,41 @@
    }
   },
   {
-   "matchup": "VGK @ ANA",
-   "home_win_prob": 0.4727,
+   "matchup": "MTL @ CBJ",
+   "home_win_prob": 0.4669,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4835,
-    "away_prob": 0.5165,
+    "home_prob": 0.4066,
+    "away_prob": 0.5934,
+    "books": 6
+   },
+   "model_home_win_prob": 0.5273,
+   "home_pillars": {
+    "p1_form": 0.154,
+    "p2_absence": -4.138,
+    "p3_motivation": 0.0,
+    "p4_gvi": 1.941,
+    "p5_friction": 0.0,
+    "adj_raa": 47.958
+   },
+   "away_pillars": {
+    "p1_form": -1.817,
+    "p2_absence": -1.621,
+    "p3_motivation": 0.0,
+    "p4_gvi": -1.724,
+    "p5_friction": 0.0,
+    "adj_raa": 44.838
+   }
+  },
+  {
+   "matchup": "VGK @ ANA",
+   "home_win_prob": 0.4728,
+   "tier": "LOW",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.4837,
+    "away_prob": 0.5163,
     "books": 6
    },
    "model_home_win_prob": 0.4619,
@@ -198,41 +226,13 @@
    }
   },
   {
-   "matchup": "MTL @ CBJ",
-   "home_win_prob": 0.4765,
-   "tier": "LOW",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.4066,
-    "away_prob": 0.5934,
-    "books": 6
-   },
-   "model_home_win_prob": 0.5463,
-   "home_pillars": {
-    "p1_form": 0.154,
-    "p2_absence": -1.214,
-    "p3_motivation": 0.0,
-    "p4_gvi": 1.941,
-    "p5_friction": 0.0,
-    "adj_raa": 50.881
-   },
-   "away_pillars": {
-    "p1_form": -1.817,
-    "p2_absence": -1.621,
-    "p3_motivation": 0.0,
-    "p4_gvi": -1.724,
-    "p5_friction": 0.0,
-    "adj_raa": 44.838
-   }
-  },
-  {
    "matchup": "SJS @ SEA",
-   "home_win_prob": 0.4809,
+   "home_win_prob": 0.4806,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4701,
-    "away_prob": 0.5299,
+    "home_prob": 0.4694,
+    "away_prob": 0.5306,
     "books": 6
    },
    "model_home_win_prob": 0.4917,

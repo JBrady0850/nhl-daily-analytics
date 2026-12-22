@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.19",
-   "date": "2026-12-18",
-   "n": 19,
-   "utc": "2026-12-19T01:43:59Z",
-   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Confirmed), reported by @Canes",
-   "changes": [
-    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: removed Max Domi (TOR)",
-    "Injury list: removed Thatcher Demko (VAN)",
-    "Injury list: removed Nick Bjugstad (WPG)",
-    "Injury list: 2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-18.20",
    "date": "2026-12-18",
    "n": 20,
@@ -922,6 +905,24 @@
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 8 more changes",
     "Lines changed: BOS, CBJ, DAL, DET, MTL, PIT, STL"
+   ]
+  },
+  {
+   "id": "2026-12-22.11",
+   "date": "2026-12-22",
+   "n": 11,
+   "utc": "2026-12-22T21:31:27Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Jet Greaves (Confirmed), reported by Mark Scheig",
+   "changes": [
+    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
+    "Injury list: added Adam Fantilli (CBJ, DTD)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: Igor Shesterkin (NYR) IR to LTIR",
+    "Injury list: 5 more changes",
+    "Lines changed: CBJ"
    ]
   }
  ]
