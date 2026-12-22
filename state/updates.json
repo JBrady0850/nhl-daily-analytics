@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.11",
-   "date": "2026-12-18",
-   "n": 11,
-   "utc": "2026-12-18T20:01:21Z",
-   "why": "Game-day watch: VGK goalie: Carter Hart (no report) -> Carter Hart (Likely), reported by Sin Bin Vegas; ANA goalie: Ville Husso (no report) -> Ville Husso (Likely), reported by Heather Rule",
-   "changes": [
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: added Max Domi (TOR, LTIR)",
-    "Injury list: added Thatcher Demko (VAN, IR)",
-    "Injury list: added Nick Bjugstad (WPG, LTIR)",
-    "Injury list: 3 more changes",
-    "Lines changed: ANA, COL, SEA"
-   ]
-  },
-  {
    "id": "2026-12-18.12",
    "date": "2026-12-18",
    "n": 12,
@@ -915,6 +898,24 @@
     "Injury list: removed Andrei Vasilevskiy (TBL)",
     "Injury list: Ilya Sorokin (NYI) DTD to OUT",
     "Lines changed: CBJ, FLA, NJD, VAN"
+   ]
+  },
+  {
+   "id": "2026-12-22.3",
+   "date": "2026-12-22",
+   "n": 3,
+   "utc": "2026-12-22T16:31:25Z",
+   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (Likely) -> Andrei Vasilevskiy (Confirmed), reported by Diandra Loux; PIT goalie: Sergei Murashov (Likely) -> Sergei Murashov (Confirmed), reported by Dan Potash",
+   "changes": [
+    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
+    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: Igor Shesterkin (NYR) IR to LTIR",
+    "Injury list: Joe Veleno (NYR) IR to LTIR",
+    "Injury list: 3 more changes"
    ]
   }
  ]
