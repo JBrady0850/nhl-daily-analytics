@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.14",
-   "date": "2026-12-18",
-   "n": 14,
-   "utc": "2026-12-18T22:46:31Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-12-18.15",
    "date": "2026-12-18",
    "n": 15,
@@ -914,6 +904,16 @@
     "Injury list: Chris Kreider (MTL) LTIR to IR",
     "Injury list: Igor Shesterkin (NYR) LTIR to IR",
     "Injury list: 4 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-22.6",
+   "date": "2026-12-22",
+   "n": 6,
+   "utc": "2026-12-22T17:31:39Z",
+   "why": "Game-day watch: DAL goalie: Jake Oettinger (Likely) -> Jake Oettinger (Confirmed), reported by Brien Rea",
+   "changes": [
+    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)"
    ]
   }
  ]
