@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-18.13",
-   "date": "2026-12-18",
-   "n": 13,
-   "utc": "2026-12-18T22:43:38Z",
-   "why": "Game-day watch: PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Seth Rorabaugh; PIT lineup changed on Daily Faceoff (Projected)",
-   "changes": [
-    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)",
-    "Injury list: added Tony DeAngelo (NYI, DTD)",
-    "Injury list: added Gabriel Perreault (NYR, IR)",
-    "Injury list: added Victor Olofsson (VGK, DTD)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: 5 more changes",
-    "Lines changed: PIT"
-   ]
-  },
-  {
    "id": "2026-12-18.14",
    "date": "2026-12-18",
    "n": 14,
@@ -915,6 +897,23 @@
     "Injury list: added Samuel Girard (PIT, OUT)",
     "Injury list: Evgeni Malkin (PIT) DTD to OUT",
     "Lines changed: BUF"
+   ]
+  },
+  {
+   "id": "2026-12-22.5",
+   "date": "2026-12-22",
+   "n": 5,
+   "utc": "2026-12-22T17:01:45Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Confirmed), reported by Alex Daugherty",
+   "changes": [
+    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Thatcher Demko (VAN)",
+    "Injury list: Chris Kreider (MTL) LTIR to IR",
+    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
+    "Injury list: 4 more changes"
    ]
   }
  ]
