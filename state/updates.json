@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.3",
-   "date": "2026-12-19",
-   "n": 3,
-   "utc": "2026-12-19T15:46:21Z",
-   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by George Richards; CBJ goalie: Cam Talbot (no report) -> Jet Greaves (Likely), reported by Mark Scheig",
-   "changes": [
-    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
-    "CBJ goalie: Cam Talbot (projected) to Jet Greaves (projected)",
-    "LAK @ CBJ pick: LAK 52.3% to CBJ 50.1%",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: 6 more changes",
-    "Lines changed: FLA"
-   ]
-  },
-  {
    "id": "2026-12-19.4",
    "date": "2026-12-19",
    "n": 4,
@@ -922,6 +902,22 @@
     "Injury list: Joe Veleno (NYR) LTIR to IR",
     "Injury list: 3 more changes",
     "Lines changed: CBJ, NYR, TBL, TOR"
+   ]
+  },
+  {
+   "id": "2026-12-22.15",
+   "date": "2026-12-22",
+   "n": 15,
+   "utc": "2026-12-23T00:45:45Z",
+   "why": "Game-day watch: WPG goalie: Stuart Skinner (Likely) -> Stuart Skinner (Confirmed), reported by Ken Wiebe; WPG lineup changed on Daily Faceoff (Ken Wiebe)",
+   "changes": [
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Adam Fantilli (CBJ)",
+    "Injury list: 5 more changes"
    ]
   }
  ]
