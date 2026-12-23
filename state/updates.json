@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.4",
-   "date": "2026-12-19",
-   "n": 4,
-   "utc": "2026-12-19T16:01:22Z",
-   "why": "Game-day watch: BOS lineup changed on Daily Faceoff (Jack Studley)",
-   "changes": [
-    "Lines changed: BOS, CBJ, COL, TOR"
-   ]
-  },
-  {
    "id": "2026-12-19.5",
    "date": "2026-12-19",
    "n": 5,
@@ -918,6 +908,22 @@
     "Injury list: removed Mathieu Olivier (CBJ)",
     "Injury list: removed Adam Fantilli (CBJ)",
     "Injury list: 5 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-22.16",
+   "date": "2026-12-22",
+   "n": 16,
+   "utc": "2026-12-23T02:31:20Z",
+   "why": "Game-day watch: SEA goalie: Philipp Grubauer (Likely) -> Philipp Grubauer (Confirmed), reported by @CirclingSports",
+   "changes": [
+    "SEA goalie: Philipp Grubauer (projected) to Philipp Grubauer (confirmed)",
+    "VGK goalie: Carter Hart (projected) to Carter Hart (confirmed)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Dmitri Voronkov (CBJ, DTD)",
+    "Injury list: added Adam Fantilli (CBJ, DTD)",
+    "Injury list: added Rasmus Andersson (VGK, DTD)",
+    "Lines changed: VGK"
    ]
   }
  ]
