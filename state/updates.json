@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.5",
-   "date": "2026-12-19",
-   "n": 5,
-   "utc": "2026-12-19T16:16:22Z",
-   "why": "Game-day watch: WSH goalie: Logan Thompson (no report) -> Logan Thompson (Likely), reported by Sammi Silber",
-   "changes": [
-    "Lines changed: BUF, COL, MTL"
-   ]
-  },
-  {
    "id": "2026-12-19.6",
    "date": "2026-12-19",
    "n": 6,
@@ -924,6 +914,27 @@
     "Injury list: added Adam Fantilli (CBJ, DTD)",
     "Injury list: added Rasmus Andersson (VGK, DTD)",
     "Lines changed: VGK"
+   ]
+  },
+  {
+   "id": "2026-12-23.1",
+   "date": "2026-12-23",
+   "n": 1,
+   "utc": "2026-12-23T15:00:54Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Wed, Dec 23: 0 games",
+    "New Game Score (latest finished game): ANA, BOS, BUF, CBJ, CGY, DAL, DET, LAK, MIN, MTL, NJD, NSH, NYI, NYR, PIT, SEA, SJS, STL, TBL, TOR, VGK, WPG",
+    "Season record: 11 more games settled (600 in all)",
+    "Model learning cycle 55 run",
+    "Injury list: added Jason Robertson (DAL, DTD)",
+    "Injury list: added Ryker Evans (SEA, DTD)",
+    "Injury list: added Michael Misa (SJS, DTD)",
+    "Injury list: added Ivar Stenberg (SJS, DTD)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: Troy Terry (ANA) OUT to DTD",
+    "Injury list: 12 more changes",
+    "Lines changed: SJS"
    ]
   }
  ]
