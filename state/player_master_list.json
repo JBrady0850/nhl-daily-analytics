@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-23",
-"count": 799,
+"count": 797,
 "players": [
 {
 "team": "ANA",
@@ -2602,14 +2602,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 55
-},
-{
-"team": "MIN",
-"name": "Charlie Stramel",
-"player_id": "8484231",
-"position": "C",
-"role": "skater",
-"jersey": 15
 },
 {
 "team": "MIN",
@@ -6194,14 +6186,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 27
-},
-{
-"team": "WPG",
-"name": "Lucas Wahlin",
-"player_id": "8486141",
-"position": "R",
-"role": "skater",
-"jersey": null
 },
 {
 "team": "WSH",
