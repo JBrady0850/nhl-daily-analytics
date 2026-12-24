@@ -1655,3 +1655,84 @@ def test_jersey_numbers_reach_the_lines_the_game_score_and_the_missing_players()
     assert '"num": r.get("sweaterNumber")' in src and src.count('"num": info.get("num")') == 2
     core = open(os.path.join(ROOT, "nhlda", "core.py"), encoding="utf-8").read()
     assert '"role", "jersey")' in core
+
+
+# 1.23.1: from 2026-12-17 the NHL's statistics service refused the team game log
+class _FormFeed:
+    """A stand-in Fetcher: the statistics service's answer, and one score page per day."""
+
+    def __init__(self, pages, stats=None, down=()):
+        self.pages, self.stats_answer, self.down, self.score_days = pages, stats, down, []
+
+    async def get(self, url, params=None, **kw):
+        if "team/summary" in url:
+            return self.stats_answer
+        day = url.rsplit("/", 1)[1]
+        self.score_days.append(day)
+        return None if day in self.down else {"games": self.pages.get(day, [])}
+
+
+def _score_game(gid, day, away, home, away_goals, home_goals, away_shots, home_shots, end="REG", **kw):
+    ids = {"FLA": 13, "TBL": 14}
+    return dict({"id": gid, "gameDate": day, "gameType": 2, "gameState": "OFF", "gameOutcome": {"lastPeriodType": end},
+                 "awayTeam": {"id": ids[away], "abbrev": away, "score": away_goals, "sog": away_shots},
+                 "homeTeam": {"id": ids[home], "abbrev": home, "score": home_goals, "sog": home_shots}}, **kw)
+
+
+def _form_log(feed, **kw):
+    import asyncio
+    from nhlda.data import TeamGameLog
+    kw = dict({"exclude_from": "2026-10-05"}, **kw)
+    return asyncio.run(TeamGameLog("2026-10-01", "2026-10-05", **kw).load(feed))
+
+
+def test_team_form_comes_from_the_score_pages_when_the_stats_service_refuses():
+    pages = {
+        "2026-10-01": [_score_game(1, "2026-10-01", "FLA", "TBL", 4, 1, 30, 20)],
+        "2026-10-02": [_score_game(2, "2026-10-02", "TBL", "FLA", 3, 2, 25, 25, "OT"),
+                       _score_game(3, "2026-10-02", "TBL", "FLA", 9, 0, 9, 9, gameType=1),            # preseason
+                       _score_game(4, "2026-10-02", "TBL", "FLA", 9, 0, 9, 9, gameState="LIVE")],     # not over
+        "2026-10-03": [_score_game(5, "2026-10-03", "FLA", "TBL", 3, 2, 30, 30, "SO"),
+                       _score_game(6, "2026-10-04", "FLA", "TBL", 9, 0, 9, 9)],                       # another day's game
+        "2026-10-05": [_score_game(7, "2026-10-05", "FLA", "TBL", 9, 0, 9, 9)],                       # the slate itself
+    }
+    feed = _FormFeed(pages)
+    gl = _form_log(feed)
+    assert gl.source == "score_pages" and gl.team_games == 6 and gl.missing_days == []
+    assert "2026-10-05" not in feed.score_days                               # the slate's own results never leak in
+    fla, tbl = gl.by_team["FLA"], gl.by_team["TBL"]
+    assert [(g["gf"], g["ga"], g["win"], g["pts"], g["home_road"]) for g in fla] == [
+        (4, 1, 1, 2, "R"), (2, 3, 0, 1, "H"), (2, 2, 1, 2, "R")]             # a shootout goal is not a goal
+    assert [(g["win"], g["pts"]) for g in tbl] == [(0, 0), (1, 2), (0, 1)]
+    w = gl.window("FLA", 5)
+    assert w["record"] == "2-1" and w["shot_share"] == pytest.approx(85 / 160)
+    assert gl.rest_days("FLA", "2026-10-05") == 2 and gl.venue_shot_share("FLA", "R")[1] == 2
+
+
+def test_a_working_stats_service_is_still_used_and_no_score_page_is_read():
+    row = {"gameId": 1, "gameDate": "2026-10-01", "shotsForPerGame": 30, "shotsAgainstPerGame": 20,
+           "goalsFor": 3, "goalsAgainst": 1, "wins": 1, "points": 2}
+    feed = _FormFeed({}, stats={"total": 2, "data": [
+        dict(row, teamId=13, opponentTeamAbbrev="TBL", homeRoad="R"),
+        dict(row, teamId=14, opponentTeamAbbrev="FLA", homeRoad="H")]})
+    gl = _form_log(feed)
+    assert gl.source == "stats_api" and gl.team_games == 2 and feed.score_days == []
+
+
+def test_missing_team_form_is_named_in_the_data_note():
+    from nhlda.build import team_form_note
+    pages = {"2026-10-01": [_score_game(1, "2026-10-01", "FLA", "TBL", 4, 1, 30, 20)]}
+    full = _form_log(_FormFeed(pages))
+    gap = _form_log(_FormFeed(pages, down=("2026-10-02",)))
+    empty = _form_log(_FormFeed({}))
+    assert gap.missing_days == ["2026-10-02"] and gap.team_games == 2        # the other days are kept
+    assert team_form_note(full, "2026-09-29", "2026-12-26") is None
+    assert "1 game day could not" in team_form_note(gap, "2026-09-29", "2026-12-26")
+    assert "last season's team form" in team_form_note(empty, "2026-09-29", "2026-12-26")
+    assert team_form_note(empty, "2026-09-29", "2026-10-01") is None         # opening days: no games yet
+    playoffs = _form_log(_FormFeed({}), game_type=3)
+    assert team_form_note(playoffs, "2026-09-29", "2027-04-18") is None      # the first playoff day
+    for note in (team_form_note(gap, "2026-09-29", "2026-12-26"), team_form_note(empty, "2026-09-29", "2026-12-26")):
+        check_public({"problems": [note]})
+    src = open(os.path.join(ROOT, "nhlda", "build.py"), encoding="utf-8").read()
+    assert "problems.append(form_note)" in src and '"team_form": {"source": gl.source' in src

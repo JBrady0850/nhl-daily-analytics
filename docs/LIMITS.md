@@ -111,6 +111,10 @@ What the app can and cannot do. Read this before you rely on a number.
 - All sources are free public pages and feeds. Any of them can change its layout or
   stop answering without notice. The build writes a plain note in `problems` (and the
   app shows it) when something fails or falls back.
+- Team form comes from the NHL's statistics service. When that refuses, the build reads
+  the same results from the NHL's daily score pages. From December 17 to 22, 2026 it
+  refused and there was no such backup yet, so the picks for those days used last
+  season's team form and showed 0-0 recent records. They stay in the results as published.
 - If a source asks this project to stop reading it, the project will stop. The
   `--no-dfo` switch already runs the whole build without Daily Faceoff.
 

@@ -160,6 +160,23 @@ async def team_names(f):
     return standings_from(d)
 
 
+def team_form_note(gl, season_open, target_date):
+    """1.23.1: a plain note when this season's team form is missing or has gaps,
+    else None. In the first two weeks of a season, and as the playoffs open, an
+    empty game log is normal."""
+    young = (dt.date.fromisoformat(target_date) - dt.date.fromisoformat(season_open)).days < 14
+    if not gl.team_games:
+        if young or gl.game_type == GAME_TYPE_PLAYOFFS and not gl.missing_days:
+            return None
+        return ("This season's team results could not be read this run, so the picks lean on last season's "
+                "team form and are less reliable than usual.")
+    if gl.missing_days:
+        n = len(gl.missing_days)
+        return (f"Results from {n} game day{'' if n == 1 else 's'} could not be read in full this run, so some "
+                "teams' recent form is incomplete.")
+    return None
+
+
 async def build(target_date, state_dir, out_dir, teams=None, use_dfo=True):
     os.makedirs(os.path.join(state_dir, "slates"), exist_ok=True)
     os.makedirs(out_dir, exist_ok=True)
@@ -210,6 +227,9 @@ async def build(target_date, state_dir, out_dir, teams=None, use_dfo=True):
                 TeamGameLog(season_open, target_date, slate.game_type, exclude_from=target_date).load(f),
                 MoneyPuckLoader(int(season[:4]), slate.game_type, situation="all").load(f),
                 StandingsResolver().resolve(f))
+            form_note = team_form_note(gl, season_open, target_date)
+            if form_note:
+                problems.append(form_note)
             series = PlayoffSeriesResolver(season)
             if slate.game_type == GAME_TYPE_PLAYOFFS:
                 await series.resolve(f)
@@ -258,6 +278,7 @@ async def build(target_date, state_dir, out_dir, teams=None, use_dfo=True):
             except Exception:  # noqa: BLE001
                 market = {}
             intel_status = {
+                "team_form": {"source": gl.source, "team_games": gl.team_games, "missing_days": gl.missing_days},
                 "starting_goalies": {"loaded": bool(dfo and dfo.loaded),
                                      "teams": len(dfo.by_team) if dfo else 0,
                                      "confirmed": sum(1 for v in dfo.by_team.values() if v.get("confirmed")) if dfo else 0,

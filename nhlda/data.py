@@ -168,7 +168,7 @@ class SlateDetector:
 
 
 # =============================================================================
-# TEAM GAME LOG  (NHL Stats API, one row per team-game)
+# TEAM GAME LOG  (NHL Stats API, else the daily score pages; one row per team-game)
 # Supplies the true L5 window that V32 never had: it assigned l5_xgf and
 # season_xgf from the same single season-summary value.
 # =============================================================================
@@ -183,9 +183,56 @@ class TeamGameLog:
         self.game_type = game_type
         self.by_team = defaultdict(list)
         self.abbrev_by_id = {}
+        # what the log was built from, the days that could not be read, and its size
+        self.source, self.missing_days, self.team_games = "none", [], 0
+
+    async def _rows_from_scores(self, f: Fetcher):
+        """1.23.1: the same rows, built from the NHL's daily score pages. From
+        2026-12-17 the Stats API refused team/summary (HTTP 400), so every team
+        read as having played no games and its form fell back to last season.
+        The score pages carry no power-play or penalty-kill rate; nothing in
+        the model reads those two."""
+        day, last = dt.date.fromisoformat(self.season_start), dt.date.fromisoformat(self.through)
+        if self.exclude_from:
+            last = min(last, dt.date.fromisoformat(self.exclude_from) - dt.timedelta(days=1))
+        days = []
+        while day <= last:
+            days.append(day.isoformat())
+            day += dt.timedelta(days=1)
+        docs = await asyncio.gather(*[f.get(f"{NHL_BASE}score/{x}") for x in days])
+        rows, self.missing_days = [], []
+        for x, doc in zip(days, docs):
+            if doc is None:
+                self.missing_days.append(x)
+                continue
+            for g in doc.get("games") or []:
+                if (g.get("gameDate") != x or g.get("gameType") != self.game_type
+                        or g.get("gameState") not in ("OFF", "FINAL")):
+                    continue
+                away, home = g.get("awayTeam") or {}, g.get("homeTeam") or {}
+                if any(t.get(k) is None for t in (away, home) for k in ("id", "abbrev", "score", "sog")):
+                    if x not in self.missing_days:
+                        self.missing_days.append(x)
+                    continue
+                end = (g.get("gameOutcome") or {}).get("lastPeriodType")
+                # a shootout winner's score includes one goal that the Stats API
+                # leaves out of goalsFor and goalsAgainst
+                so = int(end == "SO")
+                for me, opp, venue in ((away, home, "R"), (home, away, "H")):
+                    win = me["score"] > opp["score"]
+                    rows.append({"gameId": g["id"], "gameDate": x, "teamId": me["id"],
+                                 "opponentTeamAbbrev": opp["abbrev"].upper(), "homeRoad": venue,
+                                 "shotsForPerGame": me["sog"], "shotsAgainstPerGame": opp["sog"],
+                                 "goalsFor": me["score"] - (so if win else 0),
+                                 "goalsAgainst": opp["score"] - (0 if win else so),
+                                 "wins": int(win), "points": 2 if win else int(end in ("OT", "SO"))})
+        if self.missing_days:
+            log.warning("team game log: %d score days incomplete: %s", len(self.missing_days),
+                        ", ".join(self.missing_days[:5]))
+        return rows
 
     async def load(self, f: Fetcher):
-        rows, offset = [], 0
+        rows, offset, complete = [], 0, True
         while True:
             params = {
                 "isAggregate": "false", "isGame": "true",
@@ -197,12 +244,17 @@ class TeamGameLog:
             }
             d = await f.get(STATS_BASE + "team/summary", params=params)
             if not d:
+                complete = False
                 break
             batch = d.get("data", [])
             rows.extend(batch)
             offset += len(batch)
             if not batch or offset >= d.get("total", 0):
                 break
+        self.source = "stats_api"
+        if not complete:
+            rows = await self._rows_from_scores(f)
+            self.source = "score_pages"
 
         by_game = defaultdict(list)
         for r in rows:
@@ -229,7 +281,8 @@ class TeamGameLog:
             })
         for ab in self.by_team:
             self.by_team[ab].sort(key=lambda x: (x["date"], x["game_id"]))
-        log.info("team game log: %d teams, %d team-games", len(self.by_team), len(rows))
+        self.team_games = sum(len(v) for v in self.by_team.values())
+        log.info("team game log (%s): %d teams, %d team-games", self.source, len(self.by_team), self.team_games)
         return self
 
     def window(self, abbrev, n=5):
