@@ -114,7 +114,8 @@ What the app can and cannot do. Read this before you rely on a number.
 - Team form comes from the NHL's statistics service. When that refuses, the build reads
   the same results from the NHL's daily score pages. From December 17 to 22, 2026 it
   refused and there was no such backup yet, so the picks for those days used last
-  season's team form and showed 0-0 recent records. They stay in the results as published.
+  season's team form and showed 0-0 recent records. They stay in the results as published,
+  and the model's learning leaves them out.
 - If a source asks this project to stop reading it, the project will stop. The
   `--no-dfo` switch already runs the whole build without Daily Faceoff.
 

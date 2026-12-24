@@ -797,6 +797,16 @@ async def settle_results(f: Fetcher, state_dir, target_date):
 # errors of log loss.
 # =============================================================================
 LEARNING_NAME = "learning.json"
+# 1.23.2 (John, 2026-12-24): games the learning never counts. The picks for these dates
+# were made without this season's team form (the NHL's statistics service refused the
+# request), so their pillar values would teach the model from bad data. They stay in
+# the results and the calibration as published. state/learning.json was put back to
+# its last cycle before them (cycle 51, 550 games).
+LEARN_LEFT_OUT = ("2026-12-17", "2026-12-22")     # first and last date, both included
+
+
+def _left_out(row):
+    return LEARN_LEFT_OUT[0] <= (row.get("date") or "") <= LEARN_LEFT_OUT[1]
 
 
 def _learning_path(state_dir):
@@ -806,7 +816,7 @@ def _learning_path(state_dir):
 def _learning_rows(state_dir):
     rows, skipped = [], 0
     for r in read_ledger(state_dir):
-        if r.get("date", "") < SEASON_OPENS or not r.get("actual") or " @ " not in r.get("matchup", ""):
+        if r.get("date", "") < SEASON_OPENS or not r.get("actual") or " @ " not in r.get("matchup", "") or _left_out(r):
             skipped += 1
             continue
         try:
@@ -891,6 +901,9 @@ def run_learning(state_dir):
             "forward_max": R.LEARN_FORWARD_MAX,      # games the forward record keeps (public 1.13.1)
             "last": ({k: last.get(k) for k in ("cycle", "utc", "games", "accepted", "reason")}
                      if last else None),
+            # games of the season left out of the learning, and their dates (1.23.2)
+            "left_out": {"games": sum(1 for r in read_ledger(state_dir) if r.get("actual") and _left_out(r)),
+                         "from": LEARN_LEFT_OUT[0], "to": LEARN_LEFT_OUT[1]},
             "ran_now": ran}
 
 

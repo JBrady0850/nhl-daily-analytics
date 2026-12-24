@@ -1845,10 +1845,15 @@ def main():
                             ("passed", {"games": 260, "mean_gain": 0.004, "t": -2.4, "passed": True})):
             var = json.loads(json.dumps(alt))
             var["model"]["learning"]["forward"] = fw
+            if st_name == "behind":            # 1.23.2: games the learning leaves out are named
+                var["model"]["learning"]["left_out"] = {"games": 50, "from": "2026-12-17", "to": "2026-12-22"}
             with open(os.path.join(noted, "data", "latest.js"), "w", encoding="utf-8") as fh:
                 fh.write("window.NDA_DATA=" + json.dumps(var) + ";\n")
             reload(pg)
             fails.extend(f"model {st_name}: {m}" for m in check_model_why(pg, var["model"]["learning"], st_name))
+            named = "not counting 50 from Dec 17 to Dec 22" in pg.inner_text("main")
+            if named != (st_name == "behind"):
+                fails.append(f"model {st_name}: games left out of the learning {'named' if named else 'not named'}")
         with open(os.path.join(noted, "data", "latest.js"), "w", encoding="utf-8") as fh:
             fh.write("window.NDA_DATA=" + json.dumps(alt) + ";\n")
         reload(pg)

@@ -4,7 +4,7 @@
    stats window) stay in this browser (localStorage). */
 (function () {
   "use strict";
-  const APP_VERSION = "1.23.1";
+  const APP_VERSION = "1.23.2";
   const REPO = "https://github.com/JBrady0850/nhl-daily-analytics";
   const PUBLIC_URL = "https://jbrady0850.github.io/nhl-daily-analytics/";
   const KEY = "nda:v1";
@@ -1129,14 +1129,16 @@
     const set = row("Home ice (rating points)", cur.h, cand.h, base.h, 3) + row("Slope K", cur.k, cand.k, base.k, 5)
       + names.map((n, i) => row(n + " weight", (cur.w || [])[i], (cand.w || [])[i], (base.w || [])[i], 3)).join("")
       + (L.scores ? scoreRow("Log loss, this season (lower is better)", x => num(x.log_loss, 4)) + scoreRow("Picks right, this season", x => pct(x.accuracy)) : "");
-    const candNote = M.candidate ? `<p class="small muted cand-note">Candidate: proposed at cycle ${esc((L.last || {}).cycle || L.cycles || "-")}, after ${esc(L.candidate_from ?? "-")} settled games, from every settled game this season, stepped from the settings in use by no more than each cycle allows. Marked values differ from the settings in use. It is refit at every cycle, so the unseen-games record above counts each game with the candidate in place when that game settled. The two score rows are on this season's games, which the candidate was fit on, so they favor it; the unseen-games test is the one that decides.</p>`
+    const candNote = M.candidate ? `<p class="small muted cand-note">Candidate: proposed at cycle ${esc((L.last || {}).cycle || L.cycles || "-")}, after ${esc(L.candidate_from ?? "-")} settled games, from the settled games counted above, stepped from the settings in use by no more than each cycle allows. Marked values differ from the settings in use. It is refit at every cycle, so the unseen-games record above counts each game with the candidate in place when that game settled. The two score rows are on this season's games, which the candidate was fit on, so they favor it; the unseen-games test is the one that decides.</p>`
       : `<p class="small muted cand-note">No candidate yet: the first is proposed at the first learning cycle.</p>`;
+    const lo = L.left_out || {};
+    const left = lo.games ? ` (not counting ${esc(lo.games)} from ${esc(shortDay(lo.from))} to ${esc(shortDay(lo.to))}, picked without this season's team form)` : "";
     const fw = L.forward || {};
     const status = !fw.games ? "A candidate setting is proposed every 10 settled games and scored on the games that follow." :
       `Candidate under test: scored on ${esc(fw.games)} unseen games (${esc(L.min_forward)} required), ${(fw.mean_gain || 0) > 0 ? "ahead of" : "behind"} the settings in use by ${num(Math.abs(fw.mean_gain || 0), 5)} log loss per game, ${num(Math.abs(fw.t || 0), 1)} standard errors (${num(Math.abs(L.forward_t || 2), 1)} required to go into use).`;
     const cal = (M.calibration || []).map(b => `<tr>${td(`${Math.round(b.lo * 100)}-${Math.round(Math.min(b.hi, 1) * 100)}%`)}${td(b.games, "n")}${td(b.mean_prob != null ? pct(b.mean_prob) : "-", "n")}${td(b.hit_rate != null ? pct(b.hit_rate) : "-", "n")}<td><div class="bar"><i style="width:${b.hit_rate != null ? (b.hit_rate * 100).toFixed(0) : 0}%"></i></div></td></tr>`).join("");
     return `${head("model", "Model")}${stamp()}
-      <section class="card"><h2 style="margin-top:0">Learning</h2><p>${esc(L.games || 0)} settled games this season; next learning cycle at ${esc(L.next_at || "-")}. ${esc(L.cycles || 0)} cycles so far, ${esc(L.accepted_cycles || 0)} adopted.</p>${whyPanel(M, L) || `<p>${status}</p>`}
+      <section class="card"><h2 style="margin-top:0">Learning</h2><p>${esc(L.games || 0)} settled games this season${left}; next learning cycle at ${esc(L.next_at || "-")}. ${esc(L.cycles || 0)} cycles so far, ${esc(L.accepted_cycles || 0)} adopted.</p>${whyPanel(M, L) || `<p>${status}</p>`}
       ${L.last ? `<p class="small muted">Last cycle ${esc(L.last.cycle)}: ${esc(L.last.reason || "")}</p>` : ""}
       ${tbl(th("Setting") + th("In use", "n") + th("Candidate", "n") + th("Baseline", "n"), set)}${candNote}<p class="tiny muted">Baseline: the 2025-26 calibration on 1,312 games. A change is adopted only after it beats the settings in use on at least 40 games it was not fit on, by two standard errors of log loss.</p></section>
       ${blendPanel(M)}

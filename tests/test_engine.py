@@ -1736,3 +1736,19 @@ def test_missing_team_form_is_named_in_the_data_note():
         check_public({"problems": [note]})
     src = open(os.path.join(ROOT, "nhlda", "build.py"), encoding="utf-8").read()
     assert "problems.append(form_note)" in src and '"team_form": {"source": gl.source' in src
+
+
+# 1.23.2 (John, 2026-12-24): the games picked without this season's team form
+def test_learning_leaves_out_the_games_picked_without_team_form(tmp_path):
+    def row(day):
+        return {"date": day, "matchup": "AAA @ BBB", "projected": "BBB", "win_prob": 0.62, "tier": "HIGH",
+                "gate_cleared": 1, "actual": "BBB", "correct": 1, "brier": 0.14,
+                "dp1": 5, "dp2": 0, "dp3": 0, "dp4": 1, "dp5": 0}
+    d = _ledger(tmp_path, [row(x) for x in ("2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-26")])
+    rows, skipped = C._learning_rows(d)
+    assert len(rows) == 2 and skipped == 3                                   # the first and last date are both left out
+    out = C.run_learning(d)
+    assert out["games"] == 2 and out["left_out"] == {"games": 3, "from": "2026-12-17", "to": "2026-12-22"}
+    assert C.season_to_date(C.read_ledger(d))["games"] == 5                  # the published record still counts them
+    assert sum(b["games"] for b in C.calibration_bins(C.read_ledger(d))) == 5
+    assert '"left_out")}' in open(os.path.join(ROOT, "nhlda", "build.py"), encoding="utf-8").read()
