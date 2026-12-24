@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.7",
-   "date": "2026-12-19",
-   "n": 7,
-   "utc": "2026-12-19T16:46:01Z",
-   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Dennis Hildeby (no report)",
-   "changes": [
-    "TBL goalie: Andrei Vasilevskiy (projected) to Dennis Hildeby (projected)",
-    "TBL @ TOR: TBL win chance 56.3% to 53.8%",
-    "Injury list: added Andrei Vasilevskiy (TBL, DTD)",
-    "Injury list: removed Charlie McAvoy (BOS)"
-   ]
-  },
-  {
    "id": "2026-12-19.8",
    "date": "2026-12-19",
    "n": 8,
@@ -928,6 +915,17 @@
     "Injury list: removed Cade Webber (TOR)",
     "Injury list: Troy Terry (ANA) DTD to OUT",
     "Injury list: Spencer Knight (CHI) OUT to DTD"
+   ]
+  },
+  {
+   "id": "2026-12-24.1",
+   "date": "2026-12-24",
+   "n": 1,
+   "utc": "2026-12-24T15:01:08Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Thu, Dec 24: 0 games",
+    "Lines changed: BUF, LAK, NYR, STL"
    ]
   }
  ]
