@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.10",
-   "date": "2026-12-19",
-   "n": 10,
-   "utc": "2026-12-19T17:47:37Z",
-   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Devin Cooley (Confirmed), reported by George Richards; FLA lineup changed on Daily Faceoff (Jameson Coop); VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Jeff Paterson; MTL goalie: Jacob Fowler (no report)...",
-   "changes": [
-    "LAK @ CBJ pick: LAK 50.3% to CBJ 50.2%",
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: removed Brayden Pachal (CGY)",
-    "Injury list: removed Alec Regula (EDM)",
-    "Injury list: removed Kirill Kaprizov (MIN)",
-    "Injury list: Tyler Seguin (DAL) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-12-19.11",
    "date": "2026-12-19",
    "n": 11,
@@ -915,6 +900,22 @@
    "why": "Scheduled update (9:00 AM Central)",
    "changes": [
     "First update for Fri, Dec 25: 0 games"
+   ]
+  },
+  {
+   "id": "2026-12-25.2",
+   "date": "2026-12-25",
+   "n": 2,
+   "utc": "2026-12-25T22:45:50Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: 7 more changes"
    ]
   }
  ]

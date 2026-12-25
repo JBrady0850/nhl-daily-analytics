@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-25",
-"count": 797,
+"count": 799,
 "players": [
 {
 "team": "ANA",
@@ -6133,6 +6133,14 @@
 },
 {
 "team": "WPG",
+"name": "Tyrel Bauer",
+"player_id": "8482459",
+"position": "D",
+"role": "skater",
+"jersey": 77
+},
+{
+"team": "WPG",
 "name": "Domenic DiVincentiis",
 "player_id": "8483711",
 "position": "G",
@@ -6178,6 +6186,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 81
+},
+{
+"team": "WPG",
+"name": "Noah Gregor",
+"player_id": "8479393",
+"position": "L",
+"role": "skater",
+"jersey": 73
 },
 {
 "team": "WPG",
