@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.4",
-   "date": "2026-12-20",
-   "n": 4,
-   "utc": "2026-12-20T17:02:42Z",
-   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Justus Annunen (Confirmed), reported by Brooks Bratten; EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Janson Duench; NYR goalie: Dylan Garand (no report) -> Dylan Garand (Confirmed), reported by Andrew Crane; BOS g...",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-12-20.5",
    "date": "2026-12-20",
    "n": 5,
@@ -904,6 +894,16 @@
    "changes": [
     "Injury list: added Mathieu Olivier (CBJ, IR)",
     "Lines changed: CGY, CHI, NJD, TOR, VAN, WPG"
+   ]
+  },
+  {
+   "id": "2026-12-26.12",
+   "date": "2026-12-26",
+   "n": 12,
+   "utc": "2026-12-26T18:47:40Z",
+   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Likely), reported by Eduardo Encina",
+   "changes": [
+    "Injury list: removed Mathieu Olivier (CBJ)"
    ]
   }
  ]
