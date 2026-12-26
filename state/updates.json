@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.9",
-   "date": "2026-12-20",
-   "n": 9,
-   "utc": "2026-12-20T22:46:13Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "LAK goalie: Carter George (projected) to Carter George (confirmed)",
-    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: added Max Domi (TOR, LTIR)",
-    "Injury list: added Thatcher Demko (VAN, IR)",
-    "Injury list: 8 more changes",
-    "Lines changed: BUF, DAL, NJD, NYI, UTA"
-   ]
-  },
-  {
    "id": "2026-12-20.10",
    "date": "2026-12-20",
    "n": 10,
@@ -898,6 +879,25 @@
    "changes": [
     "Injury list: removed Ivar Stenberg (SJS)",
     "Injury list: Michael Misa (SJS) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-26.17",
+   "date": "2026-12-26",
+   "n": 17,
+   "utc": "2026-12-26T22:45:10Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (Likely) -> Jet Greaves (Confirmed), reported by Aaron Portzline; TBL goalie: Andrei Vasilevskiy (Likely) -> Andrei Vasilevskiy (Confirmed), reported by Gabby Shirley; TBL lineup changed on Daily Faceoff (Eduardo Encina); FLA lineup changed on Daily Faceoff...",
+   "changes": [
+    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
+    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
+    "DET goalie: Michal Postava (projected) to Michal Postava (confirmed)",
+    "Injury list: removed Spencer Knight (CHI)",
+    "Injury list: removed Matvei Michkov (PHI)",
+    "Injury list: Will Borgen (BOS) OUT to IR",
+    "Injury list: Dmitri Voronkov (CBJ) DTD to OUT",
+    "Injury list: Adam Fantilli (CBJ) DTD to OUT",
+    "Injury list: Logan O'Connor (COL) OUT to DTD",
+    "Lines changed: FLA"
    ]
   }
  ]
