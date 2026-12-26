@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-26",
-"count": 800,
+"count": 802,
 "players": [
 {
 "team": "ANA",
@@ -4117,6 +4117,14 @@
 },
 {
 "team": "PHI",
+"name": "Alex Bump",
+"player_id": "8483731",
+"position": "L",
+"role": "skater",
+"jersey": 20
+},
+{
+"team": "PHI",
 "name": "Michael Bunting",
 "player_id": "8478047",
 "position": "L",
@@ -5938,6 +5946,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 27
+},
+{
+"team": "VGK",
+"name": "Viliam Kmec",
+"player_id": "8485138",
+"position": "D",
+"role": "skater",
+"jersey": 74
 },
 {
 "team": "VGK",
