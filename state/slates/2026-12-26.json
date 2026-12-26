@@ -171,12 +171,12 @@
   },
   {
    "matchup": "TOR @ MTL",
-   "home_win_prob": 0.5671,
+   "home_win_prob": 0.5658,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6208,
-    "away_prob": 0.3792,
+    "home_prob": 0.6183,
+    "away_prob": 0.3817,
     "books": 6
    },
    "model_home_win_prob": 0.5133,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "NYI @ BOS",
-   "home_win_prob": 0.541,
+   "home_win_prob": 0.5404,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5463,
-    "away_prob": 0.4537,
+    "home_prob": 0.5452,
+    "away_prob": 0.4548,
     "books": 6
    },
    "model_home_win_prob": 0.5357,
@@ -231,8 +231,8 @@
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5098,
-    "away_prob": 0.4902,
+    "home_prob": 0.5099,
+    "away_prob": 0.4901,
     "books": 6
    },
    "model_home_win_prob": 0.561,
@@ -255,12 +255,12 @@
   },
   {
    "matchup": "DET @ NSH",
-   "home_win_prob": 0.5214,
+   "home_win_prob": 0.5206,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5588,
-    "away_prob": 0.4412,
+    "home_prob": 0.5571,
+    "away_prob": 0.4429,
     "books": 6
    },
    "model_home_win_prob": 0.4841,

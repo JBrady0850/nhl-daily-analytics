@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.14",
-   "date": "2026-12-19",
-   "n": 14,
-   "utc": "2026-12-19T20:16:20Z",
-   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart; UTA lineup changed on Daily Faceoff (Utah Mammoth); EDM lineup changed on Daily Faceoff (Bob Stauffer)",
-   "changes": [
-    "Final: BOS 2, NJD 5, the pick won",
-    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
-    "New Game Score (latest finished game): BOS, NJD",
-    "Injury list: added Logan Cooley (UTA, OUT)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: 10 more changes",
-    "Lines changed: EDM, UTA"
-   ]
-  },
-  {
    "id": "2026-12-19.15",
    "date": "2026-12-19",
    "n": 15,
@@ -917,6 +897,17 @@
     "BOS goalie: Jeremy Swayman (projected) to Michael DiPietro (projected)",
     "NYI @ BOS: BOS win chance 50.8% to 54.1%",
     "Lines changed: BOS, BUF"
+   ]
+  },
+  {
+   "id": "2026-12-26.4",
+   "date": "2026-12-26",
+   "n": 4,
+   "utc": "2026-12-26T16:16:06Z",
+   "why": "Game-day watch: MTL goalie: Jakub Dobes (no report) -> Jakub Dobes (Confirmed), reported by Eric Engels; BOS goalie: Michael DiPietro (no report) -> Michael DiPietro (Confirmed), reported by Russ Macias",
+   "changes": [
+    "MTL goalie: Jakub Dobes (projected) to Jakub Dobes (confirmed)",
+    "BOS goalie: Michael DiPietro (projected) to Michael DiPietro (confirmed)"
    ]
   }
  ]
