@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.15",
-   "date": "2026-12-19",
-   "n": 15,
-   "utc": "2026-12-19T22:46:24Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Final: CGY 1, FLA 4, the pick won",
-    "New Game Score (latest finished game): CGY, FLA",
-    "Injury list: removed Pavel Dorofeyev (NYR)",
-    "Injury list: Boone Jenner (WSH) OUT to IR",
-    "Lines changed: PIT"
-   ]
-  },
-  {
    "id": "2026-12-19.16",
    "date": "2026-12-19",
    "n": 16,
@@ -908,6 +894,23 @@
    "changes": [
     "MTL goalie: Jakub Dobes (projected) to Jakub Dobes (confirmed)",
     "BOS goalie: Michael DiPietro (projected) to Michael DiPietro (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-26.5",
+   "date": "2026-12-26",
+   "n": 5,
+   "utc": "2026-12-26T16:31:28Z",
+   "why": "Game-day watch: MIN goalie: Jesper Wallstedt (no report) -> Jesper Wallstedt (Confirmed), reported by Michael Russo",
+   "changes": [
+    "MIN goalie: Jesper Wallstedt (projected) to Jesper Wallstedt (confirmed)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Brandon Hagel (TBL)",
+    "Injury list: 6 more changes"
    ]
   }
  ]

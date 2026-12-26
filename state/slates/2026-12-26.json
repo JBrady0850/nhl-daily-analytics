@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "PIT @ CAR",
-   "home_win_prob": 0.7461,
+   "home_win_prob": 0.7462,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7482,
-    "away_prob": 0.2518,
+    "home_prob": 0.7484,
+    "away_prob": 0.2516,
     "books": 6
    },
    "model_home_win_prob": 0.744,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "CBJ @ WSH",
-   "home_win_prob": 0.6223,
+   "home_win_prob": 0.6227,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6336,
-    "away_prob": 0.3664,
+    "home_prob": 0.6344,
+    "away_prob": 0.3656,
     "books": 6
    },
    "model_home_win_prob": 0.6111,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "NJD @ BUF",
-   "home_win_prob": 0.4244,
+   "home_win_prob": 0.4254,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4382,
-    "away_prob": 0.5618,
+    "home_prob": 0.4403,
+    "away_prob": 0.5597,
     "books": 6
    },
    "model_home_win_prob": 0.4105,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "TOR @ MTL",
-   "home_win_prob": 0.5658,
+   "home_win_prob": 0.5564,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6183,
-    "away_prob": 0.3817,
+    "home_prob": 0.5994,
+    "away_prob": 0.4006,
     "books": 6
    },
    "model_home_win_prob": 0.5133,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "NYI @ BOS",
-   "home_win_prob": 0.5404,
-   "tier": "MODERATE",
+   "home_win_prob": 0.5396,
+   "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5452,
-    "away_prob": 0.4548,
+    "home_prob": 0.5436,
+    "away_prob": 0.4564,
     "books": 6
    },
    "model_home_win_prob": 0.5357,
@@ -227,12 +227,12 @@
   },
   {
    "matchup": "TBL @ FLA",
-   "home_win_prob": 0.5354,
+   "home_win_prob": 0.5356,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5099,
-    "away_prob": 0.4901,
+    "home_prob": 0.5103,
+    "away_prob": 0.4897,
     "books": 6
    },
    "model_home_win_prob": 0.561,
