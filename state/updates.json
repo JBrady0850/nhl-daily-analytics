@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.2",
-   "date": "2026-12-20",
-   "n": 2,
-   "utc": "2026-12-20T16:16:13Z",
-   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Aleksei Kolosov (Confirmed), reported by Gabriela Carroll",
-   "changes": [
-    "Final: OTT 5, CHI 2, the pick won",
-    "PHI goalie: Joseph Woll (projected) to Aleksei Kolosov (confirmed)",
-    "PHI @ BOS: PHI win chance 56.5% to 54.0%",
-    "New Game Score (latest finished game): CHI, OTT",
-    "Injury list: Jason Zucker (BUF) DTD to OUT",
-    "Lines changed: BUF"
-   ]
-  },
-  {
    "id": "2026-12-20.3",
    "date": "2026-12-20",
    "n": 3,
@@ -906,6 +891,22 @@
     "Injury list: removed Nikita Grebenkin (PHI)",
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 5 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-26.10",
+   "date": "2026-12-26",
+   "n": 10,
+   "utc": "2026-12-26T18:32:51Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Jet Greaves (Likely), reported by Craig Merz; VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Ryan Pike",
+   "changes": [
+    "Injury list: added Cody Glass (NJD, OUT)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 7 more changes"
    ]
   }
  ]
