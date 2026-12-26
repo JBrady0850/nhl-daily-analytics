@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.10",
-   "date": "2026-12-20",
-   "n": 10,
-   "utc": "2026-12-20T23:01:13Z",
-   "why": "Game-day watch: NYI goalie: Ilya Sorokin (no report) -> Ilya Sorokin (Confirmed), reported by Stefen Rosner",
-   "changes": [
-    "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
-    "Injury list: Bo Horvat (NYI) DTD to OUT",
-    "Injury list: Mitchell Chaffee (NYI) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-12-20.11",
    "date": "2026-12-20",
    "n": 11,
@@ -898,6 +886,23 @@
     "Injury list: Adam Fantilli (CBJ) DTD to OUT",
     "Injury list: Logan O'Connor (COL) OUT to DTD",
     "Lines changed: FLA"
+   ]
+  },
+  {
+   "id": "2026-12-26.18",
+   "date": "2026-12-26",
+   "n": 18,
+   "utc": "2026-12-26T23:31:27Z",
+   "why": "Game-day watch: CBJ lineup changed on Daily Faceoff (Last Game (2026-12-22))",
+   "changes": [
+    "Injury list: added Sandis Vilmanis (FLA, OUT)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 4 more changes",
+    "Lines changed: CBJ"
    ]
   }
  ]
