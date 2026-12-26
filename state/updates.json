@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.5",
-   "date": "2026-12-20",
-   "n": 5,
-   "utc": "2026-12-20T17:15:59Z",
-   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Justus Annunen (Confirmed), reported by Brooks Bratten; EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Janson Duench; NYR goalie: Dylan Garand (no report) -> Dylan Garand (Confirmed), reported by Andrew Crane; BOS g...",
-   "changes": [
-    "NSH goalie: Juuse Saros (projected) to Justus Annunen (confirmed)",
-    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
-    "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)",
-    "BOS goalie: Jeremy Swayman (projected) to Jeremy Swayman (confirmed)",
-    "DAL goalie: Casey DeSmith (projected) to Casey DeSmith (confirmed)",
-    "Injury list: added Alec Regula (EDM, IR)",
-    "Injury list: added Tony DeAngelo (NYI, DTD)",
-    "Injury list: Will Borgen (BOS) DTD to OUT",
-    "Lines changed: DAL"
-   ]
-  },
-  {
    "id": "2026-12-20.6",
    "date": "2026-12-20",
    "n": 6,
@@ -904,6 +886,22 @@
    "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Likely), reported by Eduardo Encina",
    "changes": [
     "Injury list: removed Mathieu Olivier (CBJ)"
+   ]
+  },
+  {
+   "id": "2026-12-26.13",
+   "date": "2026-12-26",
+   "n": 13,
+   "utc": "2026-12-26T18:49:12Z",
+   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Likely), reported by Eduardo Encina",
+   "changes": [
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 4 more changes"
    ]
   }
  ]
