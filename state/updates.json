@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.3",
-   "date": "2026-12-20",
-   "n": 3,
-   "utc": "2026-12-20T16:47:38Z",
-   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Justus Annunen (Confirmed), reported by Brooks Bratten; EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Janson Duench",
-   "changes": [
-    "DAL @ WPG: WPG win chance 50.5% to 52.7%",
-    "Injury list: added Owen Tippett (PHI, OUT)",
-    "Injury list: removed Alec Regula (EDM)",
-    "Injury list: removed Tony DeAngelo (NYI)",
-    "Injury list: Mikko Rantanen (DAL) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-12-20.4",
    "date": "2026-12-20",
    "n": 4,
@@ -907,6 +893,17 @@
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 7 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-26.11",
+   "date": "2026-12-26",
+   "n": 11,
+   "utc": "2026-12-26T18:43:08Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Jet Greaves (Likely), reported by Craig Merz; VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Ryan Pike",
+   "changes": [
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Lines changed: CGY, CHI, NJD, TOR, VAN, WPG"
    ]
   }
  ]
