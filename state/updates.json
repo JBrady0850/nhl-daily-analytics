@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.12",
-   "date": "2026-12-19",
-   "n": 12,
-   "utc": "2026-12-19T18:31:03Z",
-   "why": "Game-day watch: WPG goalie: Stuart Skinner (Likely) -> Stuart Skinner (Confirmed), reported by Jamie Thomas",
-   "changes": [
-    "WPG goalie: Stuart Skinner (projected) to Stuart Skinner (confirmed)",
-    "Injury list: Tyler Seguin (DAL) OUT to IR",
-    "Lines changed: NYR"
-   ]
-  },
-  {
    "id": "2026-12-19.13",
    "date": "2026-12-19",
    "n": 13,
@@ -912,6 +900,22 @@
     "Injury list: added Gabriel Vilardi (WPG, IR)",
     "Injury list: removed Tyrel Bauer (WPG)",
     "Injury list: Nico Daws (WPG) DTD to IR"
+   ]
+  },
+  {
+   "id": "2026-12-26.2",
+   "date": "2026-12-26",
+   "n": 2,
+   "utc": "2026-12-26T15:46:10Z",
+   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Likely), reported by Walt Ruff; WSH goalie: Logan Thompson (no report) -> Logan Thompson (Confirmed), reported by Sammi Silber; BUF goalie: Colten Ellis (no report) -> Colten Ellis (Likely), reported by Rachel Lenzi; FLA ...",
+   "changes": [
+    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
+    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
+    "BOS goalie: Michael DiPietro (projected) to Jeremy Swayman (projected)",
+    "NYI @ BOS: BOS win chance 54.0% to 50.8%",
+    "Injury list: added Jordan Kyrou (WSH, OUT)",
+    "Injury list: Samuel Girard (PIT) DTD to IR",
+    "Lines changed: BOS, TBL"
    ]
   }
  ]
