@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.11",
-   "date": "2026-12-20",
-   "n": 11,
-   "utc": "2026-12-20T23:46:16Z",
-   "why": "Game-day watch: NYR lineup changed on Daily Faceoff (Jonny Lazarus); NYI lineup changed on Daily Faceoff (Stefen Rosner)",
-   "changes": [
-    "Game Score rescored with newer inputs: BOS, CHI, OTT, PHI",
-    "Injury list: removed Sean Durzi (NYR)",
-    "Lines changed: NYI"
-   ]
-  },
-  {
    "id": "2026-12-20.12",
    "date": "2026-12-20",
    "n": 12,
@@ -903,6 +891,21 @@
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 4 more changes",
     "Lines changed: CBJ"
+   ]
+  },
+  {
+   "id": "2026-12-26.19",
+   "date": "2026-12-26",
+   "n": 19,
+   "utc": "2026-12-26T23:46:33Z",
+   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (Likely) -> Pyotr Kochetkov (Confirmed), reported by Josh Getzoff; BUF goalie: Colten Ellis (Likely) -> Colten Ellis (Confirmed), reported by Heather Engel; BOS lineup changed on Daily Faceoff (Russ Macias); NSH goalie: Juuse Saros (Likely) -> Juuse Sar...",
+   "changes": [
+    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
+    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
+    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
+    "Injury list: added Jeremy Swayman (BOS, OUT)",
+    "Injury list: Evgeni Malkin (PIT) DTD to OUT",
+    "Lines changed: BOS"
    ]
   }
  ]
