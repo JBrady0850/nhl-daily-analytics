@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.8",
-   "date": "2026-12-20",
-   "n": 8,
-   "utc": "2026-12-20T21:46:27Z",
-   "why": "Game-day watch: TBL goalie: Mads Sogaard (no report) -> Mads Sogaard (Confirmed), reported by Gabby Shirley; TBL lineup changed on Daily Faceoff (Gabby Shirley); DET goalie: Michal Postava (no report) -> Michal Postava (Confirmed), reported by Michael Whitaker; DET lineup changed on Daily Faceoff...",
-   "changes": [
-    "TBL goalie: Mads Sogaard (projected) to Mads Sogaard (confirmed)",
-    "DET goalie: Michal Postava (projected) to Michal Postava (confirmed)",
-    "WPG goalie: Nico Daws (projected) to Stuart Skinner (confirmed)",
-    "Injury list: added Ben Chiarot (DET, DTD)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: removed Max Domi (TOR)",
-    "Injury list: 6 more changes",
-    "Lines changed: DET, TBL, WPG"
-   ]
-  },
-  {
    "id": "2026-12-20.9",
    "date": "2026-12-20",
    "n": 9,
@@ -907,6 +887,17 @@
     "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
     "UTA @ LAK pick: LAK 50.0% to UTA 50.3%",
     "Injury list: removed Elias Salomonsson (WPG)"
+   ]
+  },
+  {
+   "id": "2026-12-26.16",
+   "date": "2026-12-26",
+   "n": 16,
+   "utc": "2026-12-26T20:01:14Z",
+   "why": "Game-day watch: VGK goalie: Adin Hill (no report) -> Adin Hill (Likely), reported by Max Miller",
+   "changes": [
+    "Injury list: removed Ivar Stenberg (SJS)",
+    "Injury list: Michael Misa (SJS) DTD to OUT"
    ]
   }
  ]

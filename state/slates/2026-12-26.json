@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "PIT @ CAR",
-   "home_win_prob": 0.7478,
+   "home_win_prob": 0.748,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.7516,
-    "away_prob": 0.2484,
+    "home_prob": 0.7521,
+    "away_prob": 0.2479,
     "books": 6
    },
    "model_home_win_prob": 0.744,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "CBJ @ WSH",
-   "home_win_prob": 0.6179,
+   "home_win_prob": 0.6164,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6351,
-    "away_prob": 0.3649,
+    "home_prob": 0.6322,
+    "away_prob": 0.3678,
     "books": 6
    },
    "model_home_win_prob": 0.6007,
@@ -143,12 +143,12 @@
   },
   {
    "matchup": "NJD @ BUF",
-   "home_win_prob": 0.4246,
+   "home_win_prob": 0.4244,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4305,
-    "away_prob": 0.5695,
+    "home_prob": 0.4301,
+    "away_prob": 0.5699,
     "books": 6
    },
    "model_home_win_prob": 0.4187,
@@ -199,12 +199,12 @@
   },
   {
    "matchup": "NYI @ BOS",
-   "home_win_prob": 0.5386,
-   "tier": "LOW",
+   "home_win_prob": 0.54,
+   "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5416,
-    "away_prob": 0.4584,
+    "home_prob": 0.5444,
+    "away_prob": 0.4556,
     "books": 6
    },
    "model_home_win_prob": 0.5357,
@@ -227,12 +227,12 @@
   },
   {
    "matchup": "TBL @ FLA",
-   "home_win_prob": 0.5308,
+   "home_win_prob": 0.5305,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5005,
-    "away_prob": 0.4995,
+    "home_prob": 0.5,
+    "away_prob": 0.5,
     "books": 6
    },
    "model_home_win_prob": 0.561,
@@ -255,12 +255,12 @@
   },
   {
    "matchup": "DET @ NSH",
-   "home_win_prob": 0.5203,
+   "home_win_prob": 0.5185,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5565,
-    "away_prob": 0.4435,
+    "home_prob": 0.5529,
+    "away_prob": 0.4471,
     "books": 6
    },
    "model_home_win_prob": 0.4841,
@@ -283,12 +283,12 @@
   },
   {
    "matchup": "UTA @ LAK",
-   "home_win_prob": 0.4969,
+   "home_win_prob": 0.4945,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4675,
-    "away_prob": 0.5325,
+    "home_prob": 0.4629,
+    "away_prob": 0.5371,
     "books": 5
    },
    "model_home_win_prob": 0.5262,
