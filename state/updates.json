@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.11",
-   "date": "2026-12-19",
-   "n": 11,
-   "utc": "2026-12-19T18:01:18Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Jeff Paterson; MTL goalie: Jacob Fowler (no report) -> Jacob Fowler (Confirmed), reported by Renaud Lavoie; LAK goalie: Anton Forsberg (Likely) -> Anton Forsberg (Confirmed), reported by Zach Dooley",
-   "changes": [
-    "CGY goalie: Devin Cooley (projected) to Devin Cooley (confirmed)",
-    "MTL goalie: Jacob Fowler (projected) to Jacob Fowler (confirmed)",
-    "LAK goalie: Anton Forsberg (projected) to Anton Forsberg (confirmed)",
-    "LAK @ CBJ pick: CBJ 50.2% to LAK 50.3%",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Alec Regula (EDM, IR)",
-    "Injury list: added Kirill Kaprizov (MIN, IR)",
-    "Injury list: removed Matthew Tkachuk (FLA)",
-    "Lines changed: CGY, TBL"
-   ]
-  },
-  {
    "id": "2026-12-19.12",
    "date": "2026-12-19",
    "n": 12,
@@ -916,6 +898,20 @@
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: added Joe Veleno (NYR, LTIR)",
     "Injury list: 7 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-26.1",
+   "date": "2026-12-26",
+   "n": 1,
+   "utc": "2026-12-26T15:01:08Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Sat, Dec 26: 11 games",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Gabriel Vilardi (WPG, IR)",
+    "Injury list: removed Tyrel Bauer (WPG)",
+    "Injury list: Nico Daws (WPG) DTD to IR"
    ]
   }
  ]
