@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.18",
-   "date": "2026-12-19",
-   "n": 18,
-   "utc": "2026-12-20T02:46:23Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Sheng Peng; VAN lineup changed on Daily Faceoff (Brendan Batchelor)",
-   "changes": [
-    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
-    "Final: STL 5, WSH 2, the pick lost",
-    "New Game Score (latest finished game): STL, WSH",
-    "Injury list: added Mikko Rantanen (DAL, DTD)",
-    "Injury list: added Nils Lundkvist (DAL, DTD)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: 9 more changes",
-    "Lines changed: DAL, MIN, MTL, TBL, VAN, WPG, WSH"
-   ]
-  },
-  {
    "id": "2026-12-20.1",
    "date": "2026-12-20",
    "n": 1,
@@ -913,6 +893,22 @@
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 4 more changes",
     "Lines changed: MIN, MTL, NYI, NYR, PIT, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-26.8",
+   "date": "2026-12-26",
+   "n": 8,
+   "utc": "2026-12-26T17:32:43Z",
+   "why": "Game-day watch: PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Josh Getzoff; WPG goalie: Stuart Skinner (no report) -> Stuart Skinner (Likely), reported by Winnipeg Jets",
+   "changes": [
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Cole Koepke (WPG, OUT)",
+    "Injury list: 6 more changes"
    ]
   }
  ]
