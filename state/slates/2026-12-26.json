@@ -227,12 +227,12 @@
   },
   {
    "matchup": "TBL @ FLA",
-   "home_win_prob": 0.5327,
+   "home_win_prob": 0.5308,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5044,
-    "away_prob": 0.4956,
+    "home_prob": 0.5005,
+    "away_prob": 0.4995,
     "books": 6
    },
    "model_home_win_prob": 0.561,
@@ -283,12 +283,12 @@
   },
   {
    "matchup": "UTA @ LAK",
-   "home_win_prob": 0.5,
+   "home_win_prob": 0.4969,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4739,
-    "away_prob": 0.5261,
+    "home_prob": 0.4675,
+    "away_prob": 0.5325,
     "books": 5
    },
    "model_home_win_prob": 0.5262,

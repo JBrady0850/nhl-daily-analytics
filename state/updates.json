@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.7",
-   "date": "2026-12-20",
-   "n": 7,
-   "utc": "2026-12-20T21:16:19Z",
-   "why": "Game-day watch: LAK goalie: Carter George (no report) -> Carter George (no report), reported by Zach Dooley",
-   "changes": [
-    "Final: PHI 4, BOS 1, the pick won",
-    "New Game Score (latest finished game): BOS, PHI",
-    "Injury list: removed Nathan MacKinnon (COL)",
-    "Injury list: Jason Zucker (BUF) OUT to IR",
-    "Injury list: Yaroslav Askarov (SJS) DTD to IR"
-   ]
-  },
-  {
    "id": "2026-12-20.8",
    "date": "2026-12-20",
    "n": 8,
@@ -909,6 +895,18 @@
     "Injury list: removed Patrick Kane (CHI)",
     "Injury list: 4 more changes",
     "Lines changed: SJS"
+   ]
+  },
+  {
+   "id": "2026-12-26.15",
+   "date": "2026-12-26",
+   "n": 15,
+   "utc": "2026-12-26T19:16:40Z",
+   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Confirmed), reported by Max Miller",
+   "changes": [
+    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
+    "UTA @ LAK pick: LAK 50.0% to UTA 50.3%",
+    "Injury list: removed Elias Salomonsson (WPG)"
    ]
   }
  ]
