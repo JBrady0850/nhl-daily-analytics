@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.13",
-   "date": "2026-12-19",
-   "n": 13,
-   "utc": "2026-12-19T19:03:44Z",
-   "why": "Game-day watch: SJS goalie: Yaroslav Askarov (no report) -> Yaroslav Askarov (Confirmed), reported by Curtis Pashelka",
-   "changes": [
-    "SJS goalie: Yaroslav Askarov (projected) to Yaroslav Askarov (confirmed)",
-    "Injury list: Ryan Pulock (NYI) OUT to IR"
-   ]
-  },
-  {
    "id": "2026-12-19.14",
    "date": "2026-12-19",
    "n": 14,
@@ -916,6 +905,18 @@
     "Injury list: added Jordan Kyrou (WSH, OUT)",
     "Injury list: Samuel Girard (PIT) DTD to IR",
     "Lines changed: BOS, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-26.3",
+   "date": "2026-12-26",
+   "n": 3,
+   "utc": "2026-12-26T16:01:12Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Likely), reported by Max Herz; BOS goalie: Jeremy Swayman (Likely) -> Michael DiPietro (no report)",
+   "changes": [
+    "BOS goalie: Jeremy Swayman (projected) to Michael DiPietro (projected)",
+    "NYI @ BOS: BOS win chance 50.8% to 54.1%",
+    "Lines changed: BOS, BUF"
    ]
   }
  ]
