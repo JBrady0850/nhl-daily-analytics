@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-19.16",
-   "date": "2026-12-19",
-   "n": 16,
-   "utc": "2026-12-19T23:16:28Z",
-   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by Jeremy Rutherford; STL lineup changed on Daily Faceoff (Chris Pinkert)",
-   "changes": [
-    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
-    "STL @ WSH: WSH win chance 55.9% to 57.9%",
-    "Injury list: Pavel Buchnevich (STL) DTD to OUT",
-    "Lines changed: STL"
-   ]
-  },
-  {
    "id": "2026-12-19.17",
    "date": "2026-12-19",
    "n": 17,
@@ -910,6 +897,22 @@
     "Injury list: removed Nikita Grebenkin (PHI)",
     "Injury list: removed Torey Krug (STL)",
     "Injury list: removed Brandon Hagel (TBL)",
+    "Injury list: 6 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-26.6",
+   "date": "2026-12-26",
+   "n": 6,
+   "utc": "2026-12-26T16:47:43Z",
+   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Dustin Wolf (Confirmed), reported by Pat Steinberg; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Likely), reported by David Alt...",
+   "changes": [
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
     "Injury list: 6 more changes"
    ]
   }
