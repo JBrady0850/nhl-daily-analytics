@@ -115,12 +115,12 @@
   },
   {
    "matchup": "VAN @ CGY",
-   "home_win_prob": 0.5927,
+   "home_win_prob": 0.5931,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.616,
-    "away_prob": 0.384,
+    "home_prob": 0.6167,
+    "away_prob": 0.3833,
     "books": 6
    },
    "model_home_win_prob": 0.5695,

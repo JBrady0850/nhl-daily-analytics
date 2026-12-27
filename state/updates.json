@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-21.1",
-   "date": "2026-12-21",
-   "n": 1,
-   "utc": "2026-12-21T15:01:13Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Mon, Dec 21: 5 games",
-    "New Game Score (latest finished game): ANA, BUF, COL, EDM, LAK, NJD, NSH, NYI, NYR, SEA",
-    "Game Score rescored with newer inputs: DAL, DET, TBL, WPG",
-    "Season record: 9 more games settled (584 in all)",
-    "Model learning cycle 54 run",
-    "Injury list: added Ryan Poehling (ANA, DTD)",
-    "Injury list: added Beck Malenstyn (BUF, DTD)",
-    "Injury list: added Jiri Kulich (BUF, OUT)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Ilya Sorokin (NYI, DTD)",
-    "Injury list: 16 more changes"
-   ]
-  },
-  {
    "id": "2026-12-21.2",
    "date": "2026-12-21",
    "n": 2,
@@ -897,6 +876,27 @@
    "changes": [
     "Injury list: added Viktor Arvidsson (DET, OUT)",
     "Lines changed: DET, TOR, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-26.21",
+   "date": "2026-12-26",
+   "n": 21,
+   "utc": "2026-12-27T02:43:30Z",
+   "why": "Game-day watch: VGK goalie: Adin Hill (Likely) -> Adin Hill (Confirmed), reported by Max Miller; VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Ryan Pike; UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Confirmed), reported by Catherine Bogart; UTA li...",
+   "changes": [
+    "Final: PIT 2, CAR 8, the pick won",
+    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
+    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
+    "Final: NJD 1, BUF 5, the pick lost",
+    "Final: NYI 2, BOS 5, the pick won",
+    "Final: TBL 1, FLA 4, the pick won",
+    "Final: DET 1, NSH 3, the pick won",
+    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
+    "LAK goalie: Anton Forsberg (projected) to Anton Forsberg (confirmed)",
+    "New Game Score (latest finished game): BOS, BUF, CAR, DET, FLA, NJD, NSH, NYI, PIT, TBL",
+    "Injury list: added Zach Bogosian (MIN, DTD)",
+    "7 more changes"
    ]
   }
  ]
