@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-27",
-"count": 806,
+"count": 805,
 "players": [
 {
 "team": "ANA",
@@ -4114,14 +4114,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 6
-},
-{
-"team": "PHI",
-"name": "Aleksei Kolosov",
-"player_id": "8482783",
-"position": "G",
-"role": "goalie",
-"jersey": 35
 },
 {
 "team": "PHI",
