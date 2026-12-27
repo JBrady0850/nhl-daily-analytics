@@ -59,7 +59,7 @@
   },
   {
    "matchup": "EDM @ CBJ",
-   "home_win_prob": 0.3831,
+   "home_win_prob": 0.3897,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
@@ -67,14 +67,14 @@
     "away_prob": 0.6111,
     "books": 6
    },
-   "model_home_win_prob": 0.3772,
+   "model_home_win_prob": 0.3904,
    "home_pillars": {
     "p1_form": 1.433,
     "p2_absence": -5.614,
     "p3_motivation": 0.0,
-    "p4_gvi": -5.07,
+    "p4_gvi": -2.937,
     "p5_friction": -4.506,
-    "adj_raa": 36.243
+    "adj_raa": 38.376
    },
    "away_pillars": {
     "p1_form": 0.824,

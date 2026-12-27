@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-21.4",
-   "date": "2026-12-21",
-   "n": 4,
-   "utc": "2026-12-21T17:01:30Z",
-   "why": "Game-day watch: TOR goalie: Anthony Stolarz (no report) -> Sergei Bobrovsky (Confirmed), reported by Arun Srinivasan",
-   "changes": [
-    "TOR goalie: Anthony Stolarz (projected) to Sergei Bobrovsky (confirmed)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: 5 more changes"
-   ]
-  },
-  {
    "id": "2026-12-21.5",
    "date": "2026-12-21",
    "n": 5,
@@ -901,6 +884,17 @@
     "Injury list: added Max Domi (TOR, LTIR)",
     "Injury list: 5 more changes",
     "Lines changed: MTL, SJS"
+   ]
+  },
+  {
+   "id": "2026-12-27.3",
+   "date": "2026-12-27",
+   "n": 3,
+   "utc": "2026-12-27T15:46:10Z",
+   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Jet Greaves (no report)",
+   "changes": [
+    "CBJ goalie: Cam Talbot (projected) to Jet Greaves (projected)",
+    "Lines changed: WSH"
    ]
   }
  ]
