@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-21.7",
-   "date": "2026-12-21",
-   "n": 7,
-   "utc": "2026-12-21T18:01:30Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Tyson Cole",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-12-21.8",
    "date": "2026-12-21",
    "n": 8,
@@ -894,6 +884,21 @@
     "Injury list: removed Dan Vladar (PHI)",
     "Injury list: Josh Norris (BUF) DTD to OUT",
     "Lines changed: PIT"
+   ]
+  },
+  {
+   "id": "2026-12-27.6",
+   "date": "2026-12-27",
+   "n": 6,
+   "utc": "2026-12-27T19:36:26Z",
+   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Confirmed), reported by Ben Pope",
+   "changes": [
+    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
+    "Injury list: added Marcus Foligno (MIN, DTD)",
+    "Injury list: Zach Bogosian (MIN) DTD to OUT",
+    "Injury list: Dylan Larkin (MTL) OUT to IR",
+    "Injury list: Ryker Evans (SEA) DTD to IR",
+    "Lines changed: MIN, SEA"
    ]
   }
  ]
