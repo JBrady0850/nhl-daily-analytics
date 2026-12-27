@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-21.12",
-   "date": "2026-12-21",
-   "n": 12,
-   "utc": "2026-12-21T20:16:29Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (Likely) -> Leevi Merilainen (Confirmed), reported by Tyson Cole",
-   "changes": [
-    "VAN goalie: Leevi Meril\u00e4inen (projected) to Leevi Meril\u00e4inen (confirmed)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: 5 more changes"
-   ]
-  },
-  {
    "id": "2026-12-21.13",
    "date": "2026-12-21",
    "n": 13,
@@ -902,6 +885,20 @@
    "changes": [
     "NJD goalie: Jake Allen (projected) to Jake Allen (confirmed)",
     "Injury list: Logan O'Connor (COL) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-27.11",
+   "date": "2026-12-27",
+   "n": 11,
+   "utc": "2026-12-27T22:46:22Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "NYI goalie: Semyon Varlamov (projected) to Semyon Varlamov (confirmed)",
+    "Final: PHI 1, CHI 3, the pick lost",
+    "New Game Score (latest finished game): CHI, PHI",
+    "Injury list: Shakir Mukhamadullin (EDM) DTD to OUT",
+    "Lines changed: CBJ"
    ]
   }
  ]

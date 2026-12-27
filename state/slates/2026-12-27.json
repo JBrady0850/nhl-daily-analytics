@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "OTT @ NYI",
-   "home_win_prob": 0.3631,
+   "home_win_prob": 0.3624,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3649,
-    "away_prob": 0.6351,
+    "home_prob": 0.3636,
+    "away_prob": 0.6364,
     "books": 6
    },
    "model_home_win_prob": 0.3613,
@@ -59,12 +59,12 @@
   },
   {
    "matchup": "EDM @ CBJ",
-   "home_win_prob": 0.3799,
+   "home_win_prob": 0.3815,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3826,
-    "away_prob": 0.6174,
+    "home_prob": 0.3858,
+    "away_prob": 0.6142,
     "books": 6
    },
    "model_home_win_prob": 0.3772,
@@ -87,12 +87,12 @@
   },
   {
    "matchup": "DAL @ MTL",
-   "home_win_prob": 0.3925,
+   "home_win_prob": 0.393,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.4817,
-    "away_prob": 0.5183,
+    "home_prob": 0.4826,
+    "away_prob": 0.5174,
     "books": 6
    },
    "model_home_win_prob": 0.3033,
