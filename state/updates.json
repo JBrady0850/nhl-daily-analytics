@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-21.13",
-   "date": "2026-12-21",
-   "n": 13,
-   "utc": "2026-12-21T21:59:40Z",
-   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by Jordan Hall",
-   "changes": [
-    "Final: WSH 3, TOR 0, the pick won",
-    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
-    "New Game Score (latest finished game): TOR, WSH",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Matvei Michkov (PHI, OUT)",
-    "Injury list: 6 more changes",
-    "Lines changed: CGY, PHI"
-   ]
-  },
-  {
    "id": "2026-12-21.14",
    "date": "2026-12-21",
    "n": 14,
@@ -899,6 +879,23 @@
     "New Game Score (latest finished game): CHI, PHI",
     "Injury list: Shakir Mukhamadullin (EDM) DTD to OUT",
     "Lines changed: CBJ"
+   ]
+  },
+  {
+   "id": "2026-12-27.12",
+   "date": "2026-12-27",
+   "n": 12,
+   "utc": "2026-12-27T23:01:12Z",
+   "why": "Game-day watch: BOS goalie: Michael DiPietro (no report) -> Michael DiPietro (Confirmed), reported by Adam Pellerin",
+   "changes": [
+    "BOS goalie: Michael DiPietro (projected) to Michael DiPietro (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Mikey Anderson (LAK, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 7 more changes"
    ]
   }
  ]
