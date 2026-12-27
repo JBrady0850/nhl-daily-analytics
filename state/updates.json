@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-21.3",
-   "date": "2026-12-21",
-   "n": 3,
-   "utc": "2026-12-21T16:46:12Z",
-   "why": "Game-day watch: CBJ goalie: Cam Talbot (no report) -> Cam Talbot (Confirmed), reported by Dave Maetzold",
-   "changes": [
-    "CBJ goalie: Cam Talbot (projected) to Cam Talbot (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: 8 more changes"
-   ]
-  },
-  {
    "id": "2026-12-21.4",
    "date": "2026-12-21",
    "n": 4,
@@ -900,6 +883,24 @@
     "Injury list: added Arshdeep Bains (VAN, DTD)",
     "Injury list: removed Matt Grzelcyk (BUF)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-27.2",
+   "date": "2026-12-27",
+   "n": 2,
+   "utc": "2026-12-27T15:31:20Z",
+   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Mark Scheig",
+   "changes": [
+    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: added Max Domi (TOR, LTIR)",
+    "Injury list: 5 more changes",
+    "Lines changed: MTL, SJS"
    ]
   }
  ]
