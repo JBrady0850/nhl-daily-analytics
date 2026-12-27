@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-21.2",
-   "date": "2026-12-21",
-   "n": 2,
-   "utc": "2026-12-21T16:01:27Z",
-   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Jacob Markstrom (Confirmed), reported by Rob Darragh",
-   "changes": [
-    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
-    "Injury list: added Tristan Jarry (EDM, IR-NR)",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: 8 more changes",
-    "Lines changed: BOS, CHI, DAL, DET, NYR, SEA, WPG"
-   ]
-  },
-  {
    "id": "2026-12-21.3",
    "date": "2026-12-21",
    "n": 3,
@@ -897,6 +879,27 @@
     "New Game Score (latest finished game): BOS, BUF, CAR, DET, FLA, NJD, NSH, NYI, PIT, TBL",
     "Injury list: added Zach Bogosian (MIN, DTD)",
     "7 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-27.1",
+   "date": "2026-12-27",
+   "n": 1,
+   "utc": "2026-12-27T15:01:16Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Sun, Dec 27: 7 games",
+    "New Game Score (latest finished game): CBJ, CGY, LAK, MIN, MTL, SJS, TOR, UTA, VAN, VGK, WPG, WSH",
+    "Game Score rescored with newer inputs: BOS, BUF, CAR, DET, FLA, NJD, NSH, NYI, PIT, TBL",
+    "Season record: 11 more games settled (611 in all)",
+    "Model learning cycle 52 run",
+    "Injury list: added Josh Norris (BUF, DTD)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: added Dylan Larkin (MTL, DTD)",
+    "Injury list: added Mavrik Bourque (NSH, DTD)",
+    "Injury list: added Arshdeep Bains (VAN, DTD)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "2 more changes"
    ]
   }
  ]
