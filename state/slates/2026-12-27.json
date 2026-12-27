@@ -59,12 +59,12 @@
   },
   {
    "matchup": "EDM @ CBJ",
-   "home_win_prob": 0.3819,
+   "home_win_prob": 0.3806,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3865,
-    "away_prob": 0.6135,
+    "home_prob": 0.384,
+    "away_prob": 0.616,
     "books": 6
    },
    "model_home_win_prob": 0.3772,
