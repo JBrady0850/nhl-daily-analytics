@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-20.12",
-   "date": "2026-12-20",
-   "n": 12,
-   "utc": "2026-12-21T00:46:40Z",
-   "why": "Game-day watch: COL lineup changed on Daily Faceoff (Colleen Flynn)",
-   "changes": [
-    "Final: TBL 1, DET 4, the pick won",
-    "Final: DAL 5, WPG 3, the pick lost",
-    "New Game Score (latest finished game): DAL, DET, TBL, WPG",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: removed Max Domi (TOR)",
-    "Injury list: removed Thatcher Demko (VAN)",
-    "Injury list: 4 more changes",
-    "Lines changed: ANA"
-   ]
-  },
-  {
    "id": "2026-12-21.1",
    "date": "2026-12-21",
    "n": 1,
@@ -906,6 +886,17 @@
     "Injury list: added Jeremy Swayman (BOS, OUT)",
     "Injury list: Evgeni Malkin (PIT) DTD to OUT",
     "Lines changed: BOS"
+   ]
+  },
+  {
+   "id": "2026-12-26.20",
+   "date": "2026-12-26",
+   "n": 20,
+   "utc": "2026-12-27T00:46:32Z",
+   "why": "Game-day watch: WSH lineup changed on Daily Faceoff (Sammi Silber)",
+   "changes": [
+    "Injury list: added Viktor Arvidsson (DET, OUT)",
+    "Lines changed: DET, TOR, WSH"
    ]
   }
  ]
