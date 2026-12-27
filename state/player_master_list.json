@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-27",
-"count": 805,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -2938,6 +2938,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 85
+},
+{
+"team": "MTL",
+"name": "Brett Berard",
+"player_id": "8482132",
+"position": "L",
+"role": "skater",
+"jersey": 37
 },
 {
 "team": "MTL",
