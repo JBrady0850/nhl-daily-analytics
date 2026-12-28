@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-21.15",
-   "date": "2026-12-21",
-   "n": 15,
-   "utc": "2026-12-21T22:46:24Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "No change to goalies, picks, results, injuries, lines or Game Scores"
-   ]
-  },
-  {
    "id": "2026-12-21.16",
    "date": "2026-12-21",
    "n": 16,
@@ -890,6 +880,27 @@
    "changes": [
     "MTL goalie: Jacob Fowler (projected) to Jacob Fowler (confirmed)",
     "Lines changed: MTL, NYI"
+   ]
+  },
+  {
+   "id": "2026-12-27.14",
+   "date": "2026-12-27",
+   "n": 14,
+   "utc": "2026-12-28T00:46:31Z",
+   "why": "Game-day watch: COL goalie: Scott Wedgewood (no report) -> Scott Wedgewood (Confirmed), reported by Phil Hulett; ANA goalie: Ville Husso (no report) -> Ville Husso (Confirmed), reported by Derek Lee",
+   "changes": [
+    "COL goalie: Scott Wedgewood (projected) to Scott Wedgewood (confirmed)",
+    "ANA goalie: Ville Husso (projected) to Ville Husso (confirmed)",
+    "Final: NYR 4, STL 2, the pick lost",
+    "New Game Score (latest finished game): NYR, STL",
+    "Game Score rescored with newer inputs: CHI, PHI",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Miles Wood (TOR)",
+    "Injury list: removed Max Domi (TOR)",
+    "2 more changes"
    ]
   }
  ]
