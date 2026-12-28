@@ -59,12 +59,12 @@
   },
   {
    "matchup": "VGK @ MIN",
-   "home_win_prob": 0.5927,
+   "home_win_prob": 0.592,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5722,
-    "away_prob": 0.4278,
+    "home_prob": 0.571,
+    "away_prob": 0.429,
     "books": 6
    },
    "model_home_win_prob": 0.6131,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "NSH @ FLA",
-   "home_win_prob": 0.5706,
+   "home_win_prob": 0.5705,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.609,
-    "away_prob": 0.391,
+    "home_prob": 0.6086,
+    "away_prob": 0.3914,
     "books": 6
    },
    "model_home_win_prob": 0.5323,

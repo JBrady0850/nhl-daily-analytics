@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-22.1",
-   "date": "2026-12-22",
-   "n": 1,
-   "utc": "2026-12-22T15:01:50Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Tue, Dec 22: 11 games",
-    "New Game Score (latest finished game): CAR, FLA, STL, UTA, VAN, VGK",
-    "Game Score rescored with newer inputs: CBJ, PHI, TOR, WSH",
-    "Season record: 5 more games settled (589 in all)",
-    "Injury list: added Tony DeAngelo (NYI, DTD)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Thatcher Demko (VAN)",
-    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
-    "Injury list: 6 more changes"
-   ]
-  },
-  {
    "id": "2026-12-22.2",
    "date": "2026-12-22",
    "n": 2,
@@ -919,6 +899,23 @@
     "Injury list: added Joe Veleno (NYR, LTIR)",
     "Injury list: added Nikita Grebenkin (PHI, IR)",
     "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: 5 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-28.4",
+   "date": "2026-12-28",
+   "n": 4,
+   "utc": "2026-12-28T16:01:32Z",
+   "why": "Game-day watch: FLA goalie: Akira Schmid (no report) -> Akira Schmid (Confirmed), reported by Jameson Olive",
+   "changes": [
+    "FLA goalie: Akira Schmid (projected) to Akira Schmid (confirmed)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Ryan Graves (PIT)",
     "Injury list: 5 more changes"
    ]
   }
