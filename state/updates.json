@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-21.16",
-   "date": "2026-12-21",
-   "n": 16,
-   "utc": "2026-12-21T23:46:17Z",
-   "why": "Game-day watch: FLA lineup changed on Daily Faceoff (Jameson Olive); PHI lineup changed on Daily Faceoff (Jordan Hall)",
-   "changes": [
-    "Lines changed: FLA, PHI, UTA"
-   ]
-  },
-  {
    "id": "2026-12-21.17",
    "date": "2026-12-21",
    "n": 17,
@@ -901,6 +891,26 @@
     "Injury list: removed Miles Wood (TOR)",
     "Injury list: removed Max Domi (TOR)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-28.1",
+   "date": "2026-12-28",
+   "n": 1,
+   "utc": "2026-12-28T15:02:38Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Mon, Dec 28: 7 games",
+    "New Game Score (latest finished game): ANA, BOS, CBJ, COL, DAL, EDM, MTL, NJD, NYI, OTT",
+    "Game Score rescored with newer inputs: NYR, STL",
+    "Season record: 7 more games settled (618 in all)",
+    "Injury list: added Ville Husso (ANA, DTD)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 12 more changes"
    ]
   }
  ]
