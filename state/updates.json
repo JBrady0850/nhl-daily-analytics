@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-22.14",
-   "date": "2026-12-22",
-   "n": 14,
-   "utc": "2026-12-22T23:46:39Z",
-   "why": "Game-day watch: TOR goalie: Anthony Stolarz (Likely) -> Sergei Bobrovsky (Confirmed), reported by David Alter; TOR lineup changed on Daily Faceoff (David Alter); NYR lineup changed on Daily Faceoff (Vince Mercogliano); TBL lineup changed on Daily Faceoff (Gabby Shirley); CBJ lineup changed on Dai...",
-   "changes": [
-    "TOR goalie: Anthony Stolarz (projected) to Sergei Bobrovsky (confirmed)",
-    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Thatcher Demko (VAN)",
-    "Injury list: Igor Shesterkin (NYR) LTIR to IR",
-    "Injury list: Joe Veleno (NYR) LTIR to IR",
-    "Injury list: 3 more changes",
-    "Lines changed: CBJ, NYR, TBL, TOR"
-   ]
-  },
-  {
    "id": "2026-12-22.15",
    "date": "2026-12-22",
    "n": 15,
@@ -906,6 +887,23 @@
     "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
     "NSH goalie: Juuse Saros (projected) to Justus Annunen (confirmed)",
     "Lines changed: BUF, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-28.17",
+   "date": "2026-12-28",
+   "n": 17,
+   "utc": "2026-12-28T23:46:30Z",
+   "why": "Game-day watch: TBL lineup changed on Daily Faceoff (Benjamin Pierce); FLA lineup changed on Daily Faceoff (Jameson Olive)",
+   "changes": [
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: 5 more changes",
+    "Lines changed: FLA, TBL"
    ]
   }
  ]
