@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-22.6",
-   "date": "2026-12-22",
-   "n": 6,
-   "utc": "2026-12-22T17:31:39Z",
-   "why": "Game-day watch: DAL goalie: Jake Oettinger (Likely) -> Jake Oettinger (Confirmed), reported by Brien Rea",
-   "changes": [
-    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-22.7",
    "date": "2026-12-22",
    "n": 7,
@@ -907,6 +897,24 @@
     "Injury list: removed Evgeni Malkin (PIT)",
     "Injury list: Viktor Arvidsson (DET) DTD to OUT",
     "Lines changed: MIN"
+   ]
+  },
+  {
+   "id": "2026-12-28.9",
+   "date": "2026-12-28",
+   "n": 9,
+   "utc": "2026-12-28T18:46:27Z",
+   "why": "Game-day watch: VGK goalie: Carter Hart (no report) -> Carter Hart (Confirmed), reported by Dylan Loucks; MIN lineup changed on Daily Faceoff (Michael Russo)",
+   "changes": [
+    "VGK goalie: Carter Hart (projected) to Carter Hart (confirmed)",
+    "Injury list: added Patrick Kane (CHI, DTD)",
+    "Injury list: added Teuvo Teravainen (CHI, DTD)",
+    "Injury list: added Zack Ostapchuk (SJS, OUT)",
+    "Injury list: removed Marcus Foligno (MIN)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: 10 more changes",
+    "Lines changed: MIN, NYR"
    ]
   }
  ]
