@@ -31,12 +31,12 @@
   },
   {
    "matchup": "LAK @ VAN",
-   "home_win_prob": 0.3185,
+   "home_win_prob": 0.3184,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.3252,
-    "away_prob": 0.6748,
+    "home_prob": 0.3248,
+    "away_prob": 0.6752,
     "books": 6
    },
    "model_home_win_prob": 0.3119,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "NSH @ FLA",
-   "home_win_prob": 0.5694,
+   "home_win_prob": 0.5688,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6064,
-    "away_prob": 0.3936,
+    "home_prob": 0.6053,
+    "away_prob": 0.3947,
     "books": 6
    },
    "model_home_win_prob": 0.5323,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "DET @ BUF",
-   "home_win_prob": 0.4936,
+   "home_win_prob": 0.493,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5357,
-    "away_prob": 0.4643,
+    "home_prob": 0.5344,
+    "away_prob": 0.4656,
     "books": 6
    },
    "model_home_win_prob": 0.4516,

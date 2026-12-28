@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-22.12",
-   "date": "2026-12-22",
-   "n": 12,
-   "utc": "2026-12-22T22:46:22Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "BOS @ NYI pick: NYI 50.1% to BOS 50.1%",
-    "Lines changed: TBL"
-   ]
-  },
-  {
    "id": "2026-12-22.13",
    "date": "2026-12-22",
    "n": 13,
@@ -907,6 +896,16 @@
    "why": "Scheduled update (4:45 PM Central)",
    "changes": [
     "Injury list: Zach Bogosian (MIN) OUT to IR"
+   ]
+  },
+  {
+   "id": "2026-12-28.15",
+   "date": "2026-12-28",
+   "n": 15,
+   "utc": "2026-12-28T23:01:31Z",
+   "why": "Game-day watch: WSH goalie: Logan Thompson (Likely) -> Logan Thompson (Confirmed), reported by Tom Gulitti",
+   "changes": [
+    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)"
    ]
   }
  ]
