@@ -3,12 +3,12 @@
  "games": [
   {
    "matchup": "TBL @ CAR",
-   "home_win_prob": 0.6869,
+   "home_win_prob": 0.6872,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.6765,
-    "away_prob": 0.3235,
+    "home_prob": 0.6771,
+    "away_prob": 0.3229,
     "books": 6
    },
    "model_home_win_prob": 0.6973,
@@ -115,12 +115,12 @@
   },
   {
    "matchup": "NSH @ FLA",
-   "home_win_prob": 0.5696,
+   "home_win_prob": 0.5694,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.6069,
-    "away_prob": 0.3931,
+    "home_prob": 0.6064,
+    "away_prob": 0.3936,
     "books": 6
    },
    "model_home_win_prob": 0.5323,
@@ -171,12 +171,12 @@
   },
   {
    "matchup": "DET @ BUF",
-   "home_win_prob": 0.4973,
+   "home_win_prob": 0.4951,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.543,
-    "away_prob": 0.457,
+    "home_prob": 0.5387,
+    "away_prob": 0.4613,
     "books": 6
    },
    "model_home_win_prob": 0.4516,

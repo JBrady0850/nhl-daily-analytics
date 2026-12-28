@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-22.10",
-   "date": "2026-12-22",
-   "n": 10,
-   "utc": "2026-12-22T20:01:40Z",
-   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Confirmed), reported by Sheng Peng",
-   "changes": [
-    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
-    "Injury list: added Tyrel Bauer (WPG, IR-NR)",
-    "Injury list: removed Ryan Poehling (ANA)",
-    "Injury list: removed Beck Malenstyn (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: 8 more changes",
-    "Lines changed: BOS, CBJ, DAL, DET, MTL, PIT, STL"
-   ]
-  },
-  {
    "id": "2026-12-22.11",
    "date": "2026-12-22",
    "n": 11,
@@ -921,6 +903,18 @@
     "Injury list: Mavrik Bourque (NSH) DTD to OUT",
     "Injury list: Quentin Musty (SJS) IR-NR to IR",
     "Lines changed: BUF, COL, LAK, SJS, TBL, VAN, WSH"
+   ]
+  },
+  {
+   "id": "2026-12-28.13",
+   "date": "2026-12-28",
+   "n": 13,
+   "utc": "2026-12-28T22:01:10Z",
+   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Confirmed), reported by Cory Lavalette",
+   "changes": [
+    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
+    "Final: VGK 3, MIN 4 in overtime, the pick won",
+    "New Game Score (latest finished game): MIN, VGK"
    ]
   }
  ]
