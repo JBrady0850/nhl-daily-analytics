@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-28",
-"count": 806,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -4842,6 +4842,14 @@
 "position": "R",
 "role": "skater",
 "jersey": 51
+},
+{
+"team": "SJS",
+"name": "Patrick Giles",
+"player_id": "8480825",
+"position": "R",
+"role": "skater",
+"jersey": 54
 },
 {
 "team": "STL",
