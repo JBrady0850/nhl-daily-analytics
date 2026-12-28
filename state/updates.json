@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-22.9",
-   "date": "2026-12-22",
-   "n": 9,
-   "utc": "2026-12-22T18:31:24Z",
-   "why": "Game-day watch: ANA goalie: Ville Husso (no report) -> Ville Husso (Confirmed), reported by Derek Lee",
-   "changes": [
-    "ANA goalie: Ville Husso (projected) to Ville Husso (confirmed)",
-    "Injury list: removed Kyle Connor (WPG)",
-    "Injury list: Elias Salomonsson (WPG) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-12-22.10",
    "date": "2026-12-22",
    "n": 10,
@@ -916,6 +904,23 @@
     "Injury list: Mikko Rantanen (DAL) IR to LTIR",
     "Injury list: Zack Ostapchuk (SJS) OUT to IR",
     "Injury list: Michael Misa (SJS) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-28.12",
+   "date": "2026-12-28",
+   "n": 12,
+   "utc": "2026-12-28T21:01:26Z",
+   "why": "Game-day watch: BUF goalie: Colten Ellis (Likely) -> Colten Ellis (Confirmed), reported by Paul Hamilton",
+   "changes": [
+    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
+    "DET @ BUF pick: BUF 50.7% to DET 50.3%",
+    "Injury list: removed Jiri Kulich (BUF)",
+    "Injury list: removed Jakob Chychrun (WSH)",
+    "Injury list: Troy Terry (ANA) OUT to IR",
+    "Injury list: Mavrik Bourque (NSH) DTD to OUT",
+    "Injury list: Quentin Musty (SJS) IR-NR to IR",
+    "Lines changed: BUF, COL, LAK, SJS, TBL, VAN, WSH"
    ]
   }
  ]

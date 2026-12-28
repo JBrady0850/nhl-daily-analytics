@@ -109,6 +109,14 @@
 },
 {
 "team": "ANA",
+"name": "Laurent Brossoit",
+"player_id": "8476316",
+"position": "G",
+"role": "goalie",
+"jersey": 31
+},
+{
+"team": "ANA",
 "name": "Lukas Dostal",
 "player_id": "8480843",
 "position": "G",
@@ -4794,14 +4802,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 30
-},
-{
-"team": "SJS",
-"name": "Igor Chernyshov",
-"player_id": "8484994",
-"position": "L",
-"role": "skater",
-"jersey": 92
 },
 {
 "team": "SJS",
