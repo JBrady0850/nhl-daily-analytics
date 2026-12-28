@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-22.4",
-   "date": "2026-12-22",
-   "n": 4,
-   "utc": "2026-12-22T16:46:29Z",
-   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (Likely) -> Connor Hellebuyck (Confirmed), reported by Kristy Flannery; DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Likely), reported by Bruce LeVine; LAK goalie: Anton Forsberg (no report) -> Anton Forsberg (Likely), reported by Zach Do...",
-   "changes": [
-    "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
-    "MTL goalie: Jakub Dobes (projected) to Jacob Fowler (confirmed)",
-    "Injury list: added Ukko-Pekka Luukkonen (BUF, OUT)",
-    "Injury list: added Samuel Girard (PIT, OUT)",
-    "Injury list: Evgeni Malkin (PIT) DTD to OUT",
-    "Lines changed: BUF"
-   ]
-  },
-  {
    "id": "2026-12-22.5",
    "date": "2026-12-22",
    "n": 5,
@@ -910,6 +895,23 @@
    "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Kevin Lankinen (Likely), reported by Jeff Paterson",
    "changes": [
     "VAN goalie: Leevi Meril\u00e4inen (projected) to Kevin Lankinen (projected)"
+   ]
+  },
+  {
+   "id": "2026-12-28.7",
+   "date": "2026-12-28",
+   "n": 7,
+   "utc": "2026-12-28T17:46:20Z",
+   "why": "Game-day watch: DET goalie: Michal Postava (no report) -> Michal Postava (Confirmed), reported by Jonathan Mills",
+   "changes": [
+    "DET goalie: Michal Postava (projected) to Michal Postava (confirmed)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: 5 more changes"
    ]
   }
  ]
