@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-22.15",
-   "date": "2026-12-22",
-   "n": 15,
-   "utc": "2026-12-23T00:45:45Z",
-   "why": "Game-day watch: WPG goalie: Stuart Skinner (Likely) -> Stuart Skinner (Confirmed), reported by Ken Wiebe; WPG lineup changed on Daily Faceoff (Ken Wiebe)",
-   "changes": [
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Thatcher Demko (VAN, IR)",
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: removed Adam Fantilli (CBJ)",
-    "Injury list: 5 more changes"
-   ]
-  },
-  {
    "id": "2026-12-22.16",
    "date": "2026-12-22",
    "n": 16,
@@ -904,6 +888,16 @@
     "Injury list: removed Ryan Graves (PIT)",
     "Injury list: 5 more changes",
     "Lines changed: FLA, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-28.18",
+   "date": "2026-12-28",
+   "n": 18,
+   "utc": "2026-12-28T23:48:24Z",
+   "why": "Game-day watch: WPG lineup changed on Daily Faceoff (Connor Hrabchak)",
+   "changes": [
+    "Lines changed: WPG"
    ]
   }
  ]
