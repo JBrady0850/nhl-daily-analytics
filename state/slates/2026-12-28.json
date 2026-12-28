@@ -171,12 +171,12 @@
   },
   {
    "matchup": "DET @ BUF",
-   "home_win_prob": 0.4951,
+   "home_win_prob": 0.4936,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5387,
-    "away_prob": 0.4613,
+    "home_prob": 0.5357,
+    "away_prob": 0.4643,
     "books": 6
    },
    "model_home_win_prob": 0.4516,
