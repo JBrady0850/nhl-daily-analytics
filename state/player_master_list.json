@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-28",
-"count": 807,
+"count": 806,
 "players": [
 {
 "team": "ANA",
@@ -2773,6 +2773,14 @@
 },
 {
 "team": "MIN",
+"name": "Rieger Lorenz",
+"player_id": "8483478",
+"position": "L",
+"role": "skater",
+"jersey": 61
+},
+{
+"team": "MIN",
 "name": "Bobby Brink",
 "player_id": "8481553",
 "position": "R",
@@ -3506,14 +3514,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 30
-},
-{
-"team": "NYI",
-"name": "Joshua Kotai",
-"player_id": "8486136",
-"position": "G",
-"role": "goalie",
-"jersey": 60
 },
 {
 "team": "NYI",
@@ -4986,14 +4986,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 63
-},
-{
-"team": "STL",
-"name": "Nathan Walker",
-"player_id": "8477573",
-"position": "L",
-"role": "skater",
-"jersey": 26
 },
 {
 "team": "STL",
