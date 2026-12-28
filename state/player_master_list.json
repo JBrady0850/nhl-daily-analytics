@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-28",
-"count": 806,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -2498,6 +2498,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 6
+},
+{
+"team": "LAK",
+"name": "Kirill Kirsanov",
+"player_id": "8482922",
+"position": "D",
+"role": "skater",
+"jersey": 78
 },
 {
 "team": "LAK",
