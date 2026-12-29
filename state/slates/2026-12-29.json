@@ -3,17 +3,17 @@
  "games": [
   {
    "matchup": "CAR @ PIT",
-   "home_win_prob": 0.3094,
+   "home_win_prob": 0.3112,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.3355,
-    "away_prob": 0.6645,
+    "home_prob": 0.3391,
+    "away_prob": 0.6609,
     "books": 6
    },
    "model_home_win_prob": 0.2833,
    "form_model": "v2",
-   "previous_home_win_prob": 0.3083,
+   "previous_home_win_prob": 0.3101,
    "home_pillars": {
     "p1_form": -7.957,
     "p2_absence": -10.979,
