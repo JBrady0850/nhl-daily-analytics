@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-25.1",
-   "date": "2026-12-25",
-   "n": 1,
-   "utc": "2026-12-25T15:00:55Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Fri, Dec 25: 0 games"
-   ]
-  },
-  {
    "id": "2026-12-25.2",
    "date": "2026-12-25",
    "n": 2,
@@ -900,6 +890,17 @@
     "Injury list: added Nick Bjugstad (WPG, LTIR)",
     "Injury list: 6 more changes",
     "Lines changed: NYI"
+   ]
+  },
+  {
+   "id": "2026-12-29.6",
+   "date": "2026-12-29",
+   "n": 6,
+   "utc": "2026-12-29T16:31:30Z",
+   "why": "Game-day watch: CGY goalie: Dustin Wolf (no report) -> Dustin Wolf (Confirmed), reported by Pat Steinberg; TBL goalie: Andrei Vasilevskiy (no report) -> Dennis Hildeby (Confirmed), reported by Eduardo Encina",
+   "changes": [
+    "CGY goalie: Dustin Wolf (projected) to Dustin Wolf (confirmed)",
+    "TBL goalie: Andrei Vasilevskiy (projected) to Dennis Hildeby (confirmed)"
    ]
   }
  ]
