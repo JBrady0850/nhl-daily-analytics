@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-24.2",
-   "date": "2026-12-24",
-   "n": 2,
-   "utc": "2026-12-24T22:46:01Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: 7 more changes"
-   ]
-  },
-  {
    "id": "2026-12-25.1",
    "date": "2026-12-25",
    "n": 1,
@@ -897,6 +881,25 @@
     "TOR @ ANA pick: TOR 50.9% to ANA 51.6%",
     "TBL goalie: Dennis Hildeby (projected) to Andrei Vasilevskiy (projected)",
     "NSH @ TBL: NSH win chance 52.9% to 50.3%"
+   ]
+  },
+  {
+   "id": "2026-12-29.5",
+   "date": "2026-12-29",
+   "n": 5,
+   "utc": "2026-12-29T16:16:14Z",
+   "why": "Game-day watch: PIT goalie: Sergei Murashov (Likely) -> Sergei Murashov (Confirmed), reported by Dan Potash; OTT goalie: Linus Ullmark (Likely) -> Linus Ullmark (Confirmed), reported by Bruce Garrioch",
+   "changes": [
+    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
+    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: added Nick Bjugstad (WPG, LTIR)",
+    "Injury list: 6 more changes",
+    "Lines changed: NYI"
    ]
   }
  ]

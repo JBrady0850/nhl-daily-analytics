@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-29",
-"count": 802,
+"count": 804,
 "players": [
 {
 "team": "ANA",
@@ -2869,6 +2869,14 @@
 },
 {
 "team": "MTL",
+"name": "Adam Engstrom",
+"player_id": "8483686",
+"position": "D",
+"role": "skater",
+"jersey": 42
+},
+{
+"team": "MTL",
 "name": "Alexandre Carrier",
 "player_id": "8478851",
 "position": "D",
@@ -2962,6 +2970,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 22
+},
+{
+"team": "MTL",
+"name": "Florian Xhekaj",
+"player_id": "8484403",
+"position": "L",
+"role": "skater",
+"jersey": 63
 },
 {
 "team": "MTL",
