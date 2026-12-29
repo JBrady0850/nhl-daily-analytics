@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.1",
-   "date": "2026-12-26",
-   "n": 1,
-   "utc": "2026-12-26T15:01:08Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Sat, Dec 26: 11 games",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Gabriel Vilardi (WPG, IR)",
-    "Injury list: removed Tyrel Bauer (WPG)",
-    "Injury list: Nico Daws (WPG) DTD to IR"
-   ]
-  },
-  {
    "id": "2026-12-26.2",
    "date": "2026-12-26",
    "n": 2,
@@ -897,6 +883,16 @@
     "MTL goalie: Jakub Dobes (projected) to Jakub Dobes (confirmed)",
     "Injury list: removed Jeremy Swayman (BOS)",
     "Lines changed: MTL, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-29.8",
+   "date": "2026-12-29",
+   "n": 8,
+   "utc": "2026-12-29T17:01:15Z",
+   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Likely), reported by Ben Pope",
+   "changes": [
+    "Injury list: removed Nico Daws (WPG)"
    ]
   }
  ]

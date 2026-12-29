@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-29",
-"count": 805,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -5077,6 +5077,14 @@
 },
 {
 "team": "TBL",
+"name": "Nick Abruzzese",
+"player_id": "8481720",
+"position": "C",
+"role": "skater",
+"jersey": 80
+},
+{
+"team": "TBL",
 "name": "Yanni Gourde",
 "player_id": "8476826",
 "position": "C",
@@ -5178,6 +5186,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 38
+},
+{
+"team": "TBL",
+"name": "Jakob Pelletier",
+"player_id": "8481592",
+"position": "L",
+"role": "skater",
+"jersey": 22
 },
 {
 "team": "TBL",

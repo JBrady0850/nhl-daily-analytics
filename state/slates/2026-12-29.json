@@ -93,17 +93,17 @@
   },
   {
    "matchup": "VGK @ CHI",
-   "home_win_prob": 0.4173,
+   "home_win_prob": 0.416,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.3956,
-    "away_prob": 0.6044,
+    "home_prob": 0.393,
+    "away_prob": 0.607,
     "books": 6
    },
    "model_home_win_prob": 0.439,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4486,
+   "previous_home_win_prob": 0.4473,
    "home_pillars": {
     "p1_form": -20.932,
     "p2_absence": -3.167,
@@ -303,17 +303,17 @@
   },
   {
    "matchup": "NSH @ TBL",
-   "home_win_prob": 0.4857,
+   "home_win_prob": 0.4849,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5353,
-    "away_prob": 0.4647,
+    "home_prob": 0.5336,
+    "away_prob": 0.4664,
     "books": 6
    },
    "model_home_win_prob": 0.4361,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4622,
+   "previous_home_win_prob": 0.4614,
    "home_pillars": {
     "p1_form": -1.544,
     "p2_absence": -12.0,
