@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.6",
-   "date": "2026-12-26",
-   "n": 6,
-   "utc": "2026-12-26T16:47:43Z",
-   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Dustin Wolf (Confirmed), reported by Pat Steinberg; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Likely), reported by David Alt...",
-   "changes": [
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: removed Mathieu Olivier (CBJ)",
-    "Injury list: 6 more changes"
-   ]
-  },
-  {
    "id": "2026-12-26.7",
    "date": "2026-12-26",
    "n": 7,
@@ -885,6 +869,26 @@
    "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Likely), reported by Brogan Houston",
    "changes": [
     "Injury list: removed Ukko-Pekka Luukkonen (BUF)"
+   ]
+  },
+  {
+   "id": "2026-12-29.13",
+   "date": "2026-12-29",
+   "n": 13,
+   "utc": "2026-12-29T18:46:41Z",
+   "why": "Game-day watch: NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; UTA goalie: Karel Vejmelka (Likely) -> Karel Vejmelka (Confirmed), reported by Cole Bagley; PHI goalie: Dan Vladar (no report) -> Dan Vladar (Confirmed), reported by Kevin Kurz",
+   "changes": [
+    "UTA goalie: Karel Vejmelka (projected) to Karel Vejmelka (confirmed)",
+    "PHI goalie: Dan Vladar (projected) to Dan Vladar (confirmed)",
+    "ANA goalie: Lukas Dostal (projected) to Lukas Dostal (confirmed)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Zayne Parekh (CGY)",
+    "Injury list: removed Josh Manson (COL)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Ryan Pulock (NYI)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: 7 more changes",
+    "Lines changed: TBL"
    ]
   }
  ]

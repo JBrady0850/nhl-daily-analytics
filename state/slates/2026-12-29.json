@@ -153,17 +153,17 @@
   },
   {
    "matchup": "DAL @ OTT",
-   "home_win_prob": 0.5753,
+   "home_win_prob": 0.5762,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5831,
-    "away_prob": 0.4169,
+    "home_prob": 0.585,
+    "away_prob": 0.415,
     "books": 6
    },
    "model_home_win_prob": 0.5674,
    "form_model": "v2",
-   "previous_home_win_prob": 0.5566,
+   "previous_home_win_prob": 0.5576,
    "home_pillars": {
     "p1_form": 6.514,
     "p2_absence": -1.398,
@@ -183,17 +183,17 @@
   },
   {
    "matchup": "CBJ @ MTL",
-   "home_win_prob": 0.5736,
+   "home_win_prob": 0.5649,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5684,
-    "away_prob": 0.4316,
+    "home_prob": 0.5509,
+    "away_prob": 0.4491,
     "books": 6
    },
    "model_home_win_prob": 0.5789,
    "form_model": "v2",
-   "previous_home_win_prob": 0.5366,
+   "previous_home_win_prob": 0.5278,
    "home_pillars": {
     "p1_form": -5.083,
     "p2_absence": -7.245,
@@ -213,17 +213,17 @@
   },
   {
    "matchup": "NJD @ UTA",
-   "home_win_prob": 0.4725,
+   "home_win_prob": 0.4738,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5,
-    "away_prob": 0.5,
+    "home_prob": 0.5026,
+    "away_prob": 0.4974,
     "books": 5
    },
    "model_home_win_prob": 0.445,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4813,
+   "previous_home_win_prob": 0.4826,
    "home_pillars": {
     "p1_form": 4.425,
     "p2_absence": -1.829,
@@ -243,17 +243,17 @@
   },
   {
    "matchup": "PHI @ SEA",
-   "home_win_prob": 0.4827,
+   "home_win_prob": 0.483,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4463,
-    "away_prob": 0.5537,
+    "home_prob": 0.4469,
+    "away_prob": 0.5531,
     "books": 6
    },
    "model_home_win_prob": 0.5191,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4883,
+   "previous_home_win_prob": 0.4886,
    "home_pillars": {
     "p1_form": -15.358,
     "p2_absence": -6.481,
