@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.5",
-   "date": "2026-12-26",
-   "n": 5,
-   "utc": "2026-12-26T16:31:28Z",
-   "why": "Game-day watch: MIN goalie: Jesper Wallstedt (no report) -> Jesper Wallstedt (Confirmed), reported by Michael Russo",
-   "changes": [
-    "MIN goalie: Jesper Wallstedt (projected) to Jesper Wallstedt (confirmed)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Brandon Hagel (TBL)",
-    "Injury list: 6 more changes"
-   ]
-  },
-  {
    "id": "2026-12-26.6",
    "date": "2026-12-26",
    "n": 6,
@@ -892,6 +875,16 @@
     "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
     "Injury list: removed Teuvo Teravainen (CHI)",
     "Lines changed: CBJ, COL"
+   ]
+  },
+  {
+   "id": "2026-12-29.12",
+   "date": "2026-12-29",
+   "n": 12,
+   "utc": "2026-12-29T18:16:38Z",
+   "why": "Game-day watch: UTA goalie: Karel Vejmelka (no report) -> Karel Vejmelka (Likely), reported by Brogan Houston",
+   "changes": [
+    "Injury list: removed Ukko-Pekka Luukkonen (BUF)"
    ]
   }
  ]
