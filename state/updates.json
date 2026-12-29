@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-23.2",
-   "date": "2026-12-23",
-   "n": 2,
-   "utc": "2026-12-23T22:46:51Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: removed Cade Webber (TOR)",
-    "Injury list: Troy Terry (ANA) DTD to OUT",
-    "Injury list: Spencer Knight (CHI) OUT to DTD"
-   ]
-  },
-  {
    "id": "2026-12-24.1",
    "date": "2026-12-24",
    "n": 1,
@@ -893,6 +881,17 @@
    "changes": [
     "NYR goalie: Joonas Korpisalo (projected) to Dylan Garand (projected)",
     "Lines changed: TBL"
+   ]
+  },
+  {
+   "id": "2026-12-29.3",
+   "date": "2026-12-29",
+   "n": 3,
+   "utc": "2026-12-29T16:01:35Z",
+   "why": "Game-day watch: PIT goalie: Sergei Murashov (no report) -> Sergei Murashov (Likely), reported by King Jemison; NYR goalie: Dylan Garand (Likely) -> Dylan Garand (Confirmed), reported by Vince Mercogliano; OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Likely), reported by TSN 1200",
+   "changes": [
+    "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)",
+    "Lines changed: BOS, OTT"
    ]
   }
  ]
