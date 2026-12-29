@@ -1,7 +1,7 @@
 {
 "season": "20262027",
-"generated": "2026-12-28",
-"count": 806,
+"generated": "2026-12-29",
+"count": 804,
 "players": [
 {
 "team": "ANA",
@@ -2778,14 +2778,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 71
-},
-{
-"team": "MIN",
-"name": "Rieger Lorenz",
-"player_id": "8483478",
-"position": "L",
-"role": "skater",
-"jersey": 61
 },
 {
 "team": "MIN",
@@ -6194,14 +6186,6 @@
 "position": "D",
 "role": "skater",
 "jersey": 77
-},
-{
-"team": "WPG",
-"name": "Domenic DiVincentiis",
-"player_id": "8483711",
-"position": "G",
-"role": "goalie",
-"jersey": 50
 },
 {
 "team": "WPG",
