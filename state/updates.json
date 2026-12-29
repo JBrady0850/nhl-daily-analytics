@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.4",
-   "date": "2026-12-26",
-   "n": 4,
-   "utc": "2026-12-26T16:16:06Z",
-   "why": "Game-day watch: MTL goalie: Jakub Dobes (no report) -> Jakub Dobes (Confirmed), reported by Eric Engels; BOS goalie: Michael DiPietro (no report) -> Michael DiPietro (Confirmed), reported by Russ Macias",
-   "changes": [
-    "MTL goalie: Jakub Dobes (projected) to Jakub Dobes (confirmed)",
-    "BOS goalie: Michael DiPietro (projected) to Michael DiPietro (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-26.5",
    "date": "2026-12-26",
    "n": 5,
@@ -891,6 +880,18 @@
     "SEA goalie: Joey Daccord (projected) to Philipp Grubauer (projected)",
     "PHI @ SEA: PHI win chance 53.9% to 51.7%",
     "Injury list: Charle-Edouard D'Astous (TBL) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-29.11",
+   "date": "2026-12-29",
+   "n": 11,
+   "utc": "2026-12-29T18:01:19Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Jet Greaves (Confirmed), reported by Dave Maetzold",
+   "changes": [
+    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
+    "Injury list: removed Teuvo Teravainen (CHI)",
+    "Lines changed: CBJ, COL"
    ]
   }
  ]
