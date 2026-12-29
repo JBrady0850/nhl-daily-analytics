@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-24.1",
-   "date": "2026-12-24",
-   "n": 1,
-   "utc": "2026-12-24T15:01:08Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Thu, Dec 24: 0 games",
-    "Lines changed: BUF, LAK, NYR, STL"
-   ]
-  },
-  {
    "id": "2026-12-24.2",
    "date": "2026-12-24",
    "n": 2,
@@ -892,6 +881,22 @@
    "changes": [
     "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)",
     "Lines changed: BOS, OTT"
+   ]
+  },
+  {
+   "id": "2026-12-29.4",
+   "date": "2026-12-29",
+   "n": 4,
+   "utc": "2026-12-29T16:04:01Z",
+   "why": "Run by hand",
+   "changes": [
+    "STL @ COL: COL win chance 61.4% to 66.0%",
+    "DET @ NYR: NYR win chance 57.1% to 61.5%",
+    "VGK @ CHI: VGK win chance 55.3% to 58.5%",
+    "CBJ @ MTL: MTL win chance 54.0% to 57.7%",
+    "TOR @ ANA pick: TOR 50.9% to ANA 51.6%",
+    "TBL goalie: Dennis Hildeby (projected) to Andrei Vasilevskiy (projected)",
+    "NSH @ TBL: NSH win chance 52.9% to 50.3%"
    ]
   }
  ]

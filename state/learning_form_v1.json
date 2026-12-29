@@ -1,0 +1,4471 @@
+{
+ "baseline": {
+  "k": 0.0261,
+  "h": 1.071,
+  "w": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "current": {
+  "k": 0.0261,
+  "h": 1.071,
+  "w": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "candidate": {
+  "k": 0.026977,
+  "h": 1.2223,
+  "w": [
+   0.987,
+   0.9981,
+   0.9762,
+   0.9387,
+   1.1
+  ]
+ },
+ "candidate_from": 575,
+ "forward": [
+  0.014399,
+  0.004048,
+  -0.012307,
+  -0.011794,
+  -0.0143,
+  -0.004467,
+  0.00931,
+  -0.006461,
+  0.014217,
+  -0.007062,
+  0.005666,
+  -0.002198,
+  0.00096,
+  0.00547,
+  0.010458,
+  0.004038,
+  0.002061,
+  -0.004845,
+  0.021211,
+  -0.000254,
+  0.000364,
+  0.003958,
+  0.003448,
+  -0.001488,
+  -0.005322,
+  -0.009278,
+  0.006894,
+  0.004404,
+  0.01342,
+  -0.015574,
+  0.012144,
+  0.014853,
+  -0.004671,
+  0.011415,
+  0.004287,
+  0.013361,
+  -0.007918,
+  -0.002624,
+  0.011759,
+  -0.00049,
+  0.009135,
+  0.008055,
+  0.005572,
+  0.00727,
+  0.004752,
+  0.01516,
+  0.002704,
+  -0.007407,
+  0.003601,
+  0.003299,
+  0.016143,
+  0.013565,
+  -0.002496,
+  -0.003593,
+  -0.002558,
+  0.024203,
+  -0.006096,
+  -0.007225,
+  0.009893,
+  0.011337,
+  0.009245,
+  -0.005584,
+  -0.000113,
+  0.001453,
+  0.001558,
+  -0.000677,
+  -0.001582,
+  0.000675,
+  0.015526,
+  0.020962,
+  0.00065,
+  0.045898,
+  0.00153,
+  -0.000107,
+  0.005728,
+  -0.005451,
+  0.007301,
+  -0.007749,
+  0.007893,
+  0.005356,
+  -0.00574,
+  0.006773,
+  0.004356,
+  0.008201,
+  -0.015103,
+  -0.01022,
+  0.016617,
+  -0.014894,
+  -0.007281,
+  -0.001235,
+  -0.008404,
+  0.003902,
+  0.009015,
+  -0.008346,
+  -0.000446,
+  -0.009394,
+  0.00796,
+  -0.014085,
+  0.037978,
+  0.012317,
+  -0.008132,
+  0.004853,
+  -0.011331,
+  -0.008946,
+  -0.001367,
+  0.010386,
+  0.008713,
+  -0.000195,
+  -0.004091,
+  -0.006904,
+  -0.011329,
+  0.020886,
+  -0.004613,
+  -0.015331,
+  -0.005022,
+  0.005935,
+  0.026389,
+  -0.012158,
+  0.005365,
+  -0.007942,
+  -0.003885,
+  0.003571,
+  -0.007841,
+  -0.012142,
+  0.028772,
+  -0.016393,
+  -0.021425,
+  0.006043,
+  0.001675,
+  0.018085,
+  0.018227,
+  0.010776,
+  0.000579,
+  0.002985,
+  0.002967,
+  0.009642,
+  0.008672,
+  -0.000908,
+  0.007598,
+  -0.016742,
+  -0.009053,
+  -0.011517,
+  -0.006535,
+  0.001563,
+  -0.002753,
+  0.003727,
+  0.00455,
+  -0.001298,
+  0.024294,
+  0.003394,
+  0.000837,
+  0.016454,
+  -0.020884,
+  0.034038,
+  0.062942,
+  -0.01242,
+  -0.015855,
+  0.00137,
+  0.00998,
+  0.000589,
+  -0.023061,
+  -0.022397,
+  0.000546,
+  -0.017173,
+  0.016094,
+  -0.005546,
+  -0.006609,
+  -0.001509,
+  0.009071,
+  -0.004892,
+  -0.011335,
+  0.01547,
+  0.027496,
+  0.012463,
+  -0.021445,
+  -0.027118,
+  -0.01103,
+  -0.007462,
+  0.007727,
+  0.022455,
+  0.013987,
+  0.00676,
+  -0.006534,
+  0.004157,
+  -0.022837,
+  -0.020695,
+  -0.008556,
+  0.003948,
+  -0.027591,
+  -0.018365,
+  -0.016247,
+  -0.012751,
+  0.023609,
+  -0.002001,
+  0.000217,
+  0.000671,
+  0.013086,
+  0.012205,
+  0.00575,
+  -0.01282,
+  -0.021502,
+  0.006656,
+  -0.017956,
+  0.005319,
+  0.000825,
+  -0.004079,
+  -0.013635,
+  -0.019172,
+  -0.009233,
+  0.015559,
+  -0.026476,
+  -0.020385,
+  -0.010815,
+  0.004594,
+  -0.011319,
+  0.015138,
+  0.010521,
+  -0.003563,
+  -0.001507,
+  -0.000525,
+  -0.018706,
+  -0.026615,
+  0.005484,
+  -0.01673,
+  -0.011252,
+  0.042112,
+  -0.014578,
+  0.012633,
+  -0.012563,
+  -0.00227,
+  -0.002423,
+  -0.006627,
+  0.001031,
+  0.007968,
+  -0.021083,
+  0.054957,
+  -0.022261,
+  -0.006296,
+  -0.008273,
+  0.002738,
+  -0.007727,
+  -0.016691,
+  -0.010055,
+  -0.00723,
+  -0.011616,
+  0.016281,
+  0.009075,
+  -0.001824,
+  -0.004179,
+  0.006389,
+  0.002337,
+  -0.018369,
+  0.000951,
+  0.001382,
+  -0.009117,
+  -0.009212,
+  0.011905,
+  0.004526,
+  -0.00196,
+  -0.002625,
+  0.022635,
+  -0.009941,
+  0.019633,
+  -0.004836,
+  -0.009768,
+  0.000517,
+  0.01478,
+  0.004626,
+  -0.008725,
+  -0.010161,
+  -0.004201,
+  -0.011443,
+  -0.004605,
+  0.008295,
+  -0.010174,
+  -0.006723,
+  0.01832,
+  -0.00264,
+  0.007102,
+  0.000584,
+  0.003999,
+  -0.003133,
+  -0.001408,
+  -0.004469,
+  -0.00184,
+  0.002166,
+  0.025515,
+  0.012861,
+  -0.012434,
+  0.0316,
+  0.001436,
+  0.000903,
+  -0.004434,
+  -0.006858,
+  -0.001859,
+  -0.00491,
+  -0.011575,
+  -0.0073,
+  0.003321,
+  0.002254
+ ],
+ "next_at": 580,
+ "history": [
+  {
+   "cycle": 1,
+   "utc": "2026-10-02 14:00",
+   "games": 16,
+   "new_games_scored": 0,
+   "accepted": false,
+   "reason": "first candidate proposed; it is tested on the games that settle from now on",
+   "forward": {
+    "games": 0,
+    "mean_gain": null,
+    "t": null,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": null,
+   "candidate": {
+    "k": 0.024521,
+    "h": 1.3936,
+    "w": [
+     1.0902,
+     0.9,
+     1.0644,
+     0.9323,
+     1.0131
+    ]
+   },
+   "raw_fit": {
+    "k": 0.022797,
+    "h": 1.7966,
+    "w": [
+     1.2029,
+     0.775,
+     1.1449,
+     0.8477,
+     1.0295
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6966,
+     "brier": 0.2523,
+     "accuracy": 0.5
+    },
+    "candidate": {
+     "log_loss": 0.6925,
+     "brier": 0.2502,
+     "accuracy": 0.5
+    },
+    "baseline": {
+     "log_loss": 0.6966,
+     "brier": 0.2523,
+     "accuracy": 0.5
+    }
+   }
+  },
+  {
+   "cycle": 2,
+   "utc": "2026-10-03 14:00",
+   "games": 21,
+   "new_games_scored": 5,
+   "accepted": false,
+   "reason": "candidate scored on 5 of the 40 unseen games required; kept the settings in use",
+   "forward": {
+    "games": 5,
+    "mean_gain": 0.00124,
+    "t": -0.17,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.024521,
+    "h": 1.3936,
+    "w": [
+     1.0902,
+     0.9,
+     1.0644,
+     0.9323,
+     1.0131
+    ]
+   },
+   "candidate": {
+    "k": 0.02443,
+    "h": 0.8107,
+    "w": [
+     1.0453,
+     0.9,
+     1.0683,
+     1.0235,
+     0.9629
+    ]
+   },
+   "raw_fit": {
+    "k": 0.018829,
+    "h": -0.3996,
+    "w": [
+     1.2558,
+     0.435,
+     1.3862,
+     1.1329,
+     0.7902
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.7287,
+     "brier": 0.2678,
+     "accuracy": 0.4286
+    },
+    "candidate": {
+     "log_loss": 0.7237,
+     "brier": 0.2653,
+     "accuracy": 0.4762
+    },
+    "baseline": {
+     "log_loss": 0.7287,
+     "brier": 0.2678,
+     "accuracy": 0.4286
+    }
+   }
+  },
+  {
+   "cycle": 3,
+   "utc": "2026-10-04 14:00",
+   "games": 34,
+   "new_games_scored": 13,
+   "accepted": false,
+   "reason": "candidate scored on 18 of the 40 unseen games required; kept the settings in use",
+   "forward": {
+    "games": 18,
+    "mean_gain": -0.00411,
+    "t": 1.73,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.02443,
+    "h": 0.8107,
+    "w": [
+     1.0453,
+     0.9,
+     1.0683,
+     1.0235,
+     0.9629
+    ]
+   },
+   "candidate": {
+    "k": 0.025564,
+    "h": 1.2665,
+    "w": [
+     1.0524,
+     0.9,
+     1.021,
+     0.967,
+     1.0597
+    ]
+   },
+   "raw_fit": {
+    "k": 0.023429,
+    "h": 2.134,
+    "w": [
+     1.2848,
+     0.4563,
+     1.114,
+     0.8204,
+     1.3245
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6715,
+     "brier": 0.2398,
+     "accuracy": 0.5882
+    },
+    "candidate": {
+     "log_loss": 0.6693,
+     "brier": 0.2388,
+     "accuracy": 0.5882
+    },
+    "baseline": {
+     "log_loss": 0.6715,
+     "brier": 0.2398,
+     "accuracy": 0.5882
+    }
+   }
+  },
+  {
+   "cycle": 4,
+   "utc": "2026-10-06 14:00",
+   "games": 43,
+   "new_games_scored": 9,
+   "accepted": false,
+   "reason": "candidate scored on 27 of the 40 unseen games required; kept the settings in use",
+   "forward": {
+    "games": 27,
+    "mean_gain": -0.00302,
+    "t": 1.64,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.025564,
+    "h": 1.2665,
+    "w": [
+     1.0524,
+     0.9,
+     1.021,
+     0.967,
+     1.0597
+    ]
+   },
+   "candidate": {
+    "k": 0.02556,
+    "h": 1.4021,
+    "w": [
+     1.0586,
+     0.9,
+     1.0211,
+     0.9378,
+     1.0824
+    ]
+   },
+   "raw_fit": {
+    "k": 0.024216,
+    "h": 2.2916,
+    "w": [
+     1.2161,
+     0.6314,
+     1.0778,
+     0.7709,
+     1.3039
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.666,
+     "brier": 0.2373,
+     "accuracy": 0.5814
+    },
+    "candidate": {
+     "log_loss": 0.664,
+     "brier": 0.2363,
+     "accuracy": 0.5814
+    },
+    "baseline": {
+     "log_loss": 0.666,
+     "brier": 0.2373,
+     "accuracy": 0.5814
+    }
+   }
+  },
+  {
+   "cycle": 5,
+   "utc": "2026-10-07 14:00",
+   "games": 52,
+   "new_games_scored": 9,
+   "accepted": false,
+   "reason": "candidate scored on 36 of the 40 unseen games required; kept the settings in use",
+   "forward": {
+    "games": 36,
+    "mean_gain": -0.00129,
+    "t": 0.73,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.02556,
+    "h": 1.4021,
+    "w": [
+     1.0586,
+     0.9,
+     1.0211,
+     0.9378,
+     1.0824
+    ]
+   },
+   "candidate": {
+    "k": 0.025726,
+    "h": 1.4656,
+    "w": [
+     1.0515,
+     0.9502,
+     1.0145,
+     0.9,
+     1.0837
+    ]
+   },
+   "raw_fit": {
+    "k": 0.024454,
+    "h": 2.897,
+    "w": [
+     1.2382,
+     0.7698,
+     1.0673,
+     0.5372,
+     1.3875
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6685,
+     "brier": 0.2383,
+     "accuracy": 0.5962
+    },
+    "candidate": {
+     "log_loss": 0.6658,
+     "brier": 0.237,
+     "accuracy": 0.5962
+    },
+    "baseline": {
+     "log_loss": 0.6685,
+     "brier": 0.2383,
+     "accuracy": 0.5962
+    }
+   }
+  },
+  {
+   "cycle": 6,
+   "utc": "2026-10-09 14:00",
+   "games": 65,
+   "new_games_scored": 13,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 49 unseen games (0.7 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 49,
+    "mean_gain": -0.00099,
+    "t": 0.65,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.025726,
+    "h": 1.4656,
+    "w": [
+     1.0515,
+     0.9502,
+     1.0145,
+     0.9,
+     1.0837
+    ]
+   },
+   "candidate": {
+    "k": 0.025665,
+    "h": 1.571,
+    "w": [
+     1.046,
+     0.9046,
+     1.0169,
+     0.9675,
+     1.065
+    ]
+   },
+   "raw_fit": {
+    "k": 0.023848,
+    "h": 3.8588,
+    "w": [
+     1.2564,
+     0.4683,
+     1.0945,
+     0.8185,
+     1.3624
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6615,
+     "brier": 0.2349,
+     "accuracy": 0.6154
+    },
+    "candidate": {
+     "log_loss": 0.6595,
+     "brier": 0.234,
+     "accuracy": 0.6154
+    },
+    "baseline": {
+     "log_loss": 0.6615,
+     "brier": 0.2349,
+     "accuracy": 0.6154
+    }
+   }
+  },
+  {
+   "cycle": 7,
+   "utc": "2026-10-11 14:00",
+   "games": 83,
+   "new_games_scored": 18,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 67 unseen games (0.6 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 67,
+    "mean_gain": -0.00077,
+    "t": 0.64,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.025665,
+    "h": 1.571,
+    "w": [
+     1.046,
+     0.9046,
+     1.0169,
+     0.9675,
+     1.065
+    ]
+   },
+   "candidate": {
+    "k": 0.025741,
+    "h": 1.571,
+    "w": [
+     1.0439,
+     0.9367,
+     1.014,
+     0.9399,
+     1.0655
+    ]
+   },
+   "raw_fit": {
+    "k": 0.024394,
+    "h": 3.5752,
+    "w": [
+     1.22,
+     0.683,
+     1.0699,
+     0.6988,
+     1.3282
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6607,
+     "brier": 0.2345,
+     "accuracy": 0.5904
+    },
+    "candidate": {
+     "log_loss": 0.6591,
+     "brier": 0.2338,
+     "accuracy": 0.5904
+    },
+    "baseline": {
+     "log_loss": 0.6607,
+     "brier": 0.2345,
+     "accuracy": 0.5904
+    }
+   }
+  },
+  {
+   "cycle": 8,
+   "utc": "2026-10-14 14:00",
+   "games": 105,
+   "new_games_scored": 22,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 89 unseen games (1.0 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 89,
+    "mean_gain": -0.00107,
+    "t": 1.03,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.025741,
+    "h": 1.571,
+    "w": [
+     1.0439,
+     0.9367,
+     1.014,
+     0.9399,
+     1.0655
+    ]
+   },
+   "candidate": {
+    "k": 0.026966,
+    "h": 1.571,
+    "w": [
+     1.014,
+     0.9947,
+     0.9679,
+     0.9499,
+     1.0736
+    ]
+   },
+   "raw_fit": {
+    "k": 0.02877,
+    "h": 2.5152,
+    "w": [
+     1.0404,
+     0.9847,
+     0.9072,
+     0.8552,
+     1.2125
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6514,
+     "brier": 0.2302,
+     "accuracy": 0.5714
+    },
+    "candidate": {
+     "log_loss": 0.6501,
+     "brier": 0.2297,
+     "accuracy": 0.5714
+    },
+    "baseline": {
+     "log_loss": 0.6514,
+     "brier": 0.2302,
+     "accuracy": 0.5714
+    }
+   }
+  },
+  {
+   "cycle": 9,
+   "utc": "2026-10-16 14:00",
+   "games": 118,
+   "new_games_scored": 13,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 102 unseen games (0.4 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 102,
+    "mean_gain": -0.00036,
+    "t": 0.37,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026966,
+    "h": 1.571,
+    "w": [
+     1.014,
+     0.9947,
+     0.9679,
+     0.9499,
+     1.0736
+    ]
+   },
+   "candidate": {
+    "k": 0.026391,
+    "h": 1.571,
+    "w": [
+     1.0263,
+     0.9916,
+     0.989,
+     0.9412,
+     1.0519
+    ]
+   },
+   "raw_fit": {
+    "k": 0.027604,
+    "h": 3.5382,
+    "w": [
+     1.13,
+     0.9586,
+     0.9455,
+     0.71,
+     1.2559
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.652,
+     "brier": 0.2305,
+     "accuracy": 0.5763
+    },
+    "candidate": {
+     "log_loss": 0.6505,
+     "brier": 0.2298,
+     "accuracy": 0.5678
+    },
+    "baseline": {
+     "log_loss": 0.652,
+     "brier": 0.2305,
+     "accuracy": 0.5763
+    }
+   }
+  },
+  {
+   "cycle": 10,
+   "utc": "2026-10-17 14:00",
+   "games": 120,
+   "new_games_scored": 2,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 104 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 104,
+    "mean_gain": -0.00026,
+    "t": 0.27,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026391,
+    "h": 1.571,
+    "w": [
+     1.0263,
+     0.9916,
+     0.989,
+     0.9412,
+     1.0519
+    ]
+   },
+   "candidate": {
+    "k": 0.026546,
+    "h": 1.571,
+    "w": [
+     1.0236,
+     1.0297,
+     0.9832,
+     0.9193,
+     1.0441
+    ]
+   },
+   "raw_fit": {
+    "k": 0.028313,
+    "h": 3.3957,
+    "w": [
+     1.1098,
+     1.1383,
+     0.9219,
+     0.625,
+     1.205
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6507,
+     "brier": 0.2298,
+     "accuracy": 0.5833
+    },
+    "candidate": {
+     "log_loss": 0.649,
+     "brier": 0.2291,
+     "accuracy": 0.575
+    },
+    "baseline": {
+     "log_loss": 0.6507,
+     "brier": 0.2298,
+     "accuracy": 0.5833
+    }
+   }
+  },
+  {
+   "cycle": 11,
+   "utc": "2026-10-18 14:00",
+   "games": 134,
+   "new_games_scored": 14,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 118 unseen games (0.1 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 118,
+    "mean_gain": -6e-05,
+    "t": 0.07,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026546,
+    "h": 1.571,
+    "w": [
+     1.0236,
+     1.0297,
+     0.9832,
+     0.9193,
+     1.0441
+    ]
+   },
+   "candidate": {
+    "k": 0.026641,
+    "h": 1.571,
+    "w": [
+     1.0096,
+     1.0437,
+     0.9797,
+     0.9436,
+     1.0234
+    ]
+   },
+   "raw_fit": {
+    "k": 0.029448,
+    "h": 3.8707,
+    "w": [
+     1.0537,
+     1.2445,
+     0.8863,
+     0.6844,
+     1.1311
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6485,
+     "brier": 0.2288,
+     "accuracy": 0.5896
+    },
+    "candidate": {
+     "log_loss": 0.647,
+     "brier": 0.2281,
+     "accuracy": 0.5821
+    },
+    "baseline": {
+     "log_loss": 0.6485,
+     "brier": 0.2288,
+     "accuracy": 0.5896
+    }
+   }
+  },
+  {
+   "cycle": 12,
+   "utc": "2026-10-20 14:00",
+   "games": 140,
+   "new_games_scored": 6,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 124 unseen games (0.0 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 124,
+    "mean_gain": -2e-05,
+    "t": 0.02,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026641,
+    "h": 1.571,
+    "w": [
+     1.0096,
+     1.0437,
+     0.9797,
+     0.9436,
+     1.0234
+    ]
+   },
+   "candidate": {
+    "k": 0.026508,
+    "h": 1.571,
+    "w": [
+     0.9984,
+     1.0004,
+     0.9846,
+     0.9749,
+     1.0417
+    ]
+   },
+   "raw_fit": {
+    "k": 0.029635,
+    "h": 4.9474,
+    "w": [
+     0.9875,
+     1.0033,
+     0.8807,
+     0.8052,
+     1.3233
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.653,
+     "brier": 0.2308,
+     "accuracy": 0.5857
+    },
+    "candidate": {
+     "log_loss": 0.6518,
+     "brier": 0.2303,
+     "accuracy": 0.5857
+    },
+    "baseline": {
+     "log_loss": 0.653,
+     "brier": 0.2308,
+     "accuracy": 0.5857
+    }
+   }
+  },
+  {
+   "cycle": 13,
+   "utc": "2026-10-21 14:00",
+   "games": 151,
+   "new_games_scored": 11,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 135 unseen games (0.0 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 135,
+    "mean_gain": -1e-05,
+    "t": 0.01,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026508,
+    "h": 1.571,
+    "w": [
+     0.9984,
+     1.0004,
+     0.9846,
+     0.9749,
+     1.0417
+    ]
+   },
+   "candidate": {
+    "k": 0.026422,
+    "h": 1.571,
+    "w": [
+     1.0008,
+     0.9913,
+     0.9878,
+     0.9918,
+     1.0283
+    ]
+   },
+   "raw_fit": {
+    "k": 0.028988,
+    "h": 5.1638,
+    "w": [
+     1.0067,
+     0.9289,
+     0.9004,
+     0.9326,
+     1.2315
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6534,
+     "brier": 0.2311,
+     "accuracy": 0.5828
+    },
+    "candidate": {
+     "log_loss": 0.6523,
+     "brier": 0.2306,
+     "accuracy": 0.5828
+    },
+    "baseline": {
+     "log_loss": 0.6534,
+     "brier": 0.2311,
+     "accuracy": 0.5828
+    }
+   }
+  },
+  {
+   "cycle": 14,
+   "utc": "2026-10-23 14:00",
+   "games": 165,
+   "new_games_scored": 14,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 149 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 149,
+    "mean_gain": 0.00021,
+    "t": -0.26,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026422,
+    "h": 1.571,
+    "w": [
+     1.0008,
+     0.9913,
+     0.9878,
+     0.9918,
+     1.0283
+    ]
+   },
+   "candidate": {
+    "k": 0.026182,
+    "h": 1.571,
+    "w": [
+     1.0014,
+     0.9519,
+     0.9969,
+     1.0102,
+     1.0396
+    ]
+   },
+   "raw_fit": {
+    "k": 0.027042,
+    "h": 6.6358,
+    "w": [
+     1.0158,
+     0.465,
+     0.9652,
+     1.1133,
+     1.4407
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6631,
+     "brier": 0.2358,
+     "accuracy": 0.5636
+    },
+    "candidate": {
+     "log_loss": 0.6618,
+     "brier": 0.2352,
+     "accuracy": 0.5576
+    },
+    "baseline": {
+     "log_loss": 0.6631,
+     "brier": 0.2358,
+     "accuracy": 0.5636
+    }
+   }
+  },
+  {
+   "cycle": 15,
+   "utc": "2026-10-25 14:19",
+   "games": 179,
+   "new_games_scored": 14,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 163 unseen games (0.6 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 163,
+    "mean_gain": 0.00048,
+    "t": -0.63,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026182,
+    "h": 1.571,
+    "w": [
+     1.0014,
+     0.9519,
+     0.9969,
+     1.0102,
+     1.0396
+    ]
+   },
+   "candidate": {
+    "k": 0.026071,
+    "h": 1.571,
+    "w": [
+     1.0119,
+     0.9325,
+     1.0011,
+     1.0078,
+     1.0467
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6615,
+     "brier": 0.235,
+     "accuracy": 0.5642
+    },
+    "candidate": {
+     "log_loss": 0.6599,
+     "brier": 0.2343,
+     "accuracy": 0.5587
+    },
+    "baseline": {
+     "log_loss": 0.6615,
+     "brier": 0.235,
+     "accuracy": 0.5642
+    }
+   }
+  },
+  {
+   "cycle": 16,
+   "utc": "2026-10-26 14:00",
+   "games": 184,
+   "new_games_scored": 5,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 168 unseen games (0.6 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 168,
+    "mean_gain": 0.00045,
+    "t": -0.61,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026071,
+    "h": 1.571,
+    "w": [
+     1.0119,
+     0.9325,
+     1.0011,
+     1.0078,
+     1.0467
+    ]
+   },
+   "candidate": {
+    "k": 0.025978,
+    "h": 1.571,
+    "w": [
+     1.0184,
+     0.9408,
+     1.0047,
+     1.0074,
+     1.0287
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6586,
+     "brier": 0.2336,
+     "accuracy": 0.5707
+    },
+    "candidate": {
+     "log_loss": 0.6571,
+     "brier": 0.2329,
+     "accuracy": 0.5652
+    },
+    "baseline": {
+     "log_loss": 0.6586,
+     "brier": 0.2336,
+     "accuracy": 0.5707
+    }
+   }
+  },
+  {
+   "cycle": 17,
+   "utc": "2026-10-28 14:00",
+   "games": 198,
+   "new_games_scored": 14,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 182 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 182,
+    "mean_gain": 0.0002,
+    "t": -0.28,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.025978,
+    "h": 1.571,
+    "w": [
+     1.0184,
+     0.9408,
+     1.0047,
+     1.0074,
+     1.0287
+    ]
+   },
+   "candidate": {
+    "k": 0.026105,
+    "h": 1.571,
+    "w": [
+     1.0183,
+     0.9247,
+     0.9998,
+     1.0103,
+     1.0469
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6588,
+     "brier": 0.2337,
+     "accuracy": 0.5758
+    },
+    "candidate": {
+     "log_loss": 0.6575,
+     "brier": 0.2331,
+     "accuracy": 0.5707
+    },
+    "baseline": {
+     "log_loss": 0.6588,
+     "brier": 0.2337,
+     "accuracy": 0.5758
+    }
+   }
+  },
+  {
+   "cycle": 18,
+   "utc": "2026-10-29 14:00",
+   "games": 202,
+   "new_games_scored": 4,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 186 unseen games (0.5 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 186,
+    "mean_gain": 0.00036,
+    "t": -0.52,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026105,
+    "h": 1.571,
+    "w": [
+     1.0183,
+     0.9247,
+     0.9998,
+     1.0103,
+     1.0469
+    ]
+   },
+   "candidate": {
+    "k": 0.026227,
+    "h": 1.571,
+    "w": [
+     1.0104,
+     0.927,
+     0.9952,
+     1.0029,
+     1.0645
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.66,
+     "brier": 0.2342,
+     "accuracy": 0.5693
+    },
+    "candidate": {
+     "log_loss": 0.6585,
+     "brier": 0.2336,
+     "accuracy": 0.5693
+    },
+    "baseline": {
+     "log_loss": 0.66,
+     "brier": 0.2342,
+     "accuracy": 0.5693
+    }
+   }
+  },
+  {
+   "cycle": 19,
+   "utc": "2026-10-30 14:00",
+   "games": 213,
+   "new_games_scored": 11,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 197 unseen games (0.5 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 197,
+    "mean_gain": 0.0003,
+    "t": -0.45,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026227,
+    "h": 1.571,
+    "w": [
+     1.0104,
+     0.927,
+     0.9952,
+     1.0029,
+     1.0645
+    ]
+   },
+   "candidate": {
+    "k": 0.026092,
+    "h": 1.571,
+    "w": [
+     1.0159,
+     0.9333,
+     1.0003,
+     0.9928,
+     1.0577
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6609,
+     "brier": 0.2346,
+     "accuracy": 0.5728
+    },
+    "candidate": {
+     "log_loss": 0.6595,
+     "brier": 0.234,
+     "accuracy": 0.5775
+    },
+    "baseline": {
+     "log_loss": 0.6609,
+     "brier": 0.2346,
+     "accuracy": 0.5728
+    }
+   }
+  },
+  {
+   "cycle": 20,
+   "utc": "2026-11-01 15:00",
+   "games": 226,
+   "new_games_scored": 13,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 210 unseen games (0.5 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 210,
+    "mean_gain": 0.00034,
+    "t": -0.54,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026092,
+    "h": 1.571,
+    "w": [
+     1.0159,
+     0.9333,
+     1.0003,
+     0.9928,
+     1.0577
+    ]
+   },
+   "candidate": {
+    "k": 0.026267,
+    "h": 1.571,
+    "w": [
+     1.0136,
+     0.9153,
+     0.9936,
+     1.0015,
+     1.0759
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6572,
+     "brier": 0.2328,
+     "accuracy": 0.5796
+    },
+    "candidate": {
+     "log_loss": 0.6557,
+     "brier": 0.2322,
+     "accuracy": 0.5841
+    },
+    "baseline": {
+     "log_loss": 0.6572,
+     "brier": 0.2328,
+     "accuracy": 0.5796
+    }
+   }
+  },
+  {
+   "cycle": 21,
+   "utc": "2026-11-02 15:00",
+   "games": 231,
+   "new_games_scored": 5,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 215 unseen games (0.6 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 215,
+    "mean_gain": 0.00038,
+    "t": -0.6,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026267,
+    "h": 1.571,
+    "w": [
+     1.0136,
+     0.9153,
+     0.9936,
+     1.0015,
+     1.0759
+    ]
+   },
+   "candidate": {
+    "k": 0.02616,
+    "h": 1.571,
+    "w": [
+     1.0178,
+     0.9142,
+     0.9977,
+     1.0015,
+     1.0689
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6575,
+     "brier": 0.233,
+     "accuracy": 0.5758
+    },
+    "candidate": {
+     "log_loss": 0.6561,
+     "brier": 0.2324,
+     "accuracy": 0.5801
+    },
+    "baseline": {
+     "log_loss": 0.6575,
+     "brier": 0.233,
+     "accuracy": 0.5758
+    }
+   }
+  },
+  {
+   "cycle": 22,
+   "utc": "2026-11-04 15:00",
+   "games": 246,
+   "new_games_scored": 15,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 230 unseen games (0.5 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 230,
+    "mean_gain": 0.0003,
+    "t": -0.5,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.02616,
+    "h": 1.571,
+    "w": [
+     1.0178,
+     0.9142,
+     0.9977,
+     1.0015,
+     1.0689
+    ]
+   },
+   "candidate": {
+    "k": 0.026254,
+    "h": 1.571,
+    "w": [
+     1.0179,
+     0.9174,
+     0.9941,
+     0.9911,
+     1.0795
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6581,
+     "brier": 0.2333,
+     "accuracy": 0.5813
+    },
+    "candidate": {
+     "log_loss": 0.6567,
+     "brier": 0.2326,
+     "accuracy": 0.5854
+    },
+    "baseline": {
+     "log_loss": 0.6581,
+     "brier": 0.2333,
+     "accuracy": 0.5813
+    }
+   }
+  },
+  {
+   "cycle": 23,
+   "utc": "2026-11-05 15:00",
+   "games": 250,
+   "new_games_scored": 4,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 234 unseen games (0.7 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 234,
+    "mean_gain": 0.0004,
+    "t": -0.66,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026254,
+    "h": 1.571,
+    "w": [
+     1.0179,
+     0.9174,
+     0.9941,
+     0.9911,
+     1.0795
+    ]
+   },
+   "candidate": {
+    "k": 0.026172,
+    "h": 1.571,
+    "w": [
+     1.0215,
+     0.9143,
+     0.9972,
+     0.9815,
+     1.0855
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6587,
+     "brier": 0.2336,
+     "accuracy": 0.58
+    },
+    "candidate": {
+     "log_loss": 0.6572,
+     "brier": 0.2329,
+     "accuracy": 0.58
+    },
+    "baseline": {
+     "log_loss": 0.6587,
+     "brier": 0.2336,
+     "accuracy": 0.58
+    }
+   }
+  },
+  {
+   "cycle": 24,
+   "utc": "2026-11-06 15:00",
+   "games": 261,
+   "new_games_scored": 11,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 245 unseen games (0.6 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 245,
+    "mean_gain": 0.00034,
+    "t": -0.58,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026172,
+    "h": 1.571,
+    "w": [
+     1.0215,
+     0.9143,
+     0.9972,
+     0.9815,
+     1.0855
+    ]
+   },
+   "candidate": {
+    "k": 0.026222,
+    "h": 1.571,
+    "w": [
+     1.0177,
+     0.9283,
+     0.9953,
+     0.971,
+     1.0876
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6596,
+     "brier": 0.234,
+     "accuracy": 0.5785
+    },
+    "candidate": {
+     "log_loss": 0.6582,
+     "brier": 0.2334,
+     "accuracy": 0.5824
+    },
+    "baseline": {
+     "log_loss": 0.6596,
+     "brier": 0.234,
+     "accuracy": 0.5785
+    }
+   }
+  },
+  {
+   "cycle": 25,
+   "utc": "2026-11-08 15:00",
+   "games": 276,
+   "new_games_scored": 15,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 260 unseen games (0.8 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 260,
+    "mean_gain": 0.00045,
+    "t": -0.79,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026222,
+    "h": 1.571,
+    "w": [
+     1.0177,
+     0.9283,
+     0.9953,
+     0.971,
+     1.0876
+    ]
+   },
+   "candidate": {
+    "k": 0.026314,
+    "h": 1.571,
+    "w": [
+     1.0191,
+     0.9363,
+     0.9919,
+     0.9615,
+     1.0913
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6564,
+     "brier": 0.2325,
+     "accuracy": 0.5833
+    },
+    "candidate": {
+     "log_loss": 0.6549,
+     "brier": 0.2318,
+     "accuracy": 0.5906
+    },
+    "baseline": {
+     "log_loss": 0.6564,
+     "brier": 0.2325,
+     "accuracy": 0.5833
+    }
+   }
+  },
+  {
+   "cycle": 26,
+   "utc": "2026-11-09 15:00",
+   "games": 282,
+   "new_games_scored": 6,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 266 unseen games (1.0 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 266,
+    "mean_gain": 0.00055,
+    "t": -0.98,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026314,
+    "h": 1.571,
+    "w": [
+     1.0191,
+     0.9363,
+     0.9919,
+     0.9615,
+     1.0913
+    ]
+   },
+   "candidate": {
+    "k": 0.026486,
+    "h": 1.5209,
+    "w": [
+     1.0089,
+     0.9475,
+     0.9854,
+     0.9582,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6562,
+     "brier": 0.2324,
+     "accuracy": 0.5851
+    },
+    "candidate": {
+     "log_loss": 0.6547,
+     "brier": 0.2317,
+     "accuracy": 0.5922
+    },
+    "baseline": {
+     "log_loss": 0.6562,
+     "brier": 0.2324,
+     "accuracy": 0.5851
+    }
+   }
+  },
+  {
+   "cycle": 27,
+   "utc": "2026-11-11 15:00",
+   "games": 292,
+   "new_games_scored": 10,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 276 unseen games (0.8 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 276,
+    "mean_gain": 0.00043,
+    "t": -0.79,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026486,
+    "h": 1.5209,
+    "w": [
+     1.0089,
+     0.9475,
+     0.9854,
+     0.9582,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.026623,
+    "h": 1.5615,
+    "w": [
+     1.0063,
+     0.9575,
+     0.9804,
+     0.9559,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6564,
+     "brier": 0.2325,
+     "accuracy": 0.589
+    },
+    "candidate": {
+     "log_loss": 0.6549,
+     "brier": 0.2318,
+     "accuracy": 0.5959
+    },
+    "baseline": {
+     "log_loss": 0.6564,
+     "brier": 0.2325,
+     "accuracy": 0.589
+    }
+   }
+  },
+  {
+   "cycle": 28,
+   "utc": "2026-11-13 15:00",
+   "games": 309,
+   "new_games_scored": 17,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 293 unseen games (0.4 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 293,
+    "mean_gain": 0.00023,
+    "t": -0.44,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026623,
+    "h": 1.5615,
+    "w": [
+     1.0063,
+     0.9575,
+     0.9804,
+     0.9559,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.026865,
+    "h": 1.5144,
+    "w": [
+     1.0005,
+     0.9642,
+     0.9715,
+     0.9638,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.656,
+     "brier": 0.2323,
+     "accuracy": 0.5858
+    },
+    "candidate": {
+     "log_loss": 0.6548,
+     "brier": 0.2317,
+     "accuracy": 0.589
+    },
+    "baseline": {
+     "log_loss": 0.656,
+     "brier": 0.2323,
+     "accuracy": 0.5858
+    }
+   }
+  },
+  {
+   "cycle": 29,
+   "utc": "2026-11-14 15:00",
+   "games": 311,
+   "new_games_scored": 2,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 295 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 295,
+    "mean_gain": 0.00017,
+    "t": -0.32,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026865,
+    "h": 1.5144,
+    "w": [
+     1.0005,
+     0.9642,
+     0.9715,
+     0.9638,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.02688,
+    "h": 1.4771,
+    "w": [
+     0.9998,
+     0.9583,
+     0.971,
+     0.9708,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6562,
+     "brier": 0.2324,
+     "accuracy": 0.5852
+    },
+    "candidate": {
+     "log_loss": 0.655,
+     "brier": 0.2318,
+     "accuracy": 0.5884
+    },
+    "baseline": {
+     "log_loss": 0.6562,
+     "brier": 0.2324,
+     "accuracy": 0.5852
+    }
+   }
+  },
+  {
+   "cycle": 30,
+   "utc": "2026-11-15 15:00",
+   "games": 325,
+   "new_games_scored": 14,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 300 unseen games (0.0 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": 1e-05,
+    "t": -0.03,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.02688,
+    "h": 1.4771,
+    "w": [
+     0.9998,
+     0.9583,
+     0.971,
+     0.9708,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.027295,
+    "h": 1.2575,
+    "w": [
+     0.9816,
+     0.9836,
+     0.9562,
+     0.9786,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6544,
+     "brier": 0.2315,
+     "accuracy": 0.5908
+    },
+    "candidate": {
+     "log_loss": 0.6535,
+     "brier": 0.2311,
+     "accuracy": 0.5938
+    },
+    "baseline": {
+     "log_loss": 0.6544,
+     "brier": 0.2315,
+     "accuracy": 0.5908
+    }
+   }
+  },
+  {
+   "cycle": 31,
+   "utc": "2026-11-16 15:00",
+   "games": 330,
+   "new_games_scored": 5,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 300 unseen games (0.1 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": 4e-05,
+    "t": -0.07,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027295,
+    "h": 1.2575,
+    "w": [
+     0.9816,
+     0.9836,
+     0.9562,
+     0.9786,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.027202,
+    "h": 1.314,
+    "w": [
+     0.9864,
+     0.9786,
+     0.9595,
+     0.9755,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6562,
+     "brier": 0.2324,
+     "accuracy": 0.5879
+    },
+    "candidate": {
+     "log_loss": 0.6553,
+     "brier": 0.232,
+     "accuracy": 0.5909
+    },
+    "baseline": {
+     "log_loss": 0.6562,
+     "brier": 0.2324,
+     "accuracy": 0.5879
+    }
+   }
+  },
+  {
+   "cycle": 32,
+   "utc": "2026-11-18 15:00",
+   "games": 343,
+   "new_games_scored": 13,
+   "accepted": false,
+   "reason": "candidate ahead of the settings in use on 300 unseen games (0.1 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": 7e-05,
+    "t": -0.14,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027202,
+    "h": 1.314,
+    "w": [
+     0.9864,
+     0.9786,
+     0.9595,
+     0.9755,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.027209,
+    "h": 1.356,
+    "w": [
+     0.9792,
+     0.9982,
+     0.9592,
+     0.9633,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6606,
+     "brier": 0.2345,
+     "accuracy": 0.5802
+    },
+    "candidate": {
+     "log_loss": 0.6598,
+     "brier": 0.2342,
+     "accuracy": 0.5831
+    },
+    "baseline": {
+     "log_loss": 0.6606,
+     "brier": 0.2345,
+     "accuracy": 0.5802
+    }
+   }
+  },
+  {
+   "cycle": 33,
+   "utc": "2026-11-20 15:00",
+   "games": 358,
+   "new_games_scored": 15,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.5 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00024,
+    "t": 0.45,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027209,
+    "h": 1.356,
+    "w": [
+     0.9792,
+     0.9982,
+     0.9592,
+     0.9633,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.026971,
+    "h": 1.5501,
+    "w": [
+     1.0114,
+     0.974,
+     0.9677,
+     0.9469,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.664,
+     "brier": 0.2361,
+     "accuracy": 0.5754
+    },
+    "candidate": {
+     "log_loss": 0.6634,
+     "brier": 0.2358,
+     "accuracy": 0.5838
+    },
+    "baseline": {
+     "log_loss": 0.664,
+     "brier": 0.2361,
+     "accuracy": 0.5754
+    }
+   }
+  },
+  {
+   "cycle": 34,
+   "utc": "2026-11-22 15:00",
+   "games": 372,
+   "new_games_scored": 14,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.6 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.0003,
+    "t": 0.57,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026971,
+    "h": 1.5501,
+    "w": [
+     1.0114,
+     0.974,
+     0.9677,
+     0.9469,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.026992,
+    "h": 1.571,
+    "w": [
+     1.0038,
+     0.9745,
+     0.9669,
+     0.9599,
+     1.0948
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6637,
+     "brier": 0.2359,
+     "accuracy": 0.5806
+    },
+    "candidate": {
+     "log_loss": 0.6631,
+     "brier": 0.2356,
+     "accuracy": 0.586
+    },
+    "baseline": {
+     "log_loss": 0.6637,
+     "brier": 0.2359,
+     "accuracy": 0.5806
+    }
+   }
+  },
+  {
+   "cycle": 35,
+   "utc": "2026-11-24 15:00",
+   "games": 384,
+   "new_games_scored": 12,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.6 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00033,
+    "t": 0.6,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.026992,
+    "h": 1.571,
+    "w": [
+     1.0038,
+     0.9745,
+     0.9669,
+     0.9599,
+     1.0948
+    ]
+   },
+   "candidate": {
+    "k": 0.027047,
+    "h": 1.571,
+    "w": [
+     0.9952,
+     1.0816,
+     0.965,
+     0.9303,
+     1.0279
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6639,
+     "brier": 0.236,
+     "accuracy": 0.5807
+    },
+    "candidate": {
+     "log_loss": 0.6633,
+     "brier": 0.2357,
+     "accuracy": 0.5833
+    },
+    "baseline": {
+     "log_loss": 0.6639,
+     "brier": 0.236,
+     "accuracy": 0.5807
+    }
+   }
+  },
+  {
+   "cycle": 36,
+   "utc": "2026-11-26 15:00",
+   "games": 399,
+   "new_games_scored": 15,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00019,
+    "t": 0.35,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027047,
+    "h": 1.571,
+    "w": [
+     0.9952,
+     1.0816,
+     0.965,
+     0.9303,
+     1.0279
+    ]
+   },
+   "candidate": {
+    "k": 0.027294,
+    "h": 1.5277,
+    "w": [
+     0.999,
+     1.0898,
+     0.9563,
+     0.9,
+     1.055
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6631,
+     "brier": 0.2355,
+     "accuracy": 0.5815
+    },
+    "candidate": {
+     "log_loss": 0.6623,
+     "brier": 0.2352,
+     "accuracy": 0.584
+    },
+    "baseline": {
+     "log_loss": 0.6631,
+     "brier": 0.2355,
+     "accuracy": 0.5815
+    }
+   }
+  },
+  {
+   "cycle": 37,
+   "utc": "2026-11-28 15:00",
+   "games": 414,
+   "new_games_scored": 15,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.9 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00054,
+    "t": 0.95,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027294,
+    "h": 1.5277,
+    "w": [
+     0.999,
+     1.0898,
+     0.9563,
+     0.9,
+     1.055
+    ]
+   },
+   "candidate": {
+    "k": 0.027613,
+    "h": 1.3367,
+    "w": [
+     0.9797,
+     1.0855,
+     0.9452,
+     0.9,
+     1.0896
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6655,
+     "brier": 0.2367,
+     "accuracy": 0.5773
+    },
+    "candidate": {
+     "log_loss": 0.6649,
+     "brier": 0.2365,
+     "accuracy": 0.5797
+    },
+    "baseline": {
+     "log_loss": 0.6655,
+     "brier": 0.2367,
+     "accuracy": 0.5773
+    }
+   }
+  },
+  {
+   "cycle": 38,
+   "utc": "2026-11-29 15:00",
+   "games": 427,
+   "new_games_scored": 13,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (1.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00076,
+    "t": 1.33,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027613,
+    "h": 1.3367,
+    "w": [
+     0.9797,
+     1.0855,
+     0.9452,
+     0.9,
+     1.0896
+    ]
+   },
+   "candidate": {
+    "k": 0.02871,
+    "h": 1.5323,
+    "w": [
+     0.9662,
+     1.0884,
+     0.9091,
+     0.9451,
+     1.0912
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6638,
+     "brier": 0.2359,
+     "accuracy": 0.5831
+    },
+    "candidate": {
+     "log_loss": 0.663,
+     "brier": 0.2356,
+     "accuracy": 0.5902
+    },
+    "baseline": {
+     "log_loss": 0.6638,
+     "brier": 0.2359,
+     "accuracy": 0.5831
+    }
+   }
+  },
+  {
+   "cycle": 39,
+   "utc": "2026-12-01 15:00",
+   "games": 435,
+   "new_games_scored": 8,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (1.5 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00093,
+    "t": 1.52,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.02871,
+    "h": 1.5323,
+    "w": [
+     0.9662,
+     1.0884,
+     0.9091,
+     0.9451,
+     1.0912
+    ]
+   },
+   "candidate": {
+    "k": 0.028216,
+    "h": 1.571,
+    "w": [
+     0.9852,
+     1.0412,
+     0.925,
+     0.9817,
+     1.0669
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6646,
+     "brier": 0.2363,
+     "accuracy": 0.5839
+    },
+    "candidate": {
+     "log_loss": 0.664,
+     "brier": 0.236,
+     "accuracy": 0.5885
+    },
+    "baseline": {
+     "log_loss": 0.6646,
+     "brier": 0.2363,
+     "accuracy": 0.5839
+    }
+   }
+  },
+  {
+   "cycle": 40,
+   "utc": "2026-12-02 15:00",
+   "games": 444,
+   "new_games_scored": 9,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (1.2 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00074,
+    "t": 1.21,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.028216,
+    "h": 1.571,
+    "w": [
+     0.9852,
+     1.0412,
+     0.925,
+     0.9817,
+     1.0669
+    ]
+   },
+   "candidate": {
+    "k": 0.028308,
+    "h": 1.3446,
+    "w": [
+     0.9651,
+     1.1,
+     0.922,
+     0.9842,
+     1.0287
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.663,
+     "brier": 0.2355,
+     "accuracy": 0.5856
+    },
+    "candidate": {
+     "log_loss": 0.6623,
+     "brier": 0.2352,
+     "accuracy": 0.5923
+    },
+    "baseline": {
+     "log_loss": 0.663,
+     "brier": 0.2355,
+     "accuracy": 0.5856
+    }
+   }
+  },
+  {
+   "cycle": 41,
+   "utc": "2026-12-04 15:00",
+   "games": 459,
+   "new_games_scored": 15,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (1.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00086,
+    "t": 1.34,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.028308,
+    "h": 1.3446,
+    "w": [
+     0.9651,
+     1.1,
+     0.922,
+     0.9842,
+     1.0287
+    ]
+   },
+   "candidate": {
+    "k": 0.02871,
+    "h": 1.2089,
+    "w": [
+     0.9775,
+     1.0611,
+     0.9142,
+     0.9701,
+     1.077
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.663,
+     "brier": 0.2355,
+     "accuracy": 0.5861
+    },
+    "candidate": {
+     "log_loss": 0.6623,
+     "brier": 0.2352,
+     "accuracy": 0.5904
+    },
+    "baseline": {
+     "log_loss": 0.663,
+     "brier": 0.2355,
+     "accuracy": 0.5861
+    }
+   }
+  },
+  {
+   "cycle": 42,
+   "utc": "2026-12-05 15:00",
+   "games": 463,
+   "new_games_scored": 4,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (1.2 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00077,
+    "t": 1.19,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.02871,
+    "h": 1.2089,
+    "w": [
+     0.9775,
+     1.0611,
+     0.9142,
+     0.9701,
+     1.077
+    ]
+   },
+   "candidate": {
+    "k": 0.02871,
+    "h": 1.1505,
+    "w": [
+     0.9732,
+     1.0625,
+     0.9274,
+     0.958,
+     1.079
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6621,
+     "brier": 0.2351,
+     "accuracy": 0.5875
+    },
+    "candidate": {
+     "log_loss": 0.6613,
+     "brier": 0.2347,
+     "accuracy": 0.5896
+    },
+    "baseline": {
+     "log_loss": 0.6621,
+     "brier": 0.2351,
+     "accuracy": 0.5875
+    }
+   }
+  },
+  {
+   "cycle": 43,
+   "utc": "2026-12-06 15:00",
+   "games": 475,
+   "new_games_scored": 12,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (1.1 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00075,
+    "t": 1.13,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.02871,
+    "h": 1.1505,
+    "w": [
+     0.9732,
+     1.0625,
+     0.9274,
+     0.958,
+     1.079
+    ]
+   },
+   "candidate": {
+    "k": 0.02871,
+    "h": 1.256,
+    "w": [
+     0.9786,
+     1.0729,
+     0.9266,
+     0.9337,
+     1.0882
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6617,
+     "brier": 0.2349,
+     "accuracy": 0.5853
+    },
+    "candidate": {
+     "log_loss": 0.6607,
+     "brier": 0.2345,
+     "accuracy": 0.5874
+    },
+    "baseline": {
+     "log_loss": 0.6617,
+     "brier": 0.2349,
+     "accuracy": 0.5853
+    }
+   }
+  },
+  {
+   "cycle": 44,
+   "utc": "2026-12-07 15:00",
+   "games": 481,
+   "new_games_scored": 6,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (1.0 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00069,
+    "t": 1.03,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.02871,
+    "h": 1.256,
+    "w": [
+     0.9786,
+     1.0729,
+     0.9266,
+     0.9337,
+     1.0882
+    ]
+   },
+   "candidate": {
+    "k": 0.027993,
+    "h": 1.3021,
+    "w": [
+     0.9896,
+     1.0699,
+     0.929,
+     0.9115,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6621,
+     "brier": 0.2351,
+     "accuracy": 0.5842
+    },
+    "candidate": {
+     "log_loss": 0.6612,
+     "brier": 0.2347,
+     "accuracy": 0.5863
+    },
+    "baseline": {
+     "log_loss": 0.6621,
+     "brier": 0.2351,
+     "accuracy": 0.5842
+    }
+   }
+  },
+  {
+   "cycle": 45,
+   "utc": "2026-12-09 15:00",
+   "games": 495,
+   "new_games_scored": 14,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.5 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00038,
+    "t": 0.54,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027993,
+    "h": 1.3021,
+    "w": [
+     0.9896,
+     1.0699,
+     0.929,
+     0.9115,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.02871,
+    "h": 1.2781,
+    "w": [
+     0.9564,
+     1.0811,
+     0.9606,
+     0.915,
+     1.0869
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6605,
+     "brier": 0.2343,
+     "accuracy": 0.5859
+    },
+    "candidate": {
+     "log_loss": 0.6595,
+     "brier": 0.2339,
+     "accuracy": 0.5899
+    },
+    "baseline": {
+     "log_loss": 0.6605,
+     "brier": 0.2343,
+     "accuracy": 0.5859
+    }
+   }
+  },
+  {
+   "cycle": 46,
+   "utc": "2026-12-11 15:00",
+   "games": 509,
+   "new_games_scored": 14,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00024,
+    "t": 0.33,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.02871,
+    "h": 1.2781,
+    "w": [
+     0.9564,
+     1.0811,
+     0.9606,
+     0.915,
+     1.0869
+    ]
+   },
+   "candidate": {
+    "k": 0.028531,
+    "h": 1.2799,
+    "w": [
+     0.9595,
+     1.0671,
+     0.992,
+     0.9,
+     1.0813
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6599,
+     "brier": 0.2341,
+     "accuracy": 0.5855
+    },
+    "candidate": {
+     "log_loss": 0.6589,
+     "brier": 0.2336,
+     "accuracy": 0.5855
+    },
+    "baseline": {
+     "log_loss": 0.6599,
+     "brier": 0.2341,
+     "accuracy": 0.5855
+    }
+   }
+  },
+  {
+   "cycle": 47,
+   "utc": "2026-12-12 15:00",
+   "games": 513,
+   "new_games_scored": 4,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.4 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00029,
+    "t": 0.39,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.028531,
+    "h": 1.2799,
+    "w": [
+     0.9595,
+     1.0671,
+     0.992,
+     0.9,
+     1.0813
+    ]
+   },
+   "candidate": {
+    "k": 0.028178,
+    "h": 1.2293,
+    "w": [
+     0.961,
+     1.0305,
+     1.0205,
+     0.9,
+     1.0881
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6605,
+     "brier": 0.2343,
+     "accuracy": 0.5848
+    },
+    "candidate": {
+     "log_loss": 0.6597,
+     "brier": 0.234,
+     "accuracy": 0.5848
+    },
+    "baseline": {
+     "log_loss": 0.6605,
+     "brier": 0.2343,
+     "accuracy": 0.5848
+    }
+   }
+  },
+  {
+   "cycle": 48,
+   "utc": "2026-12-13 15:00",
+   "games": 526,
+   "new_games_scored": 13,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00023,
+    "t": 0.31,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.028178,
+    "h": 1.2293,
+    "w": [
+     0.961,
+     1.0305,
+     1.0205,
+     0.9,
+     1.0881
+    ]
+   },
+   "candidate": {
+    "k": 0.027984,
+    "h": 1.0944,
+    "w": [
+     0.9633,
+     1.0168,
+     1.0061,
+     0.9137,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6596,
+     "brier": 0.2339,
+     "accuracy": 0.5875
+    },
+    "candidate": {
+     "log_loss": 0.6589,
+     "brier": 0.2336,
+     "accuracy": 0.5875
+    },
+    "baseline": {
+     "log_loss": 0.6596,
+     "brier": 0.2339,
+     "accuracy": 0.5875
+    }
+   }
+  },
+  {
+   "cycle": 49,
+   "utc": "2026-12-14 15:00",
+   "games": 530,
+   "new_games_scored": 4,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.2 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00014,
+    "t": 0.18,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027984,
+    "h": 1.0944,
+    "w": [
+     0.9633,
+     1.0168,
+     1.0061,
+     0.9137,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.027898,
+    "h": 1.0642,
+    "w": [
+     0.9655,
+     0.9968,
+     1.0236,
+     0.9142,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6591,
+     "brier": 0.2337,
+     "accuracy": 0.5887
+    },
+    "candidate": {
+     "log_loss": 0.6584,
+     "brier": 0.2334,
+     "accuracy": 0.5887
+    },
+    "baseline": {
+     "log_loss": 0.6591,
+     "brier": 0.2337,
+     "accuracy": 0.5887
+    }
+   }
+  },
+  {
+   "cycle": 50,
+   "utc": "2026-12-16 15:00",
+   "games": 546,
+   "new_games_scored": 16,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.0002,
+    "t": 0.26,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027898,
+    "h": 1.0642,
+    "w": [
+     0.9655,
+     0.9968,
+     1.0236,
+     0.9142,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.027157,
+    "h": 1.0519,
+    "w": [
+     0.9806,
+     0.9871,
+     0.9999,
+     0.9324,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.662,
+     "brier": 0.235,
+     "accuracy": 0.5861
+    },
+    "candidate": {
+     "log_loss": 0.6614,
+     "brier": 0.2348,
+     "accuracy": 0.5842
+    },
+    "baseline": {
+     "log_loss": 0.662,
+     "brier": 0.235,
+     "accuracy": 0.5861
+    }
+   }
+  },
+  {
+   "cycle": 51,
+   "utc": "2026-12-17 15:00",
+   "games": 550,
+   "new_games_scored": 4,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00022,
+    "t": 0.29,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027157,
+    "h": 1.0519,
+    "w": [
+     0.9806,
+     0.9871,
+     0.9999,
+     0.9324,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.027324,
+    "h": 1.05,
+    "w": [
+     0.9753,
+     0.9849,
+     1.0136,
+     0.9262,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6612,
+     "brier": 0.2346,
+     "accuracy": 0.5873
+    },
+    "candidate": {
+     "log_loss": 0.6606,
+     "brier": 0.2344,
+     "accuracy": 0.5855
+    },
+    "baseline": {
+     "log_loss": 0.6612,
+     "brier": 0.2346,
+     "accuracy": 0.5873
+    }
+   }
+  },
+  {
+   "cycle": 52,
+   "utc": "2026-12-27 15:00",
+   "games": 561,
+   "new_games_scored": 11,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.3 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00022,
+    "t": 0.3,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027324,
+    "h": 1.05,
+    "w": [
+     0.9753,
+     0.9849,
+     1.0136,
+     0.9262,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.027592,
+    "h": 1.1442,
+    "w": [
+     0.9651,
+     0.9801,
+     1.0331,
+     0.9216,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6616,
+     "brier": 0.2349,
+     "accuracy": 0.5882
+    },
+    "candidate": {
+     "log_loss": 0.661,
+     "brier": 0.2346,
+     "accuracy": 0.5865
+    },
+    "baseline": {
+     "log_loss": 0.6616,
+     "brier": 0.2349,
+     "accuracy": 0.5882
+    }
+   }
+  },
+  {
+   "cycle": 53,
+   "utc": "2026-12-29 15:00",
+   "games": 575,
+   "new_games_scored": 14,
+   "accepted": false,
+   "reason": "candidate behind the settings in use on 300 unseen games (0.6 standard errors, 2.0 required); kept the settings in use",
+   "forward": {
+    "games": 300,
+    "mean_gain": -0.00048,
+    "t": 0.63,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 1.071,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": {
+    "k": 0.027592,
+    "h": 1.1442,
+    "w": [
+     0.9651,
+     0.9801,
+     1.0331,
+     0.9216,
+     1.1
+    ]
+   },
+   "candidate": {
+    "k": 0.026977,
+    "h": 1.2223,
+    "w": [
+     0.987,
+     0.9981,
+     0.9762,
+     0.9387,
+     1.1
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.6625,
+     "brier": 0.2353,
+     "accuracy": 0.5861
+    },
+    "candidate": {
+     "log_loss": 0.662,
+     "brier": 0.235,
+     "accuracy": 0.5843
+    },
+    "baseline": {
+     "log_loss": 0.6625,
+     "brier": 0.2353,
+     "accuracy": 0.5861
+    }
+   }
+  }
+ ],
+ "market_blend": {
+  "weight": 0.5,
+  "since": "2026-11-02",
+  "adopted_utc": "2026-11-08 15:00",
+  "adopted_test": {
+   "games": 45,
+   "mean_gain": 0.02408,
+   "t": -2.36,
+   "passed": true
+  }
+ }
+}
