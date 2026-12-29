@@ -1157,14 +1157,6 @@
 },
 {
 "team": "CGY",
-"name": "Brennan Othmann",
-"player_id": "8482747",
-"position": "L",
-"role": "skater",
-"jersey": 78
-},
-{
-"team": "CGY",
 "name": "Joel Farabee",
 "player_id": "8480797",
 "position": "L",
@@ -1978,6 +1970,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 34
+},
+{
+"team": "DET",
+"name": "Dylan James",
+"player_id": "8483459",
+"position": "L",
+"role": "skater",
+"jersey": 70
 },
 {
 "team": "DET",

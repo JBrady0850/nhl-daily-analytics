@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.7",
-   "date": "2026-12-26",
-   "n": 7,
-   "utc": "2026-12-26T17:01:35Z",
-   "why": "Game-day watch: CGY goalie: Devin Cooley (no report) -> Dustin Wolf (Confirmed), reported by Pat Steinberg; NJD goalie: Connor Hellebuyck (no report) -> Connor Hellebuyck (Likely), reported by Amanda Stein; TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Likely), reported by David Alt...",
-   "changes": [
-    "CGY goalie: Devin Cooley (projected) to Dustin Wolf (confirmed)",
-    "NYI goalie: Semyon Varlamov (projected) to Semyon Varlamov (confirmed)",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: 4 more changes",
-    "Lines changed: MIN, MTL, NYI, NYR, PIT, WSH"
-   ]
-  },
-  {
    "id": "2026-12-26.8",
    "date": "2026-12-26",
    "n": 8,
@@ -889,6 +870,23 @@
     "Injury list: removed Alexander Romanov (NYI)",
     "Injury list: 7 more changes",
     "Lines changed: TBL"
+   ]
+  },
+  {
+   "id": "2026-12-29.14",
+   "date": "2026-12-29",
+   "n": 14,
+   "utc": "2026-12-29T22:31:14Z",
+   "why": "Game-day watch: NSH lineup changed on Daily Faceoff (Projected)",
+   "changes": [
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Luke Hughes (NJD, OUT)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: 13 more changes",
+    "Lines changed: CHI, NJD, NSH, PHI"
    ]
   }
  ]
