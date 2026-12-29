@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.3",
-   "date": "2026-12-26",
-   "n": 3,
-   "utc": "2026-12-26T16:01:12Z",
-   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Likely), reported by Max Herz; BOS goalie: Jeremy Swayman (Likely) -> Michael DiPietro (no report)",
-   "changes": [
-    "BOS goalie: Jeremy Swayman (projected) to Michael DiPietro (projected)",
-    "NYI @ BOS: BOS win chance 50.8% to 54.1%",
-    "Lines changed: BOS, BUF"
-   ]
-  },
-  {
    "id": "2026-12-26.4",
    "date": "2026-12-26",
    "n": 4,
@@ -890,6 +878,19 @@
     "Injury list: Patrick Kane (CHI) DTD to OUT",
     "Injury list: Mavrik Bourque (NSH) OUT to IR",
     "Lines changed: DAL"
+   ]
+  },
+  {
+   "id": "2026-12-29.10",
+   "date": "2026-12-29",
+   "n": 10,
+   "utc": "2026-12-29T17:46:14Z",
+   "why": "Game-day watch: COL goalie: Ilya Nabokov (no report) -> Scott Wedgewood (Confirmed), reported by Jesse Montano; SEA goalie: Joey Daccord (no report) -> Philipp Grubauer (Likely), reported by Mike Benton",
+   "changes": [
+    "COL goalie: Ilya Nabokov (projected) to Scott Wedgewood (confirmed)",
+    "SEA goalie: Joey Daccord (projected) to Philipp Grubauer (projected)",
+    "PHI @ SEA: PHI win chance 53.9% to 51.7%",
+    "Injury list: Charle-Edouard D'Astous (TBL) DTD to OUT"
    ]
   }
  ]
