@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-29",
-"count": 804,
+"count": 802,
 "players": [
 {
 "team": "ANA",
@@ -4245,14 +4245,6 @@
 },
 {
 "team": "PIT",
-"name": "David Gustafsson",
-"player_id": "8481019",
-"position": "C",
-"role": "skater",
-"jersey": 13
-},
-{
-"team": "PIT",
 "name": "Evgeni Malkin",
 "player_id": "8471215",
 "position": "C",
@@ -4282,14 +4274,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 18
-},
-{
-"team": "PIT",
-"name": "Chase Pietila",
-"player_id": "8485019",
-"position": "D",
-"role": "skater",
-"jersey": 44
 },
 {
 "team": "PIT",
