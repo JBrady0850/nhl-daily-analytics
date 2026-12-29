@@ -152,6 +152,36 @@
    }
   },
   {
+   "matchup": "DAL @ OTT",
+   "home_win_prob": 0.5751,
+   "tier": "MODERATE",
+   "gate_cleared": false,
+   "market": {
+    "home_prob": 0.5828,
+    "away_prob": 0.4172,
+    "books": 6
+   },
+   "model_home_win_prob": 0.5674,
+   "form_model": "v2",
+   "previous_home_win_prob": 0.5565,
+   "home_pillars": {
+    "p1_form": 6.514,
+    "p2_absence": -1.398,
+    "p3_motivation": 0.879,
+    "p4_gvi": 1.337,
+    "p5_friction": 0.0,
+    "adj_raa": 57.332
+   },
+   "away_pillars": {
+    "p1_form": 8.588,
+    "p2_absence": -5.0,
+    "p3_motivation": 0.696,
+    "p4_gvi": -2.493,
+    "p5_friction": 0.0,
+    "adj_raa": 51.791
+   }
+  },
+  {
    "matchup": "CBJ @ MTL",
    "home_win_prob": 0.5745,
    "tier": "MODERATE",
@@ -179,36 +209,6 @@
     "p4_gvi": -2.937,
     "p5_friction": 0.0,
     "adj_raa": 33.259
-   }
-  },
-  {
-   "matchup": "DAL @ OTT",
-   "home_win_prob": 0.5735,
-   "tier": "MODERATE",
-   "gate_cleared": false,
-   "market": {
-    "home_prob": 0.5795,
-    "away_prob": 0.4205,
-    "books": 6
-   },
-   "model_home_win_prob": 0.5674,
-   "form_model": "v2",
-   "previous_home_win_prob": 0.5549,
-   "home_pillars": {
-    "p1_form": 6.514,
-    "p2_absence": -1.398,
-    "p3_motivation": 0.879,
-    "p4_gvi": 1.337,
-    "p5_friction": 0.0,
-    "adj_raa": 57.332
-   },
-   "away_pillars": {
-    "p1_form": 8.588,
-    "p2_absence": -5.0,
-    "p3_motivation": 0.696,
-    "p4_gvi": -2.493,
-    "p5_friction": 0.0,
-    "adj_raa": 51.791
    }
   },
   {
@@ -303,17 +303,17 @@
   },
   {
    "matchup": "NSH @ TBL",
-   "home_win_prob": 0.4861,
+   "home_win_prob": 0.4857,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5361,
-    "away_prob": 0.4639,
+    "home_prob": 0.5353,
+    "away_prob": 0.4647,
     "books": 6
    },
    "model_home_win_prob": 0.4361,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4627,
+   "previous_home_win_prob": 0.4622,
    "home_pillars": {
     "p1_form": -1.544,
     "p2_absence": -12.0,

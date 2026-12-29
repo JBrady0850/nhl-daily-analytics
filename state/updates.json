@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-25.2",
-   "date": "2026-12-25",
-   "n": 2,
-   "utc": "2026-12-25T22:45:50Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: 7 more changes"
-   ]
-  },
-  {
    "id": "2026-12-26.1",
    "date": "2026-12-26",
    "n": 1,
@@ -901,6 +885,18 @@
    "changes": [
     "CGY goalie: Dustin Wolf (projected) to Dustin Wolf (confirmed)",
     "TBL goalie: Andrei Vasilevskiy (projected) to Dennis Hildeby (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-29.7",
+   "date": "2026-12-29",
+   "n": 7,
+   "utc": "2026-12-29T16:46:29Z",
+   "why": "Game-day watch: MTL goalie: Jakub Dobes (Likely) -> Jakub Dobes (Confirmed), reported by Eric Engels",
+   "changes": [
+    "MTL goalie: Jakub Dobes (projected) to Jakub Dobes (confirmed)",
+    "Injury list: removed Jeremy Swayman (BOS)",
+    "Lines changed: MTL, TBL"
    ]
   }
  ]

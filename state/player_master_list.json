@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-29",
-"count": 804,
+"count": 805,
 "players": [
 {
 "team": "ANA",
@@ -3386,6 +3386,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 49
+},
+{
+"team": "NSH",
+"name": "Cole O'Hara",
+"player_id": "8483696",
+"position": "R",
+"role": "skater",
+"jersey": 19
 },
 {
 "team": "NSH",
