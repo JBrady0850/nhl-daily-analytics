@@ -44,9 +44,32 @@ P4_NO_SAMPLE      = -5.0    # model spec Section 11: sub-180-minute penalty
 P5_REST_GAIN      = 0.555   # RAA points per day of rest advantage
 P5_B2B_PENALTY    = -2.286  # second half of a back-to-back
 
+# --- Form weights v2 (2026-12-29) ---------------------------------------------
+# The owner chose this on 2026-12-29: count the full season, goal difference and back-to-back
+# games more, and the last five games less. Fit on 2021-22 to 2025-26 regular-season
+# games on the scale of WIN_PROB_K. Tests: refit on the seasons before each season,
+# 59.2 percent right against 58.5 on 5,248 games of 2022-23 to 2025-26; these exact
+# weights, 61.3 against 57.0 on the first 625 games of 2026-27. Every team rate is measured
+# from an even 0.500 and pulled toward half of last season's lead or deficit, which
+# counts as FORM2_PRIOR_GAMES games. The venue split and the last-3-games term are
+# not used. The playoffs keep version 1: version 2 was tested on the regular season only.
+# FORM_MODEL = "v1" puts the earlier formula back in use.
+FORM_MODEL        = "v2"
+FORM2_L5_GAIN     = 77.449  # RAA points per unit of shot share, last 5 games
+FORM2_SSN_GAIN    = 41.84   # RAA points per unit of shot share, season
+FORM2_XG_GAIN     = 165.823 # RAA points per unit of expected-goal share, season
+FORM2_GDIFF_GAIN  = 9.707   # RAA points per goal of season goal differential per game
+FORM2_PRIOR_GAMES = 12      # last season counts as this many games in the season rates
+FORM2_PRIOR_KEEP  = 0.5     # the share of last season's lead or deficit that carries over
+FORM2_P1_CLAMP    = 30.0
+FORM2_REST_GAIN   = 0.69    # per day of rest advantage, on each side
+FORM2_B2B_PENALTY = -5.81   # second half of a back-to-back, on each side
+FORM2_P5_CLAMP    = 10.0
+
 # --- Win probability (calibrated) --------------------------------------------
-HOME_ADVANTAGE    = 1.071   # RAA points of home ice
 WIN_PROB_K        = 0.0261  # logistic slope on the RAA delta
+FORM_HOME         = {"v1": 1.071, "v2": 4.844}   # RAA points of home ice in each version
+HOME_ADVANTAGE    = FORM_HOME[FORM_MODEL]
 
 # --- Delta gate (calibrated to the 2025-26 operating curve) -------------------
 GATE_APEX_RATIO   = 0.70    # model spec Section 11: SLATE_APEX_DELTA * 0.70
@@ -58,13 +81,14 @@ GATE_MAX_AUTH     = 0.40    # never authorize more than 40 percent of a slate
 # and the win-probability slope from settled games. 1.0 everywhere is the
 # 2025-26 calibration, the baseline the learning starts from.
 PILLAR_WEIGHTS    = [1.0, 1.0, 1.0, 1.0, 1.0]
-LEARN_BASELINE    = {"k": WIN_PROB_K, "h": HOME_ADVANTAGE, "w": [1.0, 1.0, 1.0, 1.0, 1.0]}
+LEARN_BASELINES   = {f: {"k": WIN_PROB_K, "h": h, "w": [1.0] * 5} for f, h in FORM_HOME.items()}
+LEARN_BASELINE    = LEARN_BASELINES[FORM_MODEL]
 LEARN_BATCH       = 10      # a cycle runs each time 10 more settled games are on the ledger
 LEARN_PRIOR_GAMES = 200     # the baseline counts as this many games of evidence
 LEARN_STEP_W      = 0.10    # most a pillar weight may move in one cycle
 LEARN_STEP_H      = 0.50    # most home ice may move in one cycle, RAA points
 LEARN_STEP_K      = 0.10    # most the slope may move in one cycle, relative
-LEARN_BOUNDS      = {"w": (0.25, 2.0), "h": (-1.0, 4.0), "k": (0.5, 2.0)}   # k relative to baseline
+LEARN_BOUNDS      = {"w": (0.25, 2.0), "h": (-1.0, 8.0), "k": (0.5, 2.0)}   # k relative to baseline
 
 
 def _clamp(v, lo, hi):
@@ -107,6 +131,31 @@ def pillar_1(l5_shot_share, ssn_shot_share, ssn_goal_diff_pg, l5_xgf=None, ssn_x
     if l3_shot_share is not None:
         pts += P1_L3_GAIN * (l3_shot_share - l5_shot_share)
     return _clamp(pts, -20.0, 20.0)
+
+
+def form2_rate(value, games, prior, even=0.0):
+    """A season rate pulled toward last season's: the prior keeps FORM2_PRIOR_KEEP of its
+    distance from even and counts as FORM2_PRIOR_GAMES games. None stands for no row."""
+    base = even if prior is None else even + FORM2_PRIOR_KEEP * (prior - even)
+    if value is None or games <= 0:
+        return base
+    return (games * value + FORM2_PRIOR_GAMES * base) / (games + FORM2_PRIOR_GAMES)
+
+
+def pillar_1_v2(l5_shot_share, ssn_shot_share, ssn_xg_share, goal_diff_pg):
+    pts = (FORM2_L5_GAIN * (l5_shot_share - 0.500) + FORM2_SSN_GAIN * (ssn_shot_share - 0.500)
+           + FORM2_XG_GAIN * (ssn_xg_share - 0.500) + FORM2_GDIFF_GAIN * goal_diff_pg)
+    return _clamp(pts, -FORM2_P1_CLAMP, FORM2_P1_CLAMP)
+
+
+def pillar_5_v2(rest_days, opp_rest_days):
+    rest, opp = _clamp(rest_days, 0, 5), _clamp(opp_rest_days, 0, 5)
+    pts = FORM2_REST_GAIN * (rest - opp)
+    if rest <= 1:
+        pts += FORM2_B2B_PENALTY
+    if opp <= 1:
+        pts -= FORM2_B2B_PENALTY
+    return _clamp(pts, -FORM2_P5_CLAMP, FORM2_P5_CLAMP)
 
 
 # =============================================================================
@@ -211,6 +260,8 @@ def pillar_5(rest_days, opp_rest_days, is_back_to_back=None, opp_back_to_back=No
 # COMPOSITE
 # =============================================================================
 def compute_raa(inputs):
+    """inputs["form2"] (the four version 2 form rates) selects form version 2;
+    without it the pillars are version 1."""
     p1 = pillar_1(
         inputs.get("l5_shot_share", 0.5),
         inputs.get("ssn_shot_share", 0.5),
@@ -239,6 +290,11 @@ def compute_raa(inputs):
         inputs.get("is_back_to_back"),
         inputs.get("opp_back_to_back"),
     )
+
+    v2 = inputs.get("form2")
+    if v2:
+        p1 = pillar_1_v2(v2["l5_shot_share"], v2["ssn_shot_share"], v2["ssn_xg_share"], v2["goal_diff_pg"])
+        p5 = pillar_5_v2(inputs.get("rest_days", 3), inputs.get("opp_rest_days", 3))
 
     blocked = p4 is None
     w = PILLAR_WEIGHTS
@@ -272,6 +328,18 @@ def tier_for(p_home):
     """(confidence_pct, tier) for a home win probability, as compute_win_probability sets them."""
     conf = abs(p_home - 0.5) * 200
     return round(conf, 1), ("HIGH" if conf >= 17 else ("MODERATE" if conf >= 8 else "LOW"))
+
+
+def previous_home_prob(home_inputs, away_inputs):
+    """The home win probability of form version 1 at its own settings, for the
+    side-by-side record; None when a starter is not known."""
+    total = FORM_HOME["v1"]
+    for sign, inputs in ((1.0, home_inputs), (-1.0, away_inputs)):
+        p, _ = compute_raa(dict(inputs, form2=None))
+        if p["p4_gvi"] == "BLOCKED":
+            return None
+        total += sign * sum(p[k] for k in ("p1_form", "p2_absence", "p3_motivation", "p4_gvi", "p5_friction"))
+    return round(_sigmoid(LEARN_BASELINES["v1"]["k"] * total), 4)
 
 
 def compute_win_probability(home_adj_raa, away_adj_raa):

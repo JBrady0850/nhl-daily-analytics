@@ -394,6 +394,27 @@ def project_goalie(player, mp_row, win_prob, game_type, prior_row=None):
 # =============================================================================
 # GAME ENGINE
 # =============================================================================
+def form_model_for(game_type):
+    """The playoffs keep form version 1 (raa_core: version 2 was tested on the regular season only)."""
+    return "v1" if game_type == GAME_TYPE_PLAYOFFS else R.FORM_MODEL
+
+
+def form2_inputs(gl, mp, ab):
+    """The four team rates form version 2 reads, each already pulled toward last season's."""
+    prior = mp.prior_team_form(ab) or {}
+    ssn, l5 = gl.window(ab, None), gl.window(ab, 5)
+    n = ssn["n"] if ssn else 0
+    xg, xg_games, xg_prior = mp.season_xg(ab)
+    base = R.form2_rate(None, 0, prior.get("shot_share"), 0.5)
+    b = min(n, 5) / 5.0
+    share = R.form2_rate(ssn["shot_share"] if ssn else None, n, prior.get("shot_share"), 0.5)
+    return {"l5_shot_share": b * l5["shot_share"] + (1.0 - b) * base if l5 else base,
+            "ssn_shot_share": share,
+            # MoneyPuck unreachable: the shot share stands in for the expected-goal share
+            "ssn_xg_share": share if xg is None and xg_prior is None else R.form2_rate(xg, xg_games, xg_prior, 0.5),
+            "goal_diff_pg": R.form2_rate(ssn["goal_diff_pg"] if ssn else None, n, prior.get("goal_diff_pg"))}
+
+
 class GameEngine:
     def __init__(self, matchup, season, gamelog, mp, standings, series, target_date,
                  dfo=None, hr_injuries=None, season_open=None):
@@ -415,6 +436,8 @@ class GameEngine:
         self.payload = {}
         self.home_raa = None
         self.away_raa = None
+        self.form_model = None
+        self.previous_home_prob = None
         self.injuries = {"home": [], "away": []}
 
     async def run(self, f: Fetcher):
@@ -428,6 +451,10 @@ class GameEngine:
 
         hp, hrec = R.compute_raa(sides["home"]["inputs"])
         ap, arec = R.compute_raa(sides["away"]["inputs"])
+        # version 1 of the form weights, scored beside version 2 on every game
+        self.form_model = form_model_for(self.game_type)
+        self.previous_home_prob = (R.previous_home_prob(sides["home"]["inputs"], sides["away"]["inputs"])
+                                   if self.form_model == "v2" else None)
         self.home_raa = hp["adj_raa"] if isinstance(hp["adj_raa"], float) else None
         self.away_raa = ap["adj_raa"] if isinstance(ap["adj_raa"], float) else None
 
@@ -554,6 +581,8 @@ class GameEngine:
             })
 
         # apex = top-quartile process team on the current slate
+        form2 = (form2_inputs(self.gl, self.mp, ab)
+                 if form_model_for(self.game_type) == "v2" else None)
         is_apex = ssn["shot_share"] >= 0.520 and ssn["goal_diff_pg"] >= 0.25
         mp_xgf = self.mp.team_xgf(ab)
 
@@ -565,6 +594,7 @@ class GameEngine:
             l5_logs[p["player_id"]] = gl_[:5]
 
         inputs = {
+            "form2": form2,
             "l5_shot_share": l5["shot_share"], "ssn_shot_share": ssn["shot_share"],
             "ssn_goal_diff_pg": ssn["goal_diff_pg"],
             "l5_xgf": None, "ssn_xgf": mp_xgf,
@@ -588,6 +618,8 @@ class GameEngine:
                 "l3_shot_share": round(l3["shot_share"], 4), "l3_record": l3.get("record"),
                 "l3_vs_l5_momentum": round(l3["shot_share"] - l5["shot_share"], 4),
                 "early_season_weight": round(early_w, 2),
+                "form_model": "v2" if form2 else "v1",
+                "form2": {k: round(v, 4) for k, v in form2.items()} if form2 else None,
                 "prior_season_form": ({"shot_share": round(prior_form["shot_share"], 4),
                                        "goal_diff_pg": round(prior_form["goal_diff_pg"], 3)}
                                       if prior_form else None)}
@@ -622,7 +654,10 @@ def _win_side(e):
 PILLAR_KEYS = ("p1_form", "p2_absence", "p3_motivation", "p4_gvi", "p5_friction")
 LEDGER_FIELDS = ["date", "matchup", "projected", "win_prob", "tier", "gate_cleared", "actual",
                  "away_score", "home_score", "last_period", "correct", "brier", "market_prob",
-                 "market_books", "settled_utc", "dp1", "dp2", "dp3", "dp4", "dp5"]
+                 "market_books", "settled_utc", "dp1", "dp2", "dp3", "dp4", "dp5",
+                 # 1.24.0: the form version behind the pick, and the home win probability
+                 # that version 1 would have published for the same game
+                 "form_model", "previous_home_prob"]
 
 
 def _ledger_path(state_dir):
@@ -637,8 +672,30 @@ def read_ledger(state_dir):
         return list(csv.DictReader(fh))
 
 
+def _upgrade_ledger(state_dir):
+    """A ledger written with fewer columns gets the current header; its rows keep
+    every value and leave the new columns blank."""
+    p = _ledger_path(state_dir)
+    if not os.path.exists(p):
+        return False
+    with open(p, newline="", encoding="utf-8") as fh:
+        rd = csv.DictReader(fh)
+        rows = list(rd)
+        if rd.fieldnames == LEDGER_FIELDS:
+            return False
+        if set(rd.fieldnames or ()) - set(LEDGER_FIELDS):
+            raise ValueError("the ledger has a column this version does not know")
+    with open(p + ".tmp", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=LEDGER_FIELDS, lineterminator="\n")
+        w.writeheader()
+        w.writerows({k: r.get(k, "") for k in LEDGER_FIELDS} for r in rows)
+    os.replace(p + ".tmp", p)
+    return True
+
+
 def _append_ledger(state_dir, rows):
     p = _ledger_path(state_dir)
+    _upgrade_ledger(state_dir)
     new = not os.path.exists(p)
     with open(p, "a", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=LEDGER_FIELDS, lineterminator="\n")
@@ -674,6 +731,36 @@ def market_benchmark(ledger_rows):
     return {"games": n, "model_log_loss": round(ll_m / n, 4), "market_log_loss": round(ll_k / n, 4),
             "agree": agree, "agree_correct": agree_correct,
             "disagree": disagree, "disagree_correct": disagree_correct}
+
+
+def form_comparison(ledger_rows):
+    """The published picks beside what form version 1 would have published, on the settled
+    games that carry both: right picks, log loss, and the games where the two disagreed."""
+    n = new_ok = old_ok = split = split_new = 0
+    ll_new = ll_old = 0.0
+    dates = []
+    for r in ledger_rows:
+        if (r.get("form_model") != "v2" or r.get("previous_home_prob") in ("", None) or not r.get("actual")
+                or " @ " not in r.get("matchup", "")):
+            continue
+        home = r["matchup"].split(" @ ")[1]
+        won = r["actual"] == home
+        p = safe_float(r["win_prob"])
+        p = p if r["projected"] == home else 1.0 - p
+        q = safe_float(r["previous_home_prob"])
+        a, b = r["projected"] == r["actual"], (q >= 0.5) == won
+        n, new_ok, old_ok = n + 1, new_ok + a, old_ok + b
+        split, split_new = split + (a != b), split_new + (a and not b)
+        for v, new in ((p, True), (q, False)):
+            v = min(max(v, 1e-6), 1 - 1e-6)
+            x = -math.log(v if won else 1 - v)
+            ll_new, ll_old = (ll_new + x, ll_old) if new else (ll_new, ll_old + x)
+        dates.append(r["date"])
+    if not n:
+        return {"games": 0}
+    return {"games": n, "since": min(dates), "correct": new_ok, "previous_correct": old_ok,
+            "log_loss": round(ll_new / n, 4), "previous_log_loss": round(ll_old / n, 4),
+            "disagree": split, "disagree_correct": split_new}
 
 
 CALIBRATION_BINS = ((0.50, 0.55), (0.55, 0.60), (0.60, 0.65), (0.65, 0.70), (0.70, 1.01))
@@ -717,6 +804,7 @@ def season_to_date(ledger_rows):
         "brier": round(sum(briers) / len(briers), 4) if briers else None,
         "log_loss": round(sum(lls) / len(lls), 4) if lls else None,
         "by_tier": by_tier, "market": market_benchmark(rows), "calibration": calibration_bins(rows),
+        "form_comparison": form_comparison(rows),
         "first_date": min(r["date"] for r in rows), "last_date": max(r["date"] for r in rows),
     }
 
@@ -777,6 +865,9 @@ async def settle_results(f: Fetcher, state_dir, target_date):
                    "market_books": mk.get("books", ""),
                    "settled_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")}
             row.update({f"dp{i + 1}": v for i, v in enumerate(dps)})
+            prev_p = g.get("previous_home_win_prob")
+            row.update({"form_model": g.get("form_model") or "v1",
+                        "previous_home_prob": prev_p if prev_p is not None else ""})
             new_rows.append(row)
     if new_rows:
         _append_ledger(state_dir, new_rows)
@@ -819,6 +910,8 @@ def _learning_rows(state_dir):
         if r.get("date", "") < SEASON_OPENS or not r.get("actual") or " @ " not in r.get("matchup", "") or _left_out(r):
             skipped += 1
             continue
+        if (r.get("form_model") or "v1") != R.FORM_MODEL:
+            continue                      # the other form version's pillar values
         try:
             d = [float(r[f"dp{i}"]) for i in range(1, 6)]
         except (KeyError, TypeError, ValueError):
@@ -834,10 +927,38 @@ def _baseline_settings():
     return {"k": b["k"], "h": b["h"], "w": list(b["w"])}
 
 
+def _new_learning():
+    base = _baseline_settings()
+    return {"form_model": R.FORM_MODEL, "baseline": base, "current": dict(base, w=list(base["w"])),
+            "candidate": None, "candidate_from": 0, "forward": [],
+            "next_at": R.LEARN_BATCH, "history": []}
+
+
+def _restart_learning(state_dir, st):
+    """The form weights changed version: the settings learned on the other version's
+    pillar values do not apply. That state is kept whole in its own file (and read back if
+    its version returns), and the learning starts again from the baseline."""
+    old = os.path.join(state_dir, LEARNING_NAME.replace(".json", "_form_%s.json" % st.get("form_model", "v1")))
+    with open(old + ".tmp", "w", encoding="utf-8") as fh:
+        json.dump(st, fh, indent=1)
+    os.replace(old + ".tmp", old)
+    new = _new_learning()
+    back = os.path.join(state_dir, LEARNING_NAME.replace(".json", "_form_%s.json" % R.FORM_MODEL))
+    if os.path.exists(back):
+        with open(back, encoding="utf-8") as fh:
+            new = json.load(fh)
+    if "market_blend" in st:
+        new["market_blend"] = st["market_blend"]     # the blend is not tied to the form version
+    _save_learning(state_dir, new)
+    return new
+
+
 def _load_learning(state_dir):
     try:
         st = json.load(open(_learning_path(state_dir), encoding="utf-8"))
         if st.get("current") and st.get("baseline"):
+            if st.get("form_model", "v1") != R.FORM_MODEL:
+                return _restart_learning(state_dir, st)
             st.setdefault("candidate", None)
             st.setdefault("candidate_from", 0)
             st.setdefault("forward", [])
@@ -845,10 +966,7 @@ def _load_learning(state_dir):
             return st
     except (OSError, ValueError):
         pass
-    base = _baseline_settings()
-    return {"baseline": base, "current": dict(base, w=list(base["w"])),
-            "candidate": None, "candidate_from": 0, "forward": [],
-            "next_at": R.LEARN_BATCH, "history": []}
+    return _new_learning()
 
 
 def _save_learning(state_dir, st):
@@ -904,7 +1022,7 @@ def run_learning(state_dir):
             # games of the season left out of the learning, and their dates (1.23.2)
             "left_out": {"games": sum(1 for r in read_ledger(state_dir) if r.get("actual") and _left_out(r)),
                          "from": LEARN_LEFT_OUT[0], "to": LEARN_LEFT_OUT[1]},
-            "ran_now": ran}
+            "form_model": st.get("form_model", "v1"), "ran_now": ran}
 
 
 # =============================================================================

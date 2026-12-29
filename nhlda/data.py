@@ -458,6 +458,15 @@ class MoneyPuckLoader:
             return None
         return v / 100.0 if v > 1.0 else v
 
+    def season_xg(self, ab):
+        """(this season's expected-goal share or None, its games, last season's share
+        or None), from each season's own row."""
+        def share(row):
+            v = safe_float((row or {}).get("xGoalsPercentage"), 0.0)
+            return None if v <= 0 else (v / 100.0 if v > 1.0 else v)
+        cur, key = self.teams.get(str(ab).upper()), str(ab).upper()
+        return share(cur), safe_int((cur or {}).get("games_played")), share(self.prior_teams.get(key))
+
 
 # --- goalie stat derivation --------------------------------------------------
 # V32 asked goalies.csv for savedShotsOnGoal, goalsAgainst, shutouts,

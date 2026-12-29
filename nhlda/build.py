@@ -287,6 +287,8 @@ async def build(target_date, state_dir, out_dir, teams=None, use_dfo=True):
                 "injuries": inj_status,
                 "market_games": len(market), "moneypuck_season": mp.loaded_season,
             }
+            if C.form_model_for(slate.game_type) != R.FORM_MODEL:
+                C._apply_learning(R.LEARN_BASELINES[C.form_model_for(slate.game_type)])
             engines = [C.GameEngine(m, season, gl, mp, st, series, target_date, dfo=dfo, hr_injuries=hr,
                                     season_open=season_open) for m in slate.matchups]
             for i in range(0, len(engines), 3):
@@ -315,6 +317,10 @@ async def build(target_date, state_dir, out_dir, teams=None, use_dfo=True):
                                  "books": mk.get("books")} if mk else None)}
                 if own is not None:
                     g["model_home_win_prob"] = _r(own)
+                # 1.24.0: what form version 1 would have published, blended the same way
+                g["form_model"] = e.form_model
+                if e.previous_home_prob is not None:
+                    g["previous_home_win_prob"] = _r(C.blend_game(e.previous_home_prob, mk, blend)[0])
                 if hwp is not None:
                     g["projected"] = e.home if hwp >= 0.5 else e.away
                     g["win_prob"] = _r(hwp if hwp >= 0.5 else 1 - hwp)
@@ -363,6 +369,7 @@ async def build(target_date, state_dir, out_dir, teams=None, use_dfo=True):
                 {"matchup": g["matchup"], "home_win_prob": g["home_win_prob"], "tier": g["tier"],
                  "gate_cleared": g["gate_cleared"], "market": g["market"],
                  "model_home_win_prob": g.get("model_home_win_prob"),
+                 "form_model": g.get("form_model"), "previous_home_win_prob": g.get("previous_home_win_prob"),
                  "home_pillars": g["home_side"]["pillars"], "away_pillars": g["away_side"]["pillars"]}
                 for g in games if g.get("home_win_prob") is not None]},
                 open(os.path.join(state_dir, "slates", f"{target_date}.json"), "w", encoding="utf-8"), indent=1)
@@ -434,7 +441,9 @@ async def build(target_date, state_dir, out_dir, teams=None, use_dfo=True):
                       "candidate": learning.get("candidate"),
                       "learning": {k: learning.get(k) for k in ("games", "next_at", "cycles", "accepted_cycles",
                                                                 "forward", "min_forward", "forward_t", "last",
-                                                                "candidate_from", "scores", "forward_max", "left_out")},
+                                                                "candidate_from", "scores", "forward_max", "left_out",
+                                                                "form_model")},
+                      "form_comparison": std.get("form_comparison"),
                       "market_blend": blend,
                       "calibration": std.get("calibration")},
             "dfs": {"skaters": top_sk, "goalies": top_g},

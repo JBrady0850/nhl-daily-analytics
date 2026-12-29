@@ -30,8 +30,8 @@ SIZES = [("phone", 390, 844, True), ("ipad", 834, 1194, True), ("android", 800, 
 BANNED = ["!bet", "discord", "points staked", "base net", "allocation"]
 # Checked independently of the app's own tables: any of these left as plain text is a miss.
 ABBREV_HEADS = {"#", "GP", "G", "A", "P", "SOG", "PPP", "TOI/GP", "TOI", "PIM", "PP", "Pos", "Unit", "SV%", "GSAx",
-                "HDSV%", "Window", "Rest", "Status", "Win %", "Tier", "Opp", "DK", "L3", "L3 vs L5", "L5 shot%",
-                "L3 shot%", "Venue shot%", "Venue GP", "TOI share", "Home edge", "Band",
+                "HDSV%", "Window", "Rest", "Status", "Win %", "Tier", "Opp", "DK", "L5 record", "L5 shot%",
+                "Season shot%", "Season xG%", "Goal diff", "TOI share", "Home edge", "Band",
                 "Rk", "W", "L", "OTL", "PTS", "P%", "RW", "ROW", "GF", "GA", "DIFF", "L10", "STRK"}
 TOKENS = ["GP", "SOG", "PPP", "PIM", "TOI", "RAA", "GSAx", "HDSV%", "SV%", "DFS", "DK", "GTD", "DTD", "OT", "SO",
           "PP1", "PP2", "F1", "F2", "F3", "F4", "D1", "D2", "D3", "P1", "P2", "P3", "P4", "P5", "L3", "L5", "NHL", "UTC"]
@@ -911,6 +911,16 @@ def check_blend_panel(pg, blend, state):
     return out
 
 
+def check_form_panel(pg, comp):
+    """1.24.0: the Model tab compares the form weights in use with the earlier ones."""
+    pg.click('#tabs button[data-tab="model"]')
+    text = " ".join((pg.locator("section.form-compare").text_content() or "").split()) if pg.locator("section.form-compare").count() else ""
+    want = (["No game picked with the new weights has been settled yet"] if not comp["games"] else
+            [f"{comp['correct']} of {comp['games']}", f"{comp['previous_correct']} of {comp['games']}",
+             f"{comp['log_loss']:.4f}", f"{comp['previous_log_loss']:.4f}", f"disagreed on {comp['disagree']}"])
+    return [f"model form weights: missing {w!r} in {text[:300]!r}" for w in want if w not in text]
+
+
 CONTRAST_JS = """() => {
   const rgb = s => (s.match(/[\\d.]+/g) || []).map(Number);
   const lum = ([r, g, b]) => { const f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
@@ -1774,6 +1784,15 @@ def main():
                 fh.write("window.NDA_DATA=" + json.dumps(var) + ";\n")
             reload(pg)
             fails.extend(f"blend: {m}" for m in check_blend_panel(pg, var["model"]["market_blend"], st_name))
+        for comp in ({"games": 0}, {"games": 24, "since": "2026-12-29", "correct": 15, "previous_correct": 13, "log_loss": 0.6612,
+                                    "previous_log_loss": 0.6704, "disagree": 6, "disagree_correct": 4}):
+            var = json.loads(json.dumps(mkd))
+            var["model"]["form_comparison"] = comp
+            var["model"]["learning"]["form_model"] = "v2"
+            with open(os.path.join(noted, "data", "latest.js"), "w", encoding="utf-8") as fh:
+                fh.write("window.NDA_DATA=" + json.dumps(var) + ";\n")
+            reload(pg)
+            fails.extend(check_form_panel(pg, comp))
         # outline tags stay readable in every theme (John, 2026-11-02)
         with open(os.path.join(noted, "data", "latest.js"), "w", encoding="utf-8") as fh:
             fh.write("window.NDA_DATA=" + json.dumps(mkd) + ";\n")

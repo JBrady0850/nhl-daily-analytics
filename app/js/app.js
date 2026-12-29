@@ -4,7 +4,7 @@
    stats window) stay in this browser (localStorage). */
 (function () {
   "use strict";
-  const APP_VERSION = "1.23.2";
+  const APP_VERSION = "1.24.0";
   const REPO = "https://github.com/JBrady0850/nhl-daily-analytics";
   const PUBLIC_URL = "https://jbrady0850.github.io/nhl-daily-analytics/";
   const KEY = "nda:v1";
@@ -595,9 +595,9 @@
   function formTable(g) {
     const rows = [["away", g.away], ["home", g.home]].map(([s, ab]) => {
       const f = g[s + "_side"].form || {};
-      return `<tr>${td(`<b>${esc(ab)}</b>`)}${td(esc(f.venue || "-"))}${td(pct(f.venue_shot_share), "n")}${td(esc(f.venue_games ?? "-"), "n hm")}${td(pct(f.l5_shot_share), "n")}${td(pct(f.l3_shot_share), "n hm")}${td(esc(f.l3_record || "-"), "n hm")}${td(signed(f.l3_vs_l5_momentum, 3), "n")}${td(esc(f.rest_days ?? "-"), "n")}</tr>`;
+      return `<tr>${td(`<b>${esc(ab)}</b>`)}${td(esc(f.venue || "-"))}${td(pct(f.ssn_shot_share), "n")}${td(pct(f.ssn_xgf_pct), "n")}${td(signed(f.ssn_goal_diff_pg, 2), "n")}${td(pct(f.l5_shot_share), "n")}${td(esc(f.l5_record || "-"), "n hm")}${td(esc(f.rest_days ?? "-"), "n")}</tr>`;
     }).join("");
-    return tbl(th("Team") + th("Tonight") + th("Venue shot%", "n") + th("Venue GP", "n hm") + th("L5 shot%", "n") + th("L3 shot%", "n hm") + th("L3", "n hm") + th("L3 vs L5", "n") + th("Rest", "n"), rows);
+    return tbl(th("Team") + th("Tonight") + th("Season shot%", "n") + th("Season xG%", "n") + th("Goal diff", "n") + th("L5 shot%", "n") + th("L5 record", "n hm") + th("Rest", "n"), rows);
   }
   function vMatchups() {
     const gs = games();
@@ -1116,6 +1116,19 @@
       <div class="why-meter" role="img" aria-label="Lead: ${num(Math.max(lead, 0), 1)} of ${num(req, 1)} standard errors"><i style="width:${(B.in_use ? 100 : meter).toFixed(1)}%"></i></div>
       ${body}</div></section>`;
   }
+  // 1.24.0: the form weights changed on Dec 29, 2026; the earlier weights keep being scored beside them
+  function formPanel(M) {
+    const C = M.form_comparison;
+    if (!C) return "";
+    const n = C.games || 0;
+    const body = n ? tbl(th("Form weights") + th("Right", "n") + th("Rate", "n") + th("Log loss", "n"),
+        `<tr>${td("In use")}${td(`${esc(C.correct)} of ${esc(n)}`, "n")}${td(pct(C.correct / n), "n")}${td(num(C.log_loss, 4), "n")}</tr>
+         <tr>${td("Earlier")}${td(`${esc(C.previous_correct)} of ${esc(n)}`, "n")}${td(pct(C.previous_correct / n), "n")}${td(num(C.previous_log_loss, 4), "n")}</tr>`)
+        + `<p class="small muted">Settled games since ${esc(shortDay(C.since))}. The two disagreed on ${esc(C.disagree)}, and the weights in use were right on ${esc(C.disagree_correct)} of those. Small counts swing a lot.</p>`
+      : `<p class="small muted">No game picked with the new weights has been settled yet.</p>`;
+    return `<section class="card form-compare"><h2 style="margin-top:0">New form weights</h2>
+      <p class="small">Since Dec 29, 2026, team form counts the full season, goal difference and back-to-back games more, and the last five games less. Tested on 5,248 games of the four seasons before this one, with weights fit only on the seasons before each, the new form was right 59.2 percent of the time and the earlier one 58.5 percent. Every game is still scored with the earlier weights too, so the two can be compared here.</p>${body}</section>`;
+  }
   function vModel() {
     const M = D.model || {}, L = M.learning || {}, cur = M.settings_in_use || {}, base = M.baseline || {}, cand = M.candidate || {};
     const names = ["P1 Form", "P2 Absence", "P3 Motivation", "P4 Goalie", "P5 Friction"];
@@ -1138,9 +1151,10 @@
       `Candidate under test: scored on ${esc(fw.games)} unseen games (${esc(L.min_forward)} required), ${(fw.mean_gain || 0) > 0 ? "ahead of" : "behind"} the settings in use by ${num(Math.abs(fw.mean_gain || 0), 5)} log loss per game, ${num(Math.abs(fw.t || 0), 1)} standard errors (${num(Math.abs(L.forward_t || 2), 1)} required to go into use).`;
     const cal = (M.calibration || []).map(b => `<tr>${td(`${Math.round(b.lo * 100)}-${Math.round(Math.min(b.hi, 1) * 100)}%`)}${td(b.games, "n")}${td(b.mean_prob != null ? pct(b.mean_prob) : "-", "n")}${td(b.hit_rate != null ? pct(b.hit_rate) : "-", "n")}<td><div class="bar"><i style="width:${b.hit_rate != null ? (b.hit_rate * 100).toFixed(0) : 0}%"></i></div></td></tr>`).join("");
     return `${head("model", "Model")}${stamp()}
-      <section class="card"><h2 style="margin-top:0">Learning</h2><p>${esc(L.games || 0)} settled games this season${left}; next learning cycle at ${esc(L.next_at || "-")}. ${esc(L.cycles || 0)} cycles so far, ${esc(L.accepted_cycles || 0)} adopted.</p>${whyPanel(M, L) || `<p>${status}</p>`}
+      <section class="card"><h2 style="margin-top:0">Learning</h2><p>${esc(L.games || 0)} settled games ${L.form_model === "v2" ? "with the form weights in use (learning started again when they changed on Dec 29, 2026)" : "this season" + left}; next learning cycle at ${esc(L.next_at || "-")}. ${esc(L.cycles || 0)} cycles so far, ${esc(L.accepted_cycles || 0)} adopted.</p>${whyPanel(M, L) || `<p>${status}</p>`}
       ${L.last ? `<p class="small muted">Last cycle ${esc(L.last.cycle)}: ${esc(L.last.reason || "")}</p>` : ""}
-      ${tbl(th("Setting") + th("In use", "n") + th("Candidate", "n") + th("Baseline", "n"), set)}${candNote}<p class="tiny muted">Baseline: the 2025-26 calibration on 1,312 games. A change is adopted only after it beats the settings in use on at least 40 games it was not fit on, by two standard errors of log loss.</p></section>
+      ${tbl(th("Setting") + th("In use", "n") + th("Candidate", "n") + th("Baseline", "n"), set)}${candNote}<p class="tiny muted">Baseline: ${L.form_model === "v2" ? "the calibration on the regular seasons 2021-22 to 2025-26" : "the 2025-26 calibration on 1,312 games"}. A change is adopted only after it beats the settings in use on at least 40 games it was not fit on, by two standard errors of log loss.</p></section>
+      ${formPanel(M)}
       ${blendPanel(M)}
       <section class="card"><h2 style="margin-top:0">Calibration this season</h2><p class="small muted">How often the projected winner won in each probability band. A calibrated model's 60 percent picks win about 60 percent of the time; small bands swing a lot.</p>${cal ? tbl(th("Band") + th("Games", "n") + th("Average", "n") + th("Won", "n") + th(""), cal) : '<p class="muted">No games yet.</p>'}</section>`;
   }

@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import json
+import math
 import os
 import re
 import subprocess
@@ -9,6 +10,7 @@ import subprocess
 import pytest
 
 from nhlda import core as C
+from nhlda import raa_core as R
 from nhlda.build import check_public, standings_from, FORMAT
 from nhlda.lines import group_by_shared_ice, _overlap
 
@@ -212,9 +214,9 @@ def _ledger(tmp_path, rows):
 
 def test_season_record_and_learning_rows(tmp_path):
     rows = [{"date": "2026-10-01", "matchup": "AAA @ BBB", "projected": "BBB", "win_prob": 0.62, "tier": "HIGH",
-             "gate_cleared": 1, "actual": "BBB", "correct": 1, "brier": 0.14, "dp1": 5, "dp2": 0, "dp3": 0, "dp4": 1, "dp5": 0},
+             "gate_cleared": 1, "actual": "BBB", "correct": 1, "brier": 0.14, "dp1": 5, "dp2": 0, "dp3": 0, "dp4": 1, "dp5": 0, "form_model": "v2"},
             {"date": "2026-10-01", "matchup": "CCC @ DDD", "projected": "CCC", "win_prob": 0.53, "tier": "LOW",
-             "gate_cleared": 0, "actual": "DDD", "correct": 0, "brier": 0.28, "dp1": -2, "dp2": 0, "dp3": 0, "dp4": 0, "dp5": 1}]
+             "gate_cleared": 0, "actual": "DDD", "correct": 0, "brier": 0.28, "dp1": -2, "dp2": 0, "dp3": 0, "dp4": 0, "dp5": 1, "form_model": "v2"}]
     d = _ledger(tmp_path, rows)
     s = C.season_to_date(C.read_ledger(d))
     assert s["games"] == 2 and s["correct"] == 1 and s["gate_accuracy"] == 1.0
@@ -737,7 +739,7 @@ def test_learning_block_names_the_candidate(tmp_path):
               "candidate": {"log_loss": 0.6618, "brier": 0.2352, "accuracy": 0.5576},
               "baseline": {"log_loss": 0.6631, "brier": 0.2358, "accuracy": 0.5636}}
     base = {"k": 0.0261, "h": 1.071, "w": [1.0] * 5}
-    st = {"baseline": base, "current": base, "candidate": cand, "candidate_from": 165, "forward": [0.001, -0.002],
+    st = {"form_model": "v2", "baseline": base, "current": base, "candidate": cand, "candidate_from": 165, "forward": [0.001, -0.002],
           "next_at": 170, "history": [{"cycle": 14, "utc": "2026-10-23 14:00", "games": 165, "accepted": False,
                                         "reason": "kept", "candidate": cand, "scores": scores}]}
     (tmp_path / "learning.json").write_text(json.dumps(st), encoding="utf-8")
@@ -746,6 +748,100 @@ def test_learning_block_names_the_candidate(tmp_path):
     # the forward record keeps the latest LEARN_FORWARD_MAX games; the app uses it to say
     # what it would take for the candidate to go into use
     assert out["forward_max"] == 300
+
+
+# 1.24.0 (2026-12-29): form version 2, with version 1 scored beside it
+def _side_inputs(**kw):
+    x = {"l5_shot_share": 0.5, "ssn_shot_share": 0.5, "ssn_goal_diff_pg": 0.0, "goalie_history": [(60, 0.9015)] * 3,
+         "starter_confirmed": True, "rest_days": 2, "opp_rest_days": 2}
+    x["form2"] = {"l5_shot_share": 0.5, "ssn_shot_share": 0.5, "ssn_xg_share": 0.5, "goal_diff_pg": 0.0}
+    x["form2"].update(kw.pop("form2", {}))
+    return dict(x, **kw)
+
+
+def test_form_version_2_weights():
+    home, _ = R.compute_raa(_side_inputs(form2={"l5_shot_share": 0.52, "ssn_shot_share": 0.51, "ssn_xg_share": 0.53,
+                                                "goal_diff_pg": 0.4}))
+    assert abs(home["p1_form"] - (1.54898 + 0.4184 + 4.97469 + 3.8828)) < 0.001
+    # a back-to-back against a rested opponent, seen from both sides: 11.62 plus 1.38 a day
+    a, _ = R.compute_raa(_side_inputs(rest_days=1, opp_rest_days=3))
+    b, _ = R.compute_raa(_side_inputs(rest_days=3, opp_rest_days=1))
+    assert abs((b["p5_friction"] - a["p5_friction"]) - (11.62 + 2 * 1.38)) < 0.001
+    # even teams: home ice alone, 53.2 percent
+    even, _ = R.compute_raa(_side_inputs())
+    C._apply_learning(C._baseline_settings())
+    assert R.compute_win_probability(even["adj_raa"], even["adj_raa"])["home_win_prob"] == 0.5316
+
+
+def test_season_rates_lean_on_last_season():
+    assert R.form2_rate(None, 0, 0.54, 0.5) == 0.52                       # no game yet: half of last season's lead
+    assert abs(R.form2_rate(0.56, 12, 0.54, 0.5) - 0.54) < 1e-9           # 12 games: halfway
+    assert R.form2_rate(None, 0, None, 0.5) == 0.5
+
+
+def test_previous_version_is_scored_beside_version_2():
+    h = _side_inputs(l5_shot_share=0.55, ssn_shot_share=0.52, ssn_goal_diff_pg=0.5)
+    a = _side_inputs(form2={"ssn_xg_share": 0.6})
+    old_h, _ = R.compute_raa({k: v for k, v in h.items() if k != "form2"})
+    old_a, _ = R.compute_raa({k: v for k, v in a.items() if k != "form2"})
+    want = 1 / (1 + math.exp(-0.0261 * (old_h["adj_raa"] + 1.071 - old_a["adj_raa"])))
+    assert abs(R.previous_home_prob(h, a) - want) < 0.0002
+    assert R.previous_home_prob(dict(h, starter_confirmed=False), a) is None
+    assert C.form_model_for(3) == "v1" and C.form_model_for(2) == R.FORM_MODEL == "v2"
+
+
+def test_form2_inputs_read_the_season_and_last_season():
+    from nhlda.data import MoneyPuckLoader, TeamGameLog
+    gl, mp = TeamGameLog("2026-09-29", "2026-12-29"), MoneyPuckLoader(2026)
+    row = lambda d, sf, sa, gf, ga: {"date": d, "game_id": 1, "sf": sf, "sa": sa, "gf": gf, "ga": ga, "pp": 0, "pk": 0,
+                                     "pts": 0, "win": 0}
+    gl.by_team["AAA"] = ([row(f"2026-10-{i + 1:02d}", 30, 30, 2, 2) for i in range(7)]
+                         + [row(f"2026-11-{i + 1:02d}", 33, 27, 4, 2) for i in range(5)])
+    mp.teams = {"AAA": {"xGoalsPercentage": "0.56", "games_played": "12"}}
+    mp.prior_teams = {"AAA": {"xGoalsPercentage": "0.48", "games_played": "82", "shotsOnGoalFor": "52",
+                              "shotsOnGoalAgainst": "48", "goalsFor": "282", "goalsAgainst": "200"}}
+    f = C.form2_inputs(gl, mp, "AAA")
+    assert abs(f["l5_shot_share"] - 0.55) < 1e-9
+    assert abs(f["ssn_shot_share"] - (375 / 720 + 0.51) / 2) < 1e-9
+    assert abs(f["ssn_xg_share"] - (0.56 + 0.49) / 2) < 1e-9
+    assert abs(f["goal_diff_pg"] - (10 / 12 + 0.5) / 2) < 1e-9
+    mp.teams, mp.prior_teams = {}, {}                                     # MoneyPuck unreachable
+    f = C.form2_inputs(gl, mp, "AAA")
+    assert f["ssn_xg_share"] == f["ssn_shot_share"]
+    assert C.form2_inputs(gl, mp, "ZZZ") == {"l5_shot_share": 0.5, "ssn_shot_share": 0.5, "ssn_xg_share": 0.5,
+                                             "goal_diff_pg": 0.0}
+
+
+def test_learning_starts_again_when_the_form_version_changes(tmp_path):
+    v1 = {"baseline": {"k": 0.0261, "h": 1.071, "w": [1.0] * 5}, "current": {"k": 0.027, "h": 1.5, "w": [1.1] * 5},
+          "candidate": None, "candidate_from": 630, "forward": [], "next_at": 640, "history": [{"cycle": 1}],
+          "market_blend": {"weight": 0.5, "since": "2026-11-02", "adopted_utc": "2026-11-08 15:01",
+                           "adopted_test": {"games": 41, "mean_gain": 0.01, "t": -2.1, "passed": True}}}
+    (tmp_path / "learning.json").write_text(json.dumps(v1), encoding="utf-8")
+    old_row = {"date": "2026-12-28", "matchup": "AAA @ BBB", "projected": "BBB", "win_prob": 0.6, "actual": "BBB",
+               "correct": 1, "dp1": 5, "dp2": 0, "dp3": 0, "dp4": 0, "dp5": 0}
+    d = _ledger(tmp_path, [old_row, dict(old_row, date="2026-12-29", form_model="v2")])
+    out = C.run_learning(d)
+    assert out["games"] == 1 and out["cycles"] == 0 and out["next_at"] == 10 and out["form_model"] == "v2"
+    assert out["current"] == {"k": 0.0261, "h": 4.844, "w": [1.0] * 5} and R.HOME_ADVANTAGE == 4.844
+    assert C.market_blend(d)["in_use"] is True                            # the blend stays in use
+    assert json.loads((tmp_path / "learning_form_v1.json").read_text(encoding="utf-8")) == v1
+    assert C.run_learning(d)["games"] == 1                                # the second run changes nothing
+
+
+def test_ledger_gains_the_new_columns_and_keeps_its_rows(tmp_path):
+    p = tmp_path / C.LEDGER_NAME
+    old = C.LEDGER_FIELDS[:-2]
+    p.write_text(",".join(old) + "\n" + ",".join(["2026-12-28", "AAA @ BBB", "BBB", "0.6"] + ["1"] * (len(old) - 4)) + "\n",
+                 encoding="utf-8", newline="\n")
+    C._append_ledger(str(tmp_path), [{"date": "2026-12-29", "matchup": "CCC @ DDD", "projected": "CCC", "win_prob": 0.55,
+                                      "actual": "DDD", "correct": 0, "form_model": "v2", "previous_home_prob": 0.52}])
+    rows = C.read_ledger(str(tmp_path))
+    assert len(rows) == 2 and rows[0]["dp5"] == "1" and rows[0]["form_model"] == "" and rows[1]["previous_home_prob"] == "0.52"
+    c = C.form_comparison(rows)
+    assert (c["games"], c["correct"], c["previous_correct"], c["disagree"], c["disagree_correct"]) == (1, 0, 1, 1, 0)
+    assert abs(c["log_loss"] - round(-math.log(0.45), 4)) < 1e-9 and c["previous_log_loss"] == round(-math.log(0.52), 4)
+    assert C.season_to_date(rows)["form_comparison"] == c
 
 
 def test_sample_model_block_carries_the_candidate():
@@ -1743,7 +1839,7 @@ def test_learning_leaves_out_the_games_picked_without_team_form(tmp_path):
     def row(day):
         return {"date": day, "matchup": "AAA @ BBB", "projected": "BBB", "win_prob": 0.62, "tier": "HIGH",
                 "gate_cleared": 1, "actual": "BBB", "correct": 1, "brier": 0.14,
-                "dp1": 5, "dp2": 0, "dp3": 0, "dp4": 1, "dp5": 0}
+                "dp1": 5, "dp2": 0, "dp3": 0, "dp4": 1, "dp5": 0, "form_model": "v2"}
     d = _ledger(tmp_path, [row(x) for x in ("2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-26")])
     rows, skipped = C._learning_rows(d)
     assert len(rows) == 2 and skipped == 3                                   # the first and last date are both left out
@@ -1751,4 +1847,4 @@ def test_learning_leaves_out_the_games_picked_without_team_form(tmp_path):
     assert out["games"] == 2 and out["left_out"] == {"games": 3, "from": "2026-12-17", "to": "2026-12-22"}
     assert C.season_to_date(C.read_ledger(d))["games"] == 5                  # the published record still counts them
     assert sum(b["games"] for b in C.calibration_bins(C.read_ledger(d))) == 5
-    assert '"left_out")}' in open(os.path.join(ROOT, "nhlda", "build.py"), encoding="utf-8").read()
+    assert '"left_out",' in open(os.path.join(ROOT, "nhlda", "build.py"), encoding="utf-8").read()

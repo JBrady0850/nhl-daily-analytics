@@ -12,9 +12,14 @@ What the app can and cannot do. Read this before you rely on a number.
   model is shown for what it is, not as an edge. A card tags a game where the market
   favors the other team, and since Nov 2, 2026 a 50/50 blend of model and market is
   under test (Model tab); it is used only if it proves better on 40 or more games.
-- Early in the season the form factor leans on last season while each team has fewer
-  than 5 games. The motivation factor (playoff race) stays off until 35 percent of the
-  season has been played.
+- The form factor pulls each team's season numbers toward last season's, which counts
+  as 12 games, so it leans on last season early and hardly at all by midseason.
+- The form weights changed on December 29, 2026. Tested season by season on 5,248 games,
+  with weights fit only on the seasons before, the new form was right 59.2 percent of the
+  time and the earlier one 58.5: a small gain that a few weeks of results cannot confirm. The Model tab keeps the
+  record of both. The playoffs still use the earlier weights.
+- The motivation factor (playoff race) stays off until 35 percent of the season has
+  been played.
 - The model changes its settings only after a new setting proves better on games it
   was not fit on. That takes many games, so most of the season runs on the same
   settings.

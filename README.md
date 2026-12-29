@@ -112,7 +112,7 @@ always has the latest data.
 | **Matchups** | Each game's five-factor scores side by side, recent shot share and form, and the key missing players. |
 | **Standings** | The league standings four ways: Wild Card (the top three in each division, then the wild-card race with the playoff line drawn under the second wild card), Division, Conference and League. Each row has games played, wins, losses, overtime losses, points, points percentage, regulation and regulation-plus-overtime wins, goals for and against, goal differential, the last 10 games and the current streak. Your teams are shaded, and the app remembers the view you picked. |
 | **Results** | Last night's picks against the finals, the season pick rate, results by confidence tier, and a comparison with the betting market. |
-| **Model** | The model's settings in use beside the candidate under test and the 2025-26 baseline (with each one's score this season), its learning progress, and a calibration table: how often picks in each probability band actually won. |
+| **Model** | The model's settings in use beside the candidate under test and the baseline (with each one's score this season), its learning progress, and a calibration table: how often picks in each probability band actually won. |
 | **DFS** | Projected DraftKings fantasy points for the top 30 skaters, and for every probable starting goalie tonight sorted by his team's win probability, highest first. |
 | **Settings** | Install steps with a QR code, the data date and its update number, the update schedule in your time, privacy notes and a button that clears your saved teams. |
 | **Help** | How it works, the recent data updates (number, time, why and what changed), and plain-language definitions for every term and column. |
@@ -183,15 +183,17 @@ Each team gets a score on a neutral 50.0 baseline from five factors:
 
 | Factor | What it measures |
 | --- | --- |
-| P1 Form | Shot share over the last 5 games and the season, blended with expected-goal share, goal differential per game, the home or road split, and a small last-3-games term. |
+| P1 Form | Season expected-goal share, goal differential per game and shot share, plus shot share over the last 5 games. The season numbers are pulled toward last season's while this one is young. |
 | P2 Absence | Rating points lost to regular players who are out, weighted by their share of ice time and scoring. |
 | P3 Motivation | Playoff-race pressure. Inactive before 35 percent of the season. |
 | P4 Goalie | The probable starter's recent save percentage against the league average, less a rust penalty after 10 or more days without a start. |
 | P5 Friction | Rest days and back-to-back games against the opponent's. |
 
 The gap between the two teams' scores, plus home ice, sets the win probability through
-a logistic curve. The settings came from a calibration on 1,312 games of the 2025-26
-season. Every 10 settled games the model proposes new settings, but it adopts them
+a logistic curve. The slope came from a calibration on 1,312 games of the 2025-26
+season; the form, rest and home-ice weights in use since Dec 29, 2026 came from the
+regular seasons 2021-22 to 2025-26. Every game is also scored with the earlier weights,
+and the Model tab compares the two. Every 10 settled games the model proposes new settings, but it adopts them
 only after they beat the settings in use on at least 40 later games they were not fit
 on, by two standard errors of log loss. Until then nothing changes. The Model tab
 shows where that test stands.
