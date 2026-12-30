@@ -3,17 +3,17 @@
  "games": [
   {
    "matchup": "TOR @ LAK",
-   "home_win_prob": 0.6505,
+   "home_win_prob": 0.6486,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.5945,
-    "away_prob": 0.4055,
+    "home_prob": 0.5908,
+    "away_prob": 0.4092,
     "books": 6
    },
    "model_home_win_prob": 0.7065,
    "form_model": "v2",
-   "previous_home_win_prob": 0.6033,
+   "previous_home_win_prob": 0.6015,
    "home_pillars": {
     "p1_form": 1.267,
     "p2_absence": -2.909,
@@ -123,17 +123,17 @@
   },
   {
    "matchup": "SEA @ VAN",
-   "home_win_prob": 0.5167,
+   "home_win_prob": 0.5161,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4912,
-    "away_prob": 0.5088,
+    "home_prob": 0.4901,
+    "away_prob": 0.5099,
     "books": 6
    },
    "model_home_win_prob": 0.5422,
    "form_model": "v2",
-   "previous_home_win_prob": 0.5045,
+   "previous_home_win_prob": 0.504,
    "home_pillars": {
     "p1_form": -30.0,
     "p2_absence": -10.709,

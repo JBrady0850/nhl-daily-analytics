@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.20",
-   "date": "2026-12-26",
-   "n": 20,
-   "utc": "2026-12-27T00:46:32Z",
-   "why": "Game-day watch: WSH lineup changed on Daily Faceoff (Sammi Silber)",
-   "changes": [
-    "Injury list: added Viktor Arvidsson (DET, OUT)",
-    "Lines changed: DET, TOR, WSH"
-   ]
-  },
-  {
    "id": "2026-12-26.21",
    "date": "2026-12-26",
    "n": 21,
@@ -881,6 +870,22 @@
     "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
     "Injury list: added Jack Quinn (BUF, OUT)",
     "Injury list: Jason Zucker (BUF) IR to DTD"
+   ]
+  },
+  {
+   "id": "2026-12-30.5",
+   "date": "2026-12-30",
+   "n": 5,
+   "utc": "2026-12-30T17:46:25Z",
+   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Jeff Paterson",
+   "changes": [
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 4 more changes"
    ]
   }
  ]
