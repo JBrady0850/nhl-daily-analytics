@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.2",
-   "date": "2026-12-27",
-   "n": 2,
-   "utc": "2026-12-27T15:31:20Z",
-   "why": "Game-day watch: EDM goalie: Devon Levi (no report) -> Devon Levi (Confirmed), reported by Mark Scheig",
-   "changes": [
-    "EDM goalie: Devon Levi (projected) to Devon Levi (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: added Max Domi (TOR, LTIR)",
-    "Injury list: 5 more changes",
-    "Lines changed: MTL, SJS"
-   ]
-  },
-  {
    "id": "2026-12-27.3",
    "date": "2026-12-27",
    "n": 3,
@@ -871,6 +853,23 @@
    "why": "Game-day watch: LAK goalie: Anton Forsberg (Likely) -> Anton Forsberg (Confirmed), reported by Alexander Legget",
    "changes": [
     "LAK goalie: Anton Forsberg (projected) to Anton Forsberg (confirmed)"
+   ]
+  },
+  {
+   "id": "2026-12-30.8",
+   "date": "2026-12-30",
+   "n": 8,
+   "utc": "2026-12-30T19:46:29Z",
+   "why": "Game-day watch: NYI goalie: Ilya Sorokin (Likely) -> Ilya Sorokin (Confirmed), reported by Stefen Rosner",
+   "changes": [
+    "NYI goalie: Ilya Sorokin (projected) to Ilya Sorokin (confirmed)",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 4 more changes"
    ]
   }
  ]
