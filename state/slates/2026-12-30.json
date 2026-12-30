@@ -3,17 +3,17 @@
  "games": [
   {
    "matchup": "BUF @ FLA",
-   "home_win_prob": 0.6545,
+   "home_win_prob": 0.6565,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.6251,
-    "away_prob": 0.3749,
+    "home_prob": 0.6291,
+    "away_prob": 0.3709,
     "books": 6
    },
    "model_home_win_prob": 0.684,
    "form_model": "v2",
-   "previous_home_win_prob": 0.6467,
+   "previous_home_win_prob": 0.6487,
    "home_pillars": {
     "p1_form": 11.68,
     "p2_absence": 1.346,
@@ -93,17 +93,17 @@
   },
   {
    "matchup": "EDM @ BOS",
-   "home_win_prob": 0.4317,
+   "home_win_prob": 0.4322,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4476,
-    "away_prob": 0.5524,
+    "home_prob": 0.4484,
+    "away_prob": 0.5516,
     "books": 6
    },
    "model_home_win_prob": 0.4159,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4368,
+   "previous_home_win_prob": 0.4373,
    "home_pillars": {
     "p1_form": -7.787,
     "p2_absence": -7.684,
@@ -123,17 +123,17 @@
   },
   {
    "matchup": "SEA @ VAN",
-   "home_win_prob": 0.5138,
+   "home_win_prob": 0.5125,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4853,
-    "away_prob": 0.5147,
+    "home_prob": 0.4828,
+    "away_prob": 0.5172,
     "books": 6
    },
    "model_home_win_prob": 0.5422,
    "form_model": "v2",
-   "previous_home_win_prob": 0.5016,
+   "previous_home_win_prob": 0.5003,
    "home_pillars": {
     "p1_form": -30.0,
     "p2_absence": -10.709,

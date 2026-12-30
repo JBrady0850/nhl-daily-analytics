@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.6",
-   "date": "2026-12-27",
-   "n": 6,
-   "utc": "2026-12-27T19:36:26Z",
-   "why": "Game-day watch: CHI goalie: Spencer Knight (no report) -> Spencer Knight (Confirmed), reported by Ben Pope",
-   "changes": [
-    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
-    "Injury list: added Marcus Foligno (MIN, DTD)",
-    "Injury list: Zach Bogosian (MIN) DTD to OUT",
-    "Injury list: Dylan Larkin (MTL) OUT to IR",
-    "Injury list: Ryker Evans (SEA) DTD to IR",
-    "Lines changed: MIN, SEA"
-   ]
-  },
-  {
    "id": "2026-12-27.7",
    "date": "2026-12-27",
    "n": 7,
@@ -874,6 +859,25 @@
     "Injury list: added Oliver Bjorkstrand (NYR, IR)",
     "Injury list: added Igor Shesterkin (NYR, LTIR)",
     "Injury list: 21 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-30.12",
+   "date": "2026-12-30",
+   "n": 12,
+   "utc": "2026-12-30T23:46:29Z",
+   "why": "Game-day watch: BUF lineup changed on Daily Faceoff (Mike Harrington)",
+   "changes": [
+    "Final: WSH 4, NYI 2, the pick won",
+    "New Game Score (latest finished game): NYI, WSH",
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 4 more changes",
+    "Lines changed: BUF, TBL"
    ]
   }
  ]
