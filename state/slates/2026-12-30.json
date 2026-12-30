@@ -33,17 +33,17 @@
   },
   {
    "matchup": "TOR @ LAK",
-   "home_win_prob": 0.6478,
+   "home_win_prob": 0.647,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.589,
-    "away_prob": 0.411,
+    "home_prob": 0.5875,
+    "away_prob": 0.4125,
     "books": 6
    },
    "model_home_win_prob": 0.7065,
    "form_model": "v2",
-   "previous_home_win_prob": 0.6005,
+   "previous_home_win_prob": 0.5998,
    "home_pillars": {
     "p1_form": 1.267,
     "p2_absence": -2.909,
@@ -101,9 +101,9 @@
     "away_prob": 0.5524,
     "books": 6
    },
-   "model_home_win_prob": 0.4158,
+   "model_home_win_prob": 0.4159,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4367,
+   "previous_home_win_prob": 0.4368,
    "home_pillars": {
     "p1_form": -7.787,
     "p2_absence": -7.684,
@@ -114,26 +114,26 @@
    },
    "away_pillars": {
     "p1_form": 6.896,
-    "p2_absence": -2.335,
+    "p2_absence": -2.355,
     "p3_motivation": 1.062,
     "p4_gvi": 2.166,
     "p5_friction": -0.69,
-    "adj_raa": 57.099
+    "adj_raa": 57.079
    }
   },
   {
    "matchup": "SEA @ VAN",
-   "home_win_prob": 0.5167,
+   "home_win_prob": 0.5138,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4912,
-    "away_prob": 0.5088,
+    "home_prob": 0.4853,
+    "away_prob": 0.5147,
     "books": 6
    },
    "model_home_win_prob": 0.5422,
    "form_model": "v2",
-   "previous_home_win_prob": 0.5045,
+   "previous_home_win_prob": 0.5016,
    "home_pillars": {
     "p1_form": -30.0,
     "p2_absence": -10.709,

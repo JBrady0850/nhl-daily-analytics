@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.5",
-   "date": "2026-12-27",
-   "n": 5,
-   "utc": "2026-12-27T18:31:05Z",
-   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by Jackie Spiegel",
-   "changes": [
-    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
-    "Injury list: added Cole Reinhardt (VAN, OUT)",
-    "Injury list: removed Sandis Vilmanis (FLA)",
-    "Injury list: removed Dan Vladar (PHI)",
-    "Injury list: Josh Norris (BUF) DTD to OUT",
-    "Lines changed: PIT"
-   ]
-  },
-  {
    "id": "2026-12-27.6",
    "date": "2026-12-27",
    "n": 6,
@@ -873,6 +858,22 @@
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 4 more changes",
     "Lines changed: WSH"
+   ]
+  },
+  {
+   "id": "2026-12-30.11",
+   "date": "2026-12-30",
+   "n": 11,
+   "utc": "2026-12-30T22:46:09Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Injury list: added Ross Colton (NSH, DTD)",
+    "Injury list: added Ben Hutton (NYI, DTD)",
+    "Injury list: added Ryan Pulock (NYI, DTD)",
+    "Injury list: added Victor Eklund (NYI, DTD)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: 21 more changes"
    ]
   }
  ]

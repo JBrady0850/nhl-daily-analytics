@@ -2181,14 +2181,6 @@
 },
 {
 "team": "EDM",
-"name": "Max Jones",
-"player_id": "8479368",
-"position": "L",
-"role": "skater",
-"jersey": 46
-},
-{
-"team": "EDM",
 "name": "Zach Hyman",
 "player_id": "8475786",
 "position": "L",
@@ -3098,6 +3090,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 7
+},
+{
+"team": "NJD",
+"name": "Ethan Edwards",
+"player_id": "8482194",
+"position": "D",
+"role": "skater",
+"jersey": 73
 },
 {
 "team": "NJD",
