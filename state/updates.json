@@ -1,21 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.19",
-   "date": "2026-12-26",
-   "n": 19,
-   "utc": "2026-12-26T23:46:33Z",
-   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (Likely) -> Pyotr Kochetkov (Confirmed), reported by Josh Getzoff; BUF goalie: Colten Ellis (Likely) -> Colten Ellis (Confirmed), reported by Heather Engel; BOS lineup changed on Daily Faceoff (Russ Macias); NSH goalie: Juuse Saros (Likely) -> Juuse Sar...",
-   "changes": [
-    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
-    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
-    "NSH goalie: Juuse Saros (projected) to Juuse Saros (confirmed)",
-    "Injury list: added Jeremy Swayman (BOS, OUT)",
-    "Injury list: Evgeni Malkin (PIT) DTD to OUT",
-    "Lines changed: BOS"
-   ]
-  },
-  {
    "id": "2026-12-26.20",
    "date": "2026-12-26",
    "n": 20,
@@ -884,6 +869,18 @@
     "Injury list: added Ryan Graves (PIT, IR)",
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 4 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-30.4",
+   "date": "2026-12-30",
+   "n": 4,
+   "utc": "2026-12-30T17:16:11Z",
+   "why": "Game-day watch: BUF goalie: Ukko-Pekka Luukkonen (Likely) -> Ukko-Pekka Luukkonen (Confirmed), reported by Mike Harrington",
+   "changes": [
+    "BUF goalie: Ukko-Pekka Luukkonen (projected) to Ukko-Pekka Luukkonen (confirmed)",
+    "Injury list: added Jack Quinn (BUF, OUT)",
+    "Injury list: Jason Zucker (BUF) IR to DTD"
    ]
   }
  ]

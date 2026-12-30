@@ -3,17 +3,17 @@
  "games": [
   {
    "matchup": "TOR @ LAK",
-   "home_win_prob": 0.6506,
+   "home_win_prob": 0.6505,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.5948,
-    "away_prob": 0.4052,
+    "home_prob": 0.5945,
+    "away_prob": 0.4055,
     "books": 6
    },
    "model_home_win_prob": 0.7065,
    "form_model": "v2",
-   "previous_home_win_prob": 0.6035,
+   "previous_home_win_prob": 0.6033,
    "home_pillars": {
     "p1_form": 1.267,
     "p2_absence": -2.909,
@@ -93,17 +93,17 @@
   },
   {
    "matchup": "EDM @ BOS",
-   "home_win_prob": 0.4335,
+   "home_win_prob": 0.4318,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4513,
-    "away_prob": 0.5487,
+    "home_prob": 0.4478,
+    "away_prob": 0.5522,
     "books": 6
    },
    "model_home_win_prob": 0.4158,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4386,
+   "previous_home_win_prob": 0.4368,
    "home_pillars": {
     "p1_form": -7.787,
     "p2_absence": -7.684,
