@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.11",
-   "date": "2026-12-26",
-   "n": 11,
-   "utc": "2026-12-26T18:43:08Z",
-   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Jet Greaves (Likely), reported by Craig Merz; VAN goalie: Leevi Merilainen (no report) -> Leevi Merilainen (Likely), reported by Ryan Pike",
-   "changes": [
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Lines changed: CGY, CHI, NJD, TOR, VAN, WPG"
-   ]
-  },
-  {
    "id": "2026-12-26.12",
    "date": "2026-12-26",
    "n": 12,
@@ -881,6 +870,25 @@
     "Injury list: Ross Colton (NSH) DTD to OUT",
     "Injury list: Brandon Hagel (TBL) DTD to OUT",
     "Lines changed: NSH, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-29.18",
+   "date": "2026-12-29",
+   "n": 18,
+   "utc": "2026-12-30T00:46:21Z",
+   "why": "Game-day watch: VGK goalie: Adin Hill (no report) -> Adin Hill (Confirmed), reported by @GoldenKnights; CHI goalie: Spencer Knight (Likely) -> Spencer Knight (Confirmed), reported by Ben Pope; CGY lineup changed on Daily Faceoff (Ryan Pike)",
+   "changes": [
+    "VGK goalie: Adin Hill (projected) to Adin Hill (confirmed)",
+    "CHI goalie: Spencer Knight (projected) to Spencer Knight (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Thatcher Demko (VAN, IR)",
+    "Injury list: added Nick Bjugstad (WPG, LTIR)",
+    "Injury list: 6 more changes",
+    "Lines changed: CGY, MTL"
    ]
   }
  ]

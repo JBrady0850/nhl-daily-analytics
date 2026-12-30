@@ -33,17 +33,17 @@
   },
   {
    "matchup": "STL @ COL",
-   "home_win_prob": 0.6566,
+   "home_win_prob": 0.6572,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.6473,
-    "away_prob": 0.3527,
+    "home_prob": 0.6485,
+    "away_prob": 0.3515,
     "books": 6
    },
    "model_home_win_prob": 0.6659,
    "form_model": "v2",
-   "previous_home_win_prob": 0.6096,
+   "previous_home_win_prob": 0.6102,
    "home_pillars": {
     "p1_form": 22.772,
     "p2_absence": 0.387,
@@ -93,17 +93,17 @@
   },
   {
    "matchup": "VGK @ CHI",
-   "home_win_prob": 0.4126,
+   "home_win_prob": 0.4119,
    "tier": "HIGH",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4007,
-    "away_prob": 0.5993,
+    "home_prob": 0.3993,
+    "away_prob": 0.6007,
     "books": 6
    },
    "model_home_win_prob": 0.4245,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4438,
+   "previous_home_win_prob": 0.4431,
    "home_pillars": {
     "p1_form": -20.932,
     "p2_absence": -5.427,
@@ -243,17 +243,17 @@
   },
   {
    "matchup": "PHI @ SEA",
-   "home_win_prob": 0.4839,
+   "home_win_prob": 0.4836,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4488,
-    "away_prob": 0.5512,
+    "home_prob": 0.448,
+    "away_prob": 0.552,
     "books": 6
    },
    "model_home_win_prob": 0.5191,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4895,
+   "previous_home_win_prob": 0.4891,
    "home_pillars": {
     "p1_form": -15.358,
     "p2_absence": -6.481,
@@ -273,17 +273,17 @@
   },
   {
    "matchup": "TOR @ ANA",
-   "home_win_prob": 0.5117,
+   "home_win_prob": 0.5101,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4937,
-    "away_prob": 0.5063,
+    "home_prob": 0.4905,
+    "away_prob": 0.5095,
     "books": 6
    },
    "model_home_win_prob": 0.5297,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4867,
+   "previous_home_win_prob": 0.4851,
    "home_pillars": {
     "p1_form": 1.189,
     "p2_absence": -4.822,
