@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.16",
-   "date": "2026-12-26",
-   "n": 16,
-   "utc": "2026-12-26T20:01:14Z",
-   "why": "Game-day watch: VGK goalie: Adin Hill (no report) -> Adin Hill (Likely), reported by Max Miller",
-   "changes": [
-    "Injury list: removed Ivar Stenberg (SJS)",
-    "Injury list: Michael Misa (SJS) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-12-26.17",
    "date": "2026-12-26",
    "n": 17,
@@ -883,6 +872,27 @@
    "changes": [
     "SEA goalie: Philipp Grubauer (projected) to Philipp Grubauer (confirmed)",
     "Injury list: Mackenzie Blackwood (COL) IR to LTIR"
+   ]
+  },
+  {
+   "id": "2026-12-30.1",
+   "date": "2026-12-30",
+   "n": 1,
+   "utc": "2026-12-30T15:01:26Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Wed, Dec 30: 5 games",
+    "New Game Score (latest finished game): ANA, CAR, CBJ, CGY, CHI, COL, DAL, DET, MTL, NJD, NSH, NYR, OTT, PHI, PIT, SEA, SJS, STL, TBL, TOR, UTA, VGK",
+    "Season record: 11 more games settled (636 in all)",
+    "Model learning cycle 1 run",
+    "Injury list: added Jeremy Swayman (BOS, DTD)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, IR)",
+    "Injury list: added Anton Silaev (NJD, DTD)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: 10 more changes",
+    "Lines changed: MTL, NSH"
    ]
   }
  ]

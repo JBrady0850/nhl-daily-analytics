@@ -22,11 +22,87 @@
    1.0
   ]
  },
- "candidate": null,
- "candidate_from": 0,
+ "candidate": {
+  "k": 0.026822,
+  "h": 4.7737,
+  "w": [
+   0.9803,
+   1.0898,
+   0.9,
+   1.044,
+   0.986
+  ]
+ },
+ "candidate_from": 11,
  "forward": [],
- "next_at": 10,
- "history": [],
+ "next_at": 20,
+ "history": [
+  {
+   "cycle": 1,
+   "utc": "2026-12-30 15:00",
+   "games": 11,
+   "new_games_scored": 0,
+   "accepted": false,
+   "reason": "first candidate proposed; it is tested on the games that settle from now on",
+   "forward": {
+    "games": 0,
+    "mean_gain": null,
+    "t": null,
+    "passed": false
+   },
+   "before": {
+    "k": 0.0261,
+    "h": 4.844,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "after": {
+    "k": 0.0261,
+    "h": 4.844,
+    "w": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "tested": null,
+   "candidate": {
+    "k": 0.026822,
+    "h": 4.7737,
+    "w": [
+     0.9803,
+     1.0898,
+     0.9,
+     1.044,
+     0.986
+    ]
+   },
+   "scores": {
+    "in_use": {
+     "log_loss": 0.5812,
+     "brier": 0.1959,
+     "accuracy": 0.7273
+    },
+    "candidate": {
+     "log_loss": 0.5759,
+     "brier": 0.1934,
+     "accuracy": 0.7273
+    },
+    "baseline": {
+     "log_loss": 0.5812,
+     "brier": 0.1959,
+     "accuracy": 0.7273
+    }
+   }
+  }
+ ],
  "market_blend": {
   "weight": 0.5,
   "since": "2026-11-02",
