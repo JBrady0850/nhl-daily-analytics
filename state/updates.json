@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.13",
-   "date": "2026-12-26",
-   "n": 13,
-   "utc": "2026-12-26T18:49:12Z",
-   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Likely), reported by Eduardo Encina",
-   "changes": [
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: 4 more changes"
-   ]
-  },
-  {
    "id": "2026-12-26.14",
    "date": "2026-12-26",
    "n": 14,
@@ -890,6 +874,22 @@
    "changes": [
     "TOR goalie: Anthony Stolarz (projected) to Anthony Stolarz (confirmed)",
     "Lines changed: CBJ, SJS, STL"
+   ]
+  },
+  {
+   "id": "2026-12-29.20",
+   "date": "2026-12-29",
+   "n": 20,
+   "utc": "2026-12-30T01:16:46Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Likely), reported by St. Louis Blues",
+   "changes": [
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Jonah Gadjovich (FLA)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: removed Thatcher Demko (VAN)",
+    "Injury list: removed Nick Bjugstad (WPG)",
+    "Injury list: 4 more changes"
    ]
   }
  ]
