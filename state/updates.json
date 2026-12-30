@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.12",
-   "date": "2026-12-26",
-   "n": 12,
-   "utc": "2026-12-26T18:47:40Z",
-   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Likely), reported by Eduardo Encina",
-   "changes": [
-    "Injury list: removed Mathieu Olivier (CBJ)"
-   ]
-  },
-  {
    "id": "2026-12-26.13",
    "date": "2026-12-26",
    "n": 13,
@@ -889,6 +879,17 @@
     "Injury list: added Nick Bjugstad (WPG, LTIR)",
     "Injury list: 6 more changes",
     "Lines changed: CGY, MTL"
+   ]
+  },
+  {
+   "id": "2026-12-29.19",
+   "date": "2026-12-29",
+   "n": 19,
+   "utc": "2026-12-30T01:01:35Z",
+   "why": "Game-day watch: STL lineup changed on Daily Faceoff (Chris Pinkert); TOR goalie: Anthony Stolarz (no report) -> Anthony Stolarz (Confirmed), reported by David Alter",
+   "changes": [
+    "TOR goalie: Anthony Stolarz (projected) to Anthony Stolarz (confirmed)",
+    "Lines changed: CBJ, SJS, STL"
    ]
   }
  ]
