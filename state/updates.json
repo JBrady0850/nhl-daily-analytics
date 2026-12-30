@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.15",
-   "date": "2026-12-26",
-   "n": 15,
-   "utc": "2026-12-26T19:16:40Z",
-   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Confirmed), reported by Max Miller",
-   "changes": [
-    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
-    "UTA @ LAK pick: LAK 50.0% to UTA 50.3%",
-    "Injury list: removed Elias Salomonsson (WPG)"
-   ]
-  },
-  {
    "id": "2026-12-26.16",
    "date": "2026-12-26",
    "n": 16,
@@ -884,6 +872,17 @@
     "NJD goalie: Connor Hellebuyck (projected) to Connor Hellebuyck (confirmed)",
     "Injury list: removed Logan O'Connor (COL)",
     "Lines changed: COL, UTA"
+   ]
+  },
+  {
+   "id": "2026-12-29.22",
+   "date": "2026-12-29",
+   "n": 22,
+   "utc": "2026-12-30T02:31:38Z",
+   "why": "Game-day watch: SEA goalie: Philipp Grubauer (Likely) -> Philipp Grubauer (Confirmed), reported by @CirclingSports",
+   "changes": [
+    "SEA goalie: Philipp Grubauer (projected) to Philipp Grubauer (confirmed)",
+    "Injury list: Mackenzie Blackwood (COL) IR to LTIR"
    ]
   }
  ]
