@@ -1,25 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.4",
-   "date": "2026-12-27",
-   "n": 4,
-   "utc": "2026-12-27T17:46:11Z",
-   "why": "Game-day watch: OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Confirmed), reported by Andrew Wilimek; DAL goalie: Jake Oettinger (no report) -> Jake Oettinger (Confirmed), reported by Mike Heika",
-   "changes": [
-    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
-    "DAL goalie: Jake Oettinger (projected) to Jake Oettinger (confirmed)",
-    "Injury list: added Casey DeSmith (DAL, OUT)",
-    "Injury list: added Connor Dewar (PIT, DTD)",
-    "Injury list: removed Cole Koepke (WPG)",
-    "Injury list: Dylan Larkin (MTL) DTD to OUT",
-    "Injury list: Juraj Slafkovsky (MTL) DTD to OUT",
-    "Injury list: Ivan Demidov (MTL) DTD to OUT",
-    "Injury list: 1 more changes",
-    "Lines changed: DAL, MTL, NSH, VAN"
-   ]
-  },
-  {
    "id": "2026-12-27.5",
    "date": "2026-12-27",
    "n": 5,
@@ -875,6 +856,23 @@
     "Injury list: added Ryan Graves (PIT, IR)",
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 4 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-30.10",
+   "date": "2026-12-30",
+   "n": 10,
+   "utc": "2026-12-30T20:42:32Z",
+   "why": "Game-day watch: WSH lineup changed on Daily Faceoff (Sammi Silber)",
+   "changes": [
+    "Injury list: removed Oliver Bjorkstrand (NYR)",
+    "Injury list: removed Igor Shesterkin (NYR)",
+    "Injury list: removed Joe Veleno (NYR)",
+    "Injury list: removed Nikita Grebenkin (PHI)",
+    "Injury list: removed Ryan Graves (PIT)",
+    "Injury list: removed Torey Krug (STL)",
+    "Injury list: 4 more changes",
+    "Lines changed: WSH"
    ]
   }
  ]
