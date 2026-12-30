@@ -273,17 +273,17 @@
   },
   {
    "matchup": "TOR @ ANA",
-   "home_win_prob": 0.5101,
+   "home_win_prob": 0.5094,
    "tier": "LOW",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4905,
-    "away_prob": 0.5095,
+    "home_prob": 0.4892,
+    "away_prob": 0.5108,
     "books": 6
    },
    "model_home_win_prob": 0.5297,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4851,
+   "previous_home_win_prob": 0.4845,
    "home_pillars": {
     "p1_form": 1.189,
     "p2_absence": -4.822,
