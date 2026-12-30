@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-26.18",
-   "date": "2026-12-26",
-   "n": 18,
-   "utc": "2026-12-26T23:31:27Z",
-   "why": "Game-day watch: CBJ lineup changed on Daily Faceoff (Last Game (2026-12-22))",
-   "changes": [
-    "Injury list: added Sandis Vilmanis (FLA, OUT)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: 4 more changes",
-    "Lines changed: CBJ"
-   ]
-  },
-  {
    "id": "2026-12-26.19",
    "date": "2026-12-26",
    "n": 19,
@@ -885,6 +868,22 @@
    "changes": [
     "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
     "Injury list: Shakir Mukhamadullin (EDM) DTD to IR"
+   ]
+  },
+  {
+   "id": "2026-12-30.3",
+   "date": "2026-12-30",
+   "n": 3,
+   "utc": "2026-12-30T16:46:08Z",
+   "why": "Game-day watch: BUF goalie: Ukko-Pekka Luukkonen (no report) -> Ukko-Pekka Luukkonen (Likely), reported by Mike Harrington; EDM goalie: Devon Levi (no report) -> Devon Levi (Likely), reported by Bob Stauffer",
+   "changes": [
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 4 more changes"
    ]
   }
  ]
