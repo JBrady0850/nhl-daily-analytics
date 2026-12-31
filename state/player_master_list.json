@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-31",
-"count": 806,
+"count": 804,
 "players": [
 {
 "team": "ANA",
@@ -2514,14 +2514,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 31
-},
-{
-"team": "LAK",
-"name": "Carter George",
-"player_id": "8484857",
-"position": "G",
-"role": "goalie",
-"jersey": 70
 },
 {
 "team": "LAK",
@@ -5082,14 +5074,6 @@
 "position": "C",
 "role": "skater",
 "jersey": 11
-},
-{
-"team": "TBL",
-"name": "Nick Abruzzese",
-"player_id": "8481720",
-"position": "C",
-"role": "skater",
-"jersey": 80
 },
 {
 "team": "TBL",

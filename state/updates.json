@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.14",
-   "date": "2026-12-27",
-   "n": 14,
-   "utc": "2026-12-28T00:46:31Z",
-   "why": "Game-day watch: COL goalie: Scott Wedgewood (no report) -> Scott Wedgewood (Confirmed), reported by Phil Hulett; ANA goalie: Ville Husso (no report) -> Ville Husso (Confirmed), reported by Derek Lee",
-   "changes": [
-    "COL goalie: Scott Wedgewood (projected) to Scott Wedgewood (confirmed)",
-    "ANA goalie: Ville Husso (projected) to Ville Husso (confirmed)",
-    "Final: NYR 4, STL 2, the pick lost",
-    "New Game Score (latest finished game): NYR, STL",
-    "Game Score rescored with newer inputs: CHI, PHI",
-    "Injury list: removed Matt Grzelcyk (BUF)",
-    "Injury list: removed Jonah Gadjovich (FLA)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: removed Torey Krug (STL)",
-    "Injury list: removed Miles Wood (TOR)",
-    "Injury list: removed Max Domi (TOR)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-28.1",
    "date": "2026-12-28",
    "n": 1,
@@ -893,6 +872,16 @@
     "Injury list: removed Alexander Romanov (NYI)",
     "Injury list: 11 more changes",
     "Lines changed: BOS, CHI, DAL, MIN, NYR, WPG"
+   ]
+  },
+  {
+   "id": "2026-12-31.6",
+   "date": "2026-12-31",
+   "n": 6,
+   "utc": "2026-12-31T18:31:30Z",
+   "why": "Game-day watch: NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Likely), reported by Vince Mercogliano",
+   "changes": [
+    "Lines changed: TBL"
    ]
   }
  ]
