@@ -1,20 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.11",
-   "date": "2026-12-27",
-   "n": 11,
-   "utc": "2026-12-27T22:46:22Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "NYI goalie: Semyon Varlamov (projected) to Semyon Varlamov (confirmed)",
-    "Final: PHI 1, CHI 3, the pick lost",
-    "New Game Score (latest finished game): CHI, PHI",
-    "Injury list: Shakir Mukhamadullin (EDM) DTD to OUT",
-    "Lines changed: CBJ"
-   ]
-  },
-  {
    "id": "2026-12-27.12",
    "date": "2026-12-27",
    "n": 12,
@@ -893,6 +879,19 @@
     "Injury list: Ben Hutton (NYI) DTD to IR",
     "Injury list: Ryan Pulock (NYI) OUT to IR",
     "Lines changed: MIN"
+   ]
+  },
+  {
+   "id": "2026-12-31.3",
+   "date": "2026-12-31",
+   "n": 3,
+   "utc": "2026-12-31T17:16:09Z",
+   "why": "Game-day watch: PIT goalie: Arturs Silovs (no report) -> Arturs Silovs (Confirmed), reported by Josh Getzoff; OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Confirmed), reported by Bruce Garrioch; DAL goalie: Jake Oettinger (no report) -> Casey DeSmith (Confirmed), reported by Bruce LeVine",
+   "changes": [
+    "PIT goalie: Arturs Silovs (projected) to Arturs Silovs (confirmed)",
+    "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
+    "DAL goalie: Jake Oettinger (projected) to Casey DeSmith (confirmed)",
+    "Injury list: Samuel Girard (PIT) IR to OUT"
    ]
   }
  ]

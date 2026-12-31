@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-31",
-"count": 806,
+"count": 807,
 "players": [
 {
 "team": "ANA",
@@ -1146,6 +1146,14 @@
 "position": "G",
 "role": "goalie",
 "jersey": 32
+},
+{
+"team": "CGY",
+"name": "Kirill Zarubin",
+"player_id": "8485012",
+"position": "G",
+"role": "goalie",
+"jersey": 40
 },
 {
 "team": "CGY",
