@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.8",
-   "date": "2026-12-27",
-   "n": 8,
-   "utc": "2026-12-27T20:31:13Z",
-   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Cam Talbot (Confirmed), reported by Mark Scheig",
-   "changes": [
-    "CBJ goalie: Jet Greaves (projected) to Cam Talbot (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-27.9",
    "date": "2026-12-27",
    "n": 9,
@@ -883,6 +873,20 @@
     "Injury list: added Ryan Graves (PIT, IR)",
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 7 more changes"
+   ]
+  },
+  {
+   "id": "2026-12-30.14",
+   "date": "2026-12-30",
+   "n": 14,
+   "utc": "2026-12-31T02:46:22Z",
+   "why": "Game-day watch: TOR goalie: Sergei Bobrovsky (no report) -> Sergei Bobrovsky (Confirmed), reported by Zach Dooley",
+   "changes": [
+    "TOR goalie: Sergei Bobrovsky (projected) to Sergei Bobrovsky (confirmed)",
+    "Injury list: added Jeremy Swayman (BOS, DTD)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: Arshdeep Bains (VAN) DTD to OUT",
+    "Lines changed: EDM, SEA"
    ]
   }
  ]

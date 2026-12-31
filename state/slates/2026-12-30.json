@@ -33,17 +33,17 @@
   },
   {
    "matchup": "TOR @ LAK",
-   "home_win_prob": 0.647,
+   "home_win_prob": 0.6459,
    "tier": "HIGH",
    "gate_cleared": true,
    "market": {
-    "home_prob": 0.5875,
-    "away_prob": 0.4125,
+    "home_prob": 0.5852,
+    "away_prob": 0.4148,
     "books": 6
    },
    "model_home_win_prob": 0.7065,
    "form_model": "v2",
-   "previous_home_win_prob": 0.5998,
+   "previous_home_win_prob": 0.5987,
    "home_pillars": {
     "p1_form": 1.267,
     "p2_absence": -2.909,
