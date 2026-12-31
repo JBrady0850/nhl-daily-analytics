@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.2",
-   "date": "2026-12-28",
-   "n": 2,
-   "utc": "2026-12-28T15:31:33Z",
-   "why": "Game-day watch: TBL goalie: nothing saved -> Andrei Vasilevskiy (no report); CAR goalie: nothing saved -> Pyotr Kochetkov (no report); LAK goalie: nothing saved -> Anton Forsberg (no report); VAN goalie: nothing saved -> Leevi Merilainen (no report); NSH goalie: nothing saved -> Juuse Saros (no r...",
-   "changes": [
-    "LAK goalie: Anton Forsberg (rotation guess) to Anton Forsberg (projected)",
-    "VAN goalie: Leevi Meril\u00e4inen (rotation guess) to Leevi Meril\u00e4inen (projected)",
-    "TBL goalie: Andrei Vasilevskiy (rotation guess) to Andrei Vasilevskiy (projected)",
-    "CAR goalie: Pyotr Kochetkov (rotation guess) to Pyotr Kochetkov (projected)",
-    "VGK goalie: Adin Hill (rotation guess) to Carter Hart (projected)",
-    "MIN goalie: Jesper Wallstedt (rotation guess) to Filip Gustavsson (confirmed)",
-    "NSH goalie: Juuse Saros (rotation guess) to Juuse Saros (projected)",
-    "FLA goalie: Jacob Markstrom (rotation guess) to Jacob Markstrom (projected)",
-    "EDM goalie: Tristan Jarry (rotation guess) to Tristan Jarry (projected)",
-    "WSH goalie: Logan Thompson (rotation guess) to Logan Thompson (projected)",
-    "SJS goalie: Alex Nedeljkovic (rotation guess) to Alex Nedeljkovic (projected)",
-    "11 more changes"
-   ]
-  },
-  {
    "id": "2026-12-28.3",
    "date": "2026-12-28",
    "n": 3,
@@ -883,6 +862,18 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 8 more changes",
     "Lines changed: MTL, PIT, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-31.8",
+   "date": "2026-12-31",
+   "n": 8,
+   "utc": "2026-12-31T19:01:20Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by Lou Korac; STL lineup changed on Daily Faceoff (Chris Pinkert)",
+   "changes": [
+    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
+    "Injury list: added Devin Cooley (CGY, OUT)",
+    "Lines changed: CBJ, STL"
    ]
   }
  ]
