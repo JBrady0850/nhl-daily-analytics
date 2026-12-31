@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2026-12-31",
-"count": 807,
+"count": 805,
 "players": [
 {
 "team": "ANA",
@@ -5997,14 +5997,6 @@
 },
 {
 "team": "VGK",
-"name": "Viliam Kmec",
-"player_id": "8485138",
-"position": "D",
-"role": "skater",
-"jersey": 74
-},
-{
-"team": "VGK",
 "name": "Adin Hill",
 "player_id": "8478499",
 "position": "G",
@@ -6050,14 +6042,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 42
-},
-{
-"team": "VGK",
-"name": "Jonas Rondbjerg",
-"player_id": "8480007",
-"position": "R",
-"role": "skater",
-"jersey": 46
 },
 {
 "team": "VGK",

@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.12",
-   "date": "2026-12-27",
-   "n": 12,
-   "utc": "2026-12-27T23:01:12Z",
-   "why": "Game-day watch: BOS goalie: Michael DiPietro (no report) -> Michael DiPietro (Confirmed), reported by Adam Pellerin",
-   "changes": [
-    "BOS goalie: Michael DiPietro (projected) to Michael DiPietro (confirmed)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Mikey Anderson (LAK, IR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: 7 more changes"
-   ]
-  },
-  {
    "id": "2026-12-27.13",
    "date": "2026-12-27",
    "n": 13,
@@ -892,6 +875,18 @@
     "OTT goalie: Linus Ullmark (projected) to Linus Ullmark (confirmed)",
     "DAL goalie: Jake Oettinger (projected) to Casey DeSmith (confirmed)",
     "Injury list: Samuel Girard (PIT) IR to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-31.4",
+   "date": "2026-12-31",
+   "n": 4,
+   "utc": "2026-12-31T17:31:51Z",
+   "why": "Game-day watch: CGY goalie: Dustin Wolf (no report) -> Dustin Wolf (Confirmed), reported by Pat Steinberg",
+   "changes": [
+    "CGY goalie: Dustin Wolf (projected) to Dustin Wolf (confirmed)",
+    "Injury list: Casey DeSmith (DAL) DTD to OUT",
+    "Lines changed: VGK"
    ]
   }
  ]
