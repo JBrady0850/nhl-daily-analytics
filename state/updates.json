@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.10",
-   "date": "2026-12-27",
-   "n": 10,
-   "utc": "2026-12-27T22:16:31Z",
-   "why": "Game-day watch: NJD goalie: Jake Allen (no report) -> Jake Allen (Confirmed), reported by James Nichols",
-   "changes": [
-    "NJD goalie: Jake Allen (projected) to Jake Allen (confirmed)",
-    "Injury list: Logan O'Connor (COL) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-12-27.11",
    "date": "2026-12-27",
    "n": 11,
@@ -890,6 +879,20 @@
     "Injury list: removed Jeremy Swayman (BOS)",
     "Injury list: 3 more changes",
     "Lines changed: BOS, LAK, NYI, TBL, UTA"
+   ]
+  },
+  {
+   "id": "2026-12-31.2",
+   "date": "2026-12-31",
+   "n": 2,
+   "utc": "2026-12-31T16:31:08Z",
+   "why": "Game-day watch: CBJ goalie: Jet Greaves (no report) -> Cam Talbot (Confirmed), reported by Wes Minke",
+   "changes": [
+    "CBJ goalie: Jet Greaves (projected) to Cam Talbot (confirmed)",
+    "WSH @ CBJ pick: CBJ 50.4% to WSH 50.7%",
+    "Injury list: Ben Hutton (NYI) DTD to IR",
+    "Injury list: Ryan Pulock (NYI) OUT to IR",
+    "Lines changed: MIN"
    ]
   }
  ]
