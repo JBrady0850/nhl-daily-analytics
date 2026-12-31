@@ -1,26 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.1",
-   "date": "2026-12-28",
-   "n": 1,
-   "utc": "2026-12-28T15:02:38Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Mon, Dec 28: 7 games",
-    "New Game Score (latest finished game): ANA, BOS, CBJ, COL, DAL, EDM, MTL, NJD, NYI, OTT",
-    "Game Score rescored with newer inputs: NYR, STL",
-    "Season record: 7 more games settled (618 in all)",
-    "Injury list: added Ville Husso (ANA, DTD)",
-    "Injury list: added Matt Grzelcyk (BUF, IR)",
-    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
-    "Injury list: added Ryan Graves (PIT, IR)",
-    "Injury list: added Torey Krug (STL, LTIR)",
-    "Injury list: added Miles Wood (TOR, LTIR)",
-    "Injury list: 12 more changes"
-   ]
-  },
-  {
    "id": "2026-12-28.2",
    "date": "2026-12-28",
    "n": 2,
@@ -882,6 +862,27 @@
    "why": "Game-day watch: NYR goalie: Joonas Korpisalo (Likely) -> Joonas Korpisalo (Likely), reported by Vince Mercogliano",
    "changes": [
     "Lines changed: TBL"
+   ]
+  },
+  {
+   "id": "2026-12-31.7",
+   "date": "2026-12-31",
+   "n": 7,
+   "utc": "2026-12-31T18:46:15Z",
+   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Confirmed), reported by Carolina Hurricanes; DET goalie: Michal Postava (no report) -> Michal Postava (Confirmed), reported by Michael Whitaker; PIT lineup changed on Daily Faceoff (@penguins); MTL goalie: Jacob Fowler (n...",
+   "changes": [
+    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
+    "DET goalie: Michal Postava (projected) to Michal Postava (confirmed)",
+    "MTL goalie: Jacob Fowler (projected) to Jacob Fowler (confirmed)",
+    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Jonah Gadjovich (FLA, LTIR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 8 more changes",
+    "Lines changed: MTL, PIT, TBL"
    ]
   }
  ]
