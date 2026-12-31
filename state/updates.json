@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-27.7",
-   "date": "2026-12-27",
-   "n": 7,
-   "utc": "2026-12-27T19:46:08Z",
-   "why": "Game-day watch: CHI lineup changed on Daily Faceoff (Ben Pope); NYR goalie: Dylan Garand (no report) -> Joonas Korpisalo (Confirmed), reported by Mollie Walker",
-   "changes": [
-    "NYR goalie: Dylan Garand (projected) to Joonas Korpisalo (confirmed)",
-    "Lines changed: CHI"
-   ]
-  },
-  {
    "id": "2026-12-27.8",
    "date": "2026-12-27",
    "n": 8,
@@ -878,6 +867,22 @@
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 4 more changes",
     "Lines changed: BUF, TBL"
+   ]
+  },
+  {
+   "id": "2026-12-30.13",
+   "date": "2026-12-30",
+   "n": 13,
+   "utc": "2026-12-31T00:17:41Z",
+   "why": "Game-day watch: EDM goalie: Devon Levi (Likely) -> Devon Levi (Confirmed), reported by Conor Ryan",
+   "changes": [
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Joe Veleno (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 7 more changes"
    ]
   }
  ]
