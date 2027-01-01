@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2027-01-01",
-"count": 803,
+"count": 802,
 "players": [
 {
 "team": "ANA",
@@ -4770,14 +4770,6 @@
 "position": "G",
 "role": "goalie",
 "jersey": 33
-},
-{
-"team": "SJS",
-"name": "Eric Comrie",
-"player_id": "8477480",
-"position": "G",
-"role": "goalie",
-"jersey": 1
 },
 {
 "team": "SJS",
