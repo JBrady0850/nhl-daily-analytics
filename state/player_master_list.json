@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2027-01-01",
-"count": 804,
+"count": 803,
 "players": [
 {
 "team": "ANA",
@@ -3826,14 +3826,6 @@
 "position": "R",
 "role": "skater",
 "jersey": 16
-},
-{
-"team": "NYR",
-"name": "Taylor Raddysh",
-"player_id": "8479390",
-"position": "R",
-"role": "skater",
-"jersey": 14
 },
 {
 "team": "NYR",

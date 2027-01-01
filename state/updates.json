@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.5",
-   "date": "2026-12-28",
-   "n": 5,
-   "utc": "2026-12-28T17:16:46Z",
-   "why": "Game-day watch: SJS goalie: Alex Nedeljkovic (no report) -> Alex Nedeljkovic (Confirmed), reported by Sheng Peng",
-   "changes": [
-    "SJS goalie: Alex Nedeljkovic (projected) to Alex Nedeljkovic (confirmed)",
-    "Injury list: added Brandon Hagel (TBL, OUT)",
-    "Injury list: added Sam O'Reilly (TBL, OUT)",
-    "Injury list: added Vladislav Namestnikov (WPG, DTD)",
-    "Injury list: added Matt Roy (WSH, DTD)",
-    "Injury list: removed Dylan DeMelo (WPG)",
-    "Injury list: Ukko-Pekka Luukkonen (BUF) DTD to OUT",
-    "Injury list: 1 more changes",
-    "Lines changed: FLA, PIT, WPG"
-   ]
-  },
-  {
    "id": "2026-12-28.6",
    "date": "2026-12-28",
    "n": 6,
@@ -872,6 +854,27 @@
     "Injury list: added Mathieu Olivier (CBJ, IR)",
     "Injury list: added Victor Olofsson (VGK, DTD)",
     "Lines changed: ANA, DET, PHI, VGK"
+   ]
+  },
+  {
+   "id": "2027-01-01.1",
+   "date": "2027-01-01",
+   "n": 1,
+   "utc": "2027-01-01T15:01:16Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Fri, Jan 1: 5 games",
+    "New Game Score (latest finished game): CGY, COL, DAL, NYR, UTA, WPG",
+    "Game Score rescored with newer inputs: CAR, CBJ, DET, MTL, OTT, PIT, STL, TBL, VGK, WSH",
+    "Season record: 8 more games settled (649 in all)",
+    "Model learning cycle 2 run",
+    "Injury list: added Adam Klapka (CGY, DTD)",
+    "Injury list: added Jake Oettinger (DAL, DTD)",
+    "Injury list: added Mavrik Bourque (NSH, OUT)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Mathieu Olivier (CBJ)",
+    "Injury list: removed Alexander Romanov (NYI)",
+    "2 more changes"
    ]
   }
  ]
