@@ -1,24 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.10",
-   "date": "2026-12-28",
-   "n": 10,
-   "utc": "2026-12-28T19:16:17Z",
-   "why": "Game-day watch: VAN goalie: Kevin Lankinen (Likely) -> Kevin Lankinen (Confirmed), reported by Jeff Paterson",
-   "changes": [
-    "VAN goalie: Kevin Lankinen (projected) to Kevin Lankinen (confirmed)",
-    "Injury list: added Erik Haula (LAK, DTD)",
-    "Injury list: added Alexander Romanov (NYI, IR)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, LTIR)",
-    "Injury list: added Joe Veleno (NYR, LTIR)",
-    "Injury list: added Nikita Grebenkin (PHI, IR)",
-    "Injury list: 8 more changes",
-    "Lines changed: CGY, SEA, STL, UTA"
-   ]
-  },
-  {
    "id": "2026-12-28.11",
    "date": "2026-12-28",
    "n": 11,
@@ -884,6 +866,23 @@
     "Injury list: removed Oliver Bjorkstrand (NYR)",
     "Injury list: removed Igor Shesterkin (NYR)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2027-01-01.6",
+   "date": "2027-01-01",
+   "n": 6,
+   "utc": "2027-01-01T19:48:14Z",
+   "why": "Game-day watch: CHI lineup changed on Daily Faceoff (Kalen Lumpkins)",
+   "changes": [
+    "BOS @ CHI pick: BOS 50.1% to CHI 50.2%",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 7 more changes"
    ]
   }
  ]
