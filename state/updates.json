@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.15",
-   "date": "2026-12-28",
-   "n": 15,
-   "utc": "2026-12-28T23:01:31Z",
-   "why": "Game-day watch: WSH goalie: Logan Thompson (Likely) -> Logan Thompson (Confirmed), reported by Tom Gulitti",
-   "changes": [
-    "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-28.16",
    "date": "2026-12-28",
    "n": 16,
@@ -887,6 +877,19 @@
    "why": "Game-day watch: PIT lineup changed on Daily Faceoff (Projected)",
    "changes": [
     "Lines changed: PIT"
+   ]
+  },
+  {
+   "id": "2027-01-01.11",
+   "date": "2027-01-01",
+   "n": 11,
+   "utc": "2027-01-01T22:46:03Z",
+   "why": "Scheduled update (4:45 PM Central)",
+   "changes": [
+    "Final: FLA 3, NSH 4 in a shootout, the pick lost",
+    "Final: BOS 2, CHI 3, the pick won",
+    "New Game Score (latest finished game): BOS, CHI, FLA, NSH",
+    "Lines changed: MIN"
    ]
   }
  ]
