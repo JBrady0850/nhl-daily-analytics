@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.6",
-   "date": "2026-12-28",
-   "n": 6,
-   "utc": "2026-12-28T17:31:41Z",
-   "why": "Game-day watch: VAN goalie: Leevi Merilainen (no report) -> Kevin Lankinen (Likely), reported by Jeff Paterson",
-   "changes": [
-    "VAN goalie: Leevi Meril\u00e4inen (projected) to Kevin Lankinen (projected)"
-   ]
-  },
-  {
    "id": "2026-12-28.7",
    "date": "2026-12-28",
    "n": 7,
@@ -875,6 +865,24 @@
     "Injury list: removed Mathieu Olivier (CBJ)",
     "Injury list: removed Alexander Romanov (NYI)",
     "2 more changes"
+   ]
+  },
+  {
+   "id": "2027-01-01.2",
+   "date": "2027-01-01",
+   "n": 2,
+   "utc": "2027-01-01T16:31:11Z",
+   "why": "Game-day watch: FLA goalie: Jacob Markstrom (no report) -> Akira Schmid (Confirmed), reported by Doug Plagens",
+   "changes": [
+    "FLA goalie: Jacob Markstrom (projected) to Akira Schmid (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: added Miles Wood (TOR, LTIR)",
+    "Injury list: 5 more changes",
+    "Lines changed: COL, DAL, PIT, TBL, VGK"
    ]
   }
  ]

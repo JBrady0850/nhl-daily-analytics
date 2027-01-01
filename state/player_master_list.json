@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2027-01-01",
-"count": 803,
+"count": 802,
 "players": [
 {
 "team": "ANA",
@@ -1941,14 +1941,6 @@
 },
 {
 "team": "DET",
-"name": "John Gibson",
-"player_id": "8476434",
-"position": "G",
-"role": "goalie",
-"jersey": 36
-},
-{
-"team": "DET",
 "name": "Michal Postava",
 "player_id": "8485545",
 "position": "G",
@@ -3453,6 +3445,14 @@
 },
 {
 "team": "NYI",
+"name": "Liam Foudy",
+"player_id": "8480853",
+"position": "C",
+"role": "skater",
+"jersey": 43
+},
+{
+"team": "NYI",
 "name": "Mathew Barzal",
 "player_id": "8478445",
 "position": "C",
@@ -3482,6 +3482,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 71
+},
+{
+"team": "NYI",
+"name": "Isaiah George",
+"player_id": "8483448",
+"position": "D",
+"role": "skater",
+"jersey": 36
 },
 {
 "team": "NYI",
@@ -4381,14 +4389,6 @@
 },
 {
 "team": "PIT",
-"name": "Bill Zonnon",
-"player_id": "8485351",
-"position": "R",
-"role": "skater",
-"jersey": 23
-},
-{
-"team": "PIT",
 "name": "Bryan Rust",
 "player_id": "8475810",
 "position": "R",
@@ -5170,14 +5170,6 @@
 "position": "L",
 "role": "skater",
 "jersey": 38
-},
-{
-"team": "TBL",
-"name": "Jakob Pelletier",
-"player_id": "8481592",
-"position": "L",
-"role": "skater",
-"jersey": 22
 },
 {
 "team": "TBL",
