@@ -174,6 +174,7 @@ window.NDA_TIPS = {
     "Band": "A range of the projected winner's win probability.",
     "Average": "The average win probability of the picks in this band.",
     "Won": "How often the projected winner actually won in this band.",
+    "Win chance": "The win probability published for the projected winner before the game.",
     "Right": "Picks that were right.",
     "Rate": "Share of picks that were right.",
     "Rk": "Rank in this group, in the NHL's own order: points, then the tiebreakers.",

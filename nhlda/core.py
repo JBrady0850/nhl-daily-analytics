@@ -619,6 +619,8 @@ class GameEngine:
                 "l3_vs_l5_momentum": round(l3["shot_share"] - l5["shot_share"], 4),
                 "early_season_weight": round(early_w, 2),
                 "form_model": "v2" if form2 else "v1",
+                # shots for and against, goals for and against: season and last 5 games
+                "season_totals": ssn.get("totals"), "l5_totals": l5.get("totals"),
                 "form2": {k: round(v, 4) for k, v in form2.items()} if form2 else None,
                 "prior_season_form": ({"shot_share": round(prior_form["shot_share"], 4),
                                        "goal_diff_pg": round(prior_form["goal_diff_pg"], 3)}
@@ -733,6 +735,113 @@ def market_benchmark(ledger_rows):
             "disagree": disagree, "disagree_correct": disagree_correct}
 
 
+# =============================================================================
+# PICK DETAILS (public 1.25.0)
+# John, 2027-01-01, approved keeping more about each pick: the betting line near puck
+# drop, the raw shot and goal numbers, and whether the goalie was confirmed. One row
+# per settled game in its own file, for later tests. Nothing here feeds a pick.
+# Goalie status: DFO_CONFIRMED, DFO_PROJECTED or ROTATION; goalie_confirmed is 1 only for
+# the first. late_*: the last line read in the 20 minutes before puck drop, blank when
+# none was read.
+# =============================================================================
+DETAIL_SIDE = ("games_played", "rest_days", "season_sf", "season_sa", "season_gf", "season_ga", "l5_sf", "l5_sa",
+               "l5_gf", "l5_ga", "season_shot_share", "season_xg_share", "season_goal_diff_pg", "l5_shot_share",
+               "goalie", "goalie_id", "goalie_status", "goalie_confirmed", "goalie_days_rest", "goalie_window_min",
+               "goalie_season_sv", "goalie_gsax")
+DETAIL_FIELDS = (["date", "matchup", "projected", "win_prob", "correct", "form_model", "model_home_prob",
+                  "market_home_prob", "market_books", "late_market_home_prob", "late_market_books", "late_market_utc"]
+                 + [f"{s}_{k}" for s in ("away", "home") for k in DETAIL_SIDE])
+
+
+def side_details(form, goalie):
+    """One team's raw numbers from its form and goalie blocks; missing ones are None."""
+    form, goalie = form or {}, goalie or {}
+    season, last5 = form.get("season_totals") or [None] * 4, form.get("l5_totals") or [None] * 4
+    status = goalie.get("source")
+    return dict(zip(DETAIL_SIDE, [form.get("games_played"), form.get("rest_days"), *season, *last5,
+                                  form.get("ssn_shot_share"), form.get("ssn_xgf_pct"), form.get("ssn_goal_diff_pg"),
+                                  form.get("l5_shot_share"), goalie.get("name"), goalie.get("player_id"), status,
+                                  (1 if status == "DFO_CONFIRMED" else 0) if status else None,
+                                  goalie.get("days_rest"), goalie.get("window_toi_min"), goalie.get("season_sv_pct"),
+                                  goalie.get("gsax")]))
+
+
+def write_details(path, games, ledger_rows, late):
+    """Add a row for every settled game in games ({(date, matchup): values}) and fill a late
+    line that was not there before. Returns how many rows were added."""
+    rows = {}
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as fh:
+            rows = {(r["date"], r["matchup"]): r for r in csv.DictReader(fh)}
+    before, added = json.dumps(list(rows.values())), 0
+    for r in ledger_rows:
+        key = (r.get("date"), r.get("matchup"))
+        if key not in rows and key in games:
+            rows[key] = dict(games[key], **{k: r.get(k, "") for k in ("date", "matchup", "projected", "win_prob", "correct",
+                                                                      "form_model")})
+            added += 1
+        line = ((late or {}).get(key[0]) or {}).get(key[1])
+        if key in rows and line and not rows[key].get("late_market_home_prob"):
+            rows[key].update(late_market_home_prob=line["home_prob"], late_market_books=line["books"],
+                             late_market_utc=line["captured_utc"])
+    if not added and before == json.dumps(list(rows.values())):
+        return 0
+    with open(path + ".tmp", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=DETAIL_FIELDS, lineterminator="\n")
+        w.writeheader()
+        for key in sorted(rows):
+            w.writerow({k: "" if rows[key].get(k) is None else rows[key][k] for k in DETAIL_FIELDS})
+    os.replace(path + ".tmp", path)
+    return added
+
+
+STRONG_FLOOR = 0.60
+
+
+def strong_record(ledger_rows, floor=STRONG_FLOOR):
+    """The record of picks with a win chance of 60 percent or more, apart from the rest."""
+    out = {"floor": floor, "games": 0, "correct": 0, "rest_games": 0, "rest_correct": 0}
+    for r in ledger_rows:
+        k = "" if safe_float(r.get("win_prob")) >= floor else "rest_"
+        out[k + "games"] += 1
+        out[k + "correct"] += r.get("correct") == "1"
+    return out
+
+
+LATE_LINES_NAME = "late_lines.json"        # written by nhlda/watch.py
+DETAILS_NAME = "pick_details.csv"
+
+
+def game_details(g):
+    """The values kept for one published game (a build.py game entry)."""
+    own = g.get("model_home_win_prob")
+    mk = g.get("market") or {}
+    out = {"model_home_prob": own if own is not None else g.get("home_win_prob"),
+           "market_home_prob": mk.get("home_prob"), "market_books": mk.get("books")}
+    for side in ("away", "home"):
+        t = g.get(f"{side}_side") or {}
+        out.update({f"{side}_{k}": v for k, v in side_details(t.get("form"), t.get("goalie")).items()})
+    return out
+
+
+def save_details(state_dir, ledger_rows):
+    """state/pick_details.csv from the saved slates that carry details (since 1.25.0)."""
+    games, sdir = {}, os.path.join(state_dir, "slates")
+    for day in sorted({r["date"] for r in ledger_rows})[-LEDGER_LOOKBACK_DAYS:]:
+        try:
+            with open(os.path.join(sdir, f"{day}.json"), encoding="utf-8") as fh:
+                slate = json.load(fh)
+        except (OSError, ValueError):
+            continue
+        games.update({(day, g["matchup"]): g["details"] for g in slate.get("games") or [] if g.get("details")})
+    try:
+        with open(os.path.join(state_dir, LATE_LINES_NAME), encoding="utf-8") as fh:
+            late = json.load(fh)
+    except (OSError, ValueError):
+        late = {}
+    return write_details(os.path.join(state_dir, DETAILS_NAME), games, ledger_rows, late)
+
+
 def form_comparison(ledger_rows):
     """The published picks beside what form version 1 would have published, on the settled
     games that carry both: right picks, log loss, and the games where the two disagreed."""
@@ -804,7 +913,7 @@ def season_to_date(ledger_rows):
         "brier": round(sum(briers) / len(briers), 4) if briers else None,
         "log_loss": round(sum(lls) / len(lls), 4) if lls else None,
         "by_tier": by_tier, "market": market_benchmark(rows), "calibration": calibration_bins(rows),
-        "form_comparison": form_comparison(rows),
+        "form_comparison": form_comparison(rows), "strong": strong_record(rows),
         "first_date": min(r["date"] for r in rows), "last_date": max(r["date"] for r in rows),
     }
 
@@ -872,6 +981,10 @@ async def settle_results(f: Fetcher, state_dir, target_date):
     if new_rows:
         _append_ledger(state_dir, new_rows)
         ledger = read_ledger(state_dir)
+    try:
+        save_details(state_dir, ledger)
+    except Exception as exc:  # noqa: BLE001 - a record for later tests never stops an update
+        log.warning("pick details: %s", exc)
     by_date = defaultdict(list)
     for r in ledger:
         by_date[r["date"]].append(r)

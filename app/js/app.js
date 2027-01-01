@@ -4,7 +4,7 @@
    stats window) stay in this browser (localStorage). */
 (function () {
   "use strict";
-  const APP_VERSION = "1.24.0";
+  const APP_VERSION = "1.25.0";
   const REPO = "https://github.com/JBrady0850/nhl-daily-analytics";
   const PUBLIC_URL = "https://jbrady0850.github.io/nhl-daily-analytics/";
   const KEY = "nda:v1";
@@ -1039,13 +1039,17 @@
       return `<tr>${td(esc(r.matchup))}${td(badge(r.projected, "sm"))}${td(pct(+r.win_prob), "n")}${td(tierPill(r.tier), "hm")}${td(`${esc(away)} ${esc(r.away_score)}, ${esc((r.matchup || "").split(" @ ")[1])} ${esc(r.home_score)}${ot}`, "small")}${td(r.correct === "1" ? '<span class="pill ok">Right</span>' : '<span class="pill bad">Wrong</span>')}</tr>`;
     }).join("");
     const tiers = s.by_tier ? Object.entries(s.by_tier).map(([t, v]) => `<tr>${td(tierPill(t))}${td(v.games, "n")}${td(v.correct, "n")}${td(v.games ? pct(v.correct / v.games) : "-", "n")}</tr>`).join("") : "";
-    const m = s.market || {};
+    const m = s.market || {}, S = s.strong;
+    const strong = S ? `<section class="card strong-picks"><h2 style="margin-top:0">Picks of 60 percent or more</h2>${tbl(th("Win chance") + th("Games", "n") + th("Right", "n") + th("Rate", "n"),
+      [["60% or more", S.games, S.correct], ["Below 60%", S.rest_games, S.rest_correct]].map(([l, n, k]) => `<tr>${td(l)}${td(esc(n), "n")}${td(esc(k), "n")}${td(n ? pct(k / n) : "-", "n")}</tr>`).join(""))}
+      <p class="small muted">The model's strongest picks this season, counted apart from the rest, at the win chance published before each game.</p></section>` : "";
     return `${head("results", "Results")}${stamp()}
       <div class="tiles"><div class="tile"><b>${s.games ? pct(s.accuracy) : "-"}</b><span>season pick rate (${esc(s.correct || 0)} of ${esc(s.games || 0)})</span></div>
       <div class="tile"><b>${s.gate_cleared ? pct(s.gate_accuracy) : "-"}</b><span>gate-cleared picks (${esc(s.gate_correct || 0)} of ${esc(s.gate_cleared || 0)})</span></div>
       <div class="tile"><b>${num(s.brier, 3)}</b><span>Brier (0.250 = coin flip)</span></div>
       <div class="tile"><b>${num(s.log_loss, 3)}</b><span>log loss (0.693 = coin flip)</span></div></div>
       <section class="card"><h2 style="margin-top:0">Last games settled${R.last_date ? ": " + esc(longDate(R.last_date)) : ""}</h2>${last ? tbl(th("Matchup") + th("Pick") + th("Win %", "n") + th("Tier", "hm") + th("Final") + th("Result"), last) : '<p class="muted">Nothing settled yet.</p>'}</section>
+      ${strong}
       <section class="card"><h2 style="margin-top:0">By confidence tier</h2>${tiers ? tbl(th("Tier") + th("Games", "n") + th("Right", "n") + th("Rate", "n"), tiers) : '<p class="muted">No games yet.</p>'}
       ${m.games ? `<p class="small">Against the betting market on ${esc(m.games)} games with a captured line: model log loss ${num(m.model_log_loss, 4)}, market ${num(m.market_log_loss, 4)} (lower is better). The model agreed with the market favorite ${esc(m.agree)} times (right ${esc(m.agree_correct)}) and disagreed ${esc(m.disagree)} times (right ${esc(m.disagree_correct)}).</p>` : ""}
       <p class="tiny muted">Season ${esc(s.first_date || "")} to ${esc(s.last_date || "")}. A pick is right when the projected winner wins, overtime and shootouts included.</p></section>`;

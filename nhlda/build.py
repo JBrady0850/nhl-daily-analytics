@@ -370,6 +370,7 @@ async def build(target_date, state_dir, out_dir, teams=None, use_dfo=True):
                  "gate_cleared": g["gate_cleared"], "market": g["market"],
                  "model_home_win_prob": g.get("model_home_win_prob"),
                  "form_model": g.get("form_model"), "previous_home_win_prob": g.get("previous_home_win_prob"),
+                 "details": C.game_details(g),
                  "home_pillars": g["home_side"]["pillars"], "away_pillars": g["away_side"]["pillars"]}
                 for g in games if g.get("home_win_prob") is not None]},
                 open(os.path.join(state_dir, "slates", f"{target_date}.json"), "w", encoding="utf-8"), indent=1)
