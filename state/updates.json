@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.12",
-   "date": "2026-12-28",
-   "n": 12,
-   "utc": "2026-12-28T21:01:26Z",
-   "why": "Game-day watch: BUF goalie: Colten Ellis (Likely) -> Colten Ellis (Confirmed), reported by Paul Hamilton",
-   "changes": [
-    "BUF goalie: Colten Ellis (projected) to Colten Ellis (confirmed)",
-    "DET @ BUF pick: BUF 50.7% to DET 50.3%",
-    "Injury list: removed Jiri Kulich (BUF)",
-    "Injury list: removed Jakob Chychrun (WSH)",
-    "Injury list: Troy Terry (ANA) OUT to IR",
-    "Injury list: Mavrik Bourque (NSH) DTD to OUT",
-    "Injury list: Quentin Musty (SJS) IR-NR to IR",
-    "Lines changed: BUF, COL, LAK, SJS, TBL, VAN, WSH"
-   ]
-  },
-  {
    "id": "2026-12-28.13",
    "date": "2026-12-28",
    "n": 13,
@@ -880,6 +863,24 @@
    "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by @NHLFlyers",
    "changes": [
     "No change to goalies, picks, results, injuries, lines or Game Scores"
+   ]
+  },
+  {
+   "id": "2027-01-01.8",
+   "date": "2027-01-01",
+   "n": 8,
+   "utc": "2027-01-01T20:46:30Z",
+   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by @NHLFlyers",
+   "changes": [
+    "PHI goalie: Joseph Woll (projected) to Joseph Woll (confirmed)",
+    "Injury list: added Ryan O'Reilly (NSH, DTD)",
+    "Injury list: added Mavrik Bourque (NSH, OUT)",
+    "Injury list: added Scott Mayfield (NYI, DTD)",
+    "Injury list: added Yaroslav Askarov (SJS, IR)",
+    "Injury list: removed Matt Grzelcyk (BUF)",
+    "Injury list: removed Luke Hughes (NJD)",
+    "Injury list: 9 more changes",
+    "Lines changed: BOS"
    ]
   }
  ]
