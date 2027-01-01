@@ -1,7 +1,7 @@
 {
 "season": "20262027",
 "generated": "2027-01-01",
-"count": 802,
+"count": 803,
 "players": [
 {
 "team": "ANA",
@@ -1069,14 +1069,6 @@
 },
 {
 "team": "CGY",
-"name": "Brayden Pachal",
-"player_id": "8481167",
-"position": "D",
-"role": "skater",
-"jersey": 94
-},
-{
-"team": "CGY",
 "name": "Jake Middleton",
 "player_id": "8478136",
 "position": "D",
@@ -2114,6 +2106,14 @@
 "position": "D",
 "role": "skater",
 "jersey": 96
+},
+{
+"team": "EDM",
+"name": "Joshua Brown",
+"player_id": "8477384",
+"position": "D",
+"role": "skater",
+"jersey": 44
 },
 {
 "team": "EDM",
@@ -4386,6 +4386,14 @@
 "position": "L",
 "role": "skater",
 "jersey": 14
+},
+{
+"team": "PIT",
+"name": "Bill Zonnon",
+"player_id": "8485351",
+"position": "R",
+"role": "skater",
+"jersey": 23
 },
 {
 "team": "PIT",
