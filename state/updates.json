@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.8",
-   "date": "2026-12-28",
-   "n": 8,
-   "utc": "2026-12-28T18:01:29Z",
-   "why": "Game-day watch: MIN lineup changed on Daily Faceoff (Projected)",
-   "changes": [
-    "Injury list: removed Evgeni Malkin (PIT)",
-    "Injury list: Viktor Arvidsson (DET) DTD to OUT",
-    "Lines changed: MIN"
-   ]
-  },
-  {
    "id": "2026-12-28.9",
    "date": "2026-12-28",
    "n": 9,
@@ -879,6 +867,20 @@
     "Injury list: Arttu Hyry (DAL) OUT to DTD",
     "Injury list: Rasmus Andersson (VGK) OUT to DTD",
     "Lines changed: EDM, FLA, PIT"
+   ]
+  },
+  {
+   "id": "2027-01-01.4",
+   "date": "2027-01-01",
+   "n": 4,
+   "utc": "2027-01-01T18:46:05Z",
+   "why": "Game-day watch: PIT goalie: Sergei Murashov (no report) -> Sergei Murashov (Likely), reported by Hunter Hodies; NSH goalie: Justus Annunen (no report) -> Justus Annunen (Confirmed), reported by Brooks Bratten; NSH lineup changed on Daily Faceoff (Brooks Bratten)",
+   "changes": [
+    "NSH goalie: Justus Annunen (projected) to Justus Annunen (confirmed)",
+    "Injury list: added Ryan O'Reilly (NSH, DTD)",
+    "Injury list: Devin Cooley (CGY) OUT to DTD",
+    "Injury list: Brandon Hagel (TBL) OUT to DTD",
+    "Lines changed: NSH, TBL"
    ]
   }
  ]
