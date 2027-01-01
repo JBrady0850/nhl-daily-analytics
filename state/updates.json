@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.16",
-   "date": "2026-12-28",
-   "n": 16,
-   "utc": "2026-12-28T23:42:55Z",
-   "why": "Game-day watch: TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Confirmed), reported by Gabby Shirley; WSH lineup changed on Daily Faceoff (Sammi Silber); NSH goalie: Juuse Saros (no report) -> Justus Annunen (Confirmed), reported by @PredsNHL; BUF lineup changed on Daily Faceof...",
-   "changes": [
-    "TBL goalie: Andrei Vasilevskiy (projected) to Andrei Vasilevskiy (confirmed)",
-    "NSH goalie: Juuse Saros (projected) to Justus Annunen (confirmed)",
-    "Lines changed: BUF, WSH"
-   ]
-  },
-  {
    "id": "2026-12-28.17",
    "date": "2026-12-28",
    "n": 17,
@@ -890,6 +878,16 @@
     "Final: BOS 2, CHI 3, the pick won",
     "New Game Score (latest finished game): BOS, CHI, FLA, NSH",
     "Lines changed: MIN"
+   ]
+  },
+  {
+   "id": "2027-01-01.12",
+   "date": "2027-01-01",
+   "n": 12,
+   "utc": "2027-01-01T22:47:47Z",
+   "why": "Run by hand",
+   "changes": [
+    "No change to goalies, picks, results, injuries, lines or Game Scores"
    ]
   }
  ]
