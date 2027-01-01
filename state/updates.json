@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.4",
-   "date": "2026-12-28",
-   "n": 4,
-   "utc": "2026-12-28T16:01:32Z",
-   "why": "Game-day watch: FLA goalie: Akira Schmid (no report) -> Akira Schmid (Confirmed), reported by Jameson Olive",
-   "changes": [
-    "FLA goalie: Akira Schmid (projected) to Akira Schmid (confirmed)",
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: 5 more changes"
-   ]
-  },
-  {
    "id": "2026-12-28.5",
    "date": "2026-12-28",
    "n": 5,
@@ -876,6 +859,19 @@
     "Injury list: removed Joe Veleno (NYR)",
     "Injury list: removed Victor Olofsson (VGK)",
     "Injury list: Rasmus Andersson (VGK) DTD to OUT"
+   ]
+  },
+  {
+   "id": "2026-12-31.10",
+   "date": "2026-12-31",
+   "n": 10,
+   "utc": "2027-01-01T00:46:13Z",
+   "why": "Game-day watch: WPG goalie: Stuart Skinner (Likely) -> Stuart Skinner (Confirmed), reported by Ryan Pike",
+   "changes": [
+    "WPG goalie: Stuart Skinner (projected) to Stuart Skinner (confirmed)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Victor Olofsson (VGK, DTD)",
+    "Lines changed: ANA, DET, PHI, VGK"
    ]
   }
  ]

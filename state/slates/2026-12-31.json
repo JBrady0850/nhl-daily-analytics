@@ -63,17 +63,17 @@
   },
   {
    "matchup": "NYR @ DAL",
-   "home_win_prob": 0.5802,
+   "home_win_prob": 0.5796,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.5536,
-    "away_prob": 0.4464,
+    "home_prob": 0.5522,
+    "away_prob": 0.4478,
     "books": 6
    },
    "model_home_win_prob": 0.6069,
    "form_model": "v2",
-   "previous_home_win_prob": 0.5564,
+   "previous_home_win_prob": 0.5557,
    "home_pillars": {
     "p1_form": 10.12,
     "p2_absence": -5.0,
@@ -123,17 +123,17 @@
   },
   {
    "matchup": "WPG @ CGY",
-   "home_win_prob": 0.4348,
+   "home_win_prob": 0.4351,
    "tier": "MODERATE",
    "gate_cleared": false,
    "market": {
-    "home_prob": 0.4478,
-    "away_prob": 0.5522,
+    "home_prob": 0.4484,
+    "away_prob": 0.5516,
     "books": 6
    },
    "model_home_win_prob": 0.4218,
    "form_model": "v2",
-   "previous_home_win_prob": 0.4538,
+   "previous_home_win_prob": 0.4541,
    "home_pillars": {
     "p1_form": -19.209,
     "p2_absence": -2.55,
