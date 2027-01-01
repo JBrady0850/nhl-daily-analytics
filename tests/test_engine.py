@@ -1848,3 +1848,71 @@ def test_learning_leaves_out_the_games_picked_without_team_form(tmp_path):
     assert C.season_to_date(C.read_ledger(d))["games"] == 5                  # the published record still counts them
     assert sum(b["games"] for b in C.calibration_bins(C.read_ledger(d))) == 5
     assert '"left_out",' in open(os.path.join(ROOT, "nhlda", "build.py"), encoding="utf-8").read()
+
+
+# 1.25.0 (John, 2027-01-01): more kept about each pick, and the 60 percent record
+def _score_feed(state="FUT", price=-150):
+    team = lambda ab, v: {"abbrev": ab, "odds": [{"providerId": 1, "value": str(v)}, {"providerId": 2, "value": str(v)}]}
+    return {"oddsPartners": [{"partnerId": 1, "name": "One"}, {"partnerId": 2, "name": "Two"}],
+            "games": [{"gameDate": "2027-01-02", "gameState": state, "awayTeam": team("AAA", "+130"), "homeTeam": team("BBB", price)}]}
+
+
+def test_late_line_is_kept_until_puck_drop_and_never_starts_a_build(tmp_path):
+    import datetime as dt
+    from nhlda import watch as W
+    data = {"date": "2027-01-02", "slate": {"games": [{"away": "AAA", "home": "BBB", "start_utc": "2027-01-03T00:00:00Z"}]}}
+    at = lambda h, m: dt.datetime(2027, 1, 2, h, m, tzinfo=dt.timezone.utc)
+    feed = lambda *a: (lambda url: json.dumps(_score_feed(*a)))
+    path = tmp_path / "late_lines.json"
+    assert W.save_late_lines(data, str(tmp_path), at(23, 30), feed()) == 0 and not path.exists()       # 30 minutes out
+    (tmp_path / "late_lines.json").write_text(json.dumps({"2026-12-01": {"X @ Y": {}}}), encoding="utf-8")
+    assert W.save_late_lines(data, str(tmp_path), at(23, 45), feed()) == 1
+    assert W.save_late_lines(data, str(tmp_path), at(23, 55), feed("PRE", -170)) == 1                  # a later line replaces it
+    assert W.save_late_lines(data, str(tmp_path), at(23, 58), feed("LIVE", -400)) == 0                 # the game has started
+    assert W.save_late_lines(data, str(tmp_path), at(23, 59), lambda url: None) == 0                   # the feed did not answer
+    kept = json.loads(path.read_text(encoding="utf-8"))
+    line = kept["2027-01-02"]["AAA @ BBB"]
+    h, a = 170 / 270, 100 / 230
+    assert list(kept) == ["2027-01-02"] and line["books"] == 2 and line["home_prob"] == round(h / (h + a), 4)
+    assert line["captured_utc"] == "2027-01-02 23:55"
+
+
+def test_pick_details_keep_the_raw_numbers_and_take_a_late_line(tmp_path):
+    side = lambda n, src: {"form": {"games_played": 40, "rest_days": n, "season_totals": [1200, 1100, 130, 110],
+                                    "l5_totals": [150, 140, 15, 12], "ssn_xgf_pct": 0.52},
+                           "goalie": {"name": "A Goalie", "source": src, "gsax": 3.1}}
+    g = {"matchup": "AAA @ BBB", "home_win_prob": 0.61, "model_home_win_prob": 0.64, "market": {"home_prob": 0.58, "books": 6},
+         "away_side": side(1, "DFO_PROJECTED"), "home_side": side(2, "DFO_CONFIRMED")}
+    (tmp_path / "slates").mkdir()
+    (tmp_path / "slates" / "2027-01-02.json").write_text(json.dumps(
+        {"games": [{"matchup": g["matchup"], "details": C.game_details(g)}]}), encoding="utf-8")
+    row = {"date": "2027-01-02", "matchup": "AAA @ BBB", "projected": "BBB", "win_prob": 0.61, "actual": "BBB", "correct": 1,
+           "form_model": "v2"}
+    rows = C.read_ledger(_ledger(tmp_path, [dict(row, date="2026-12-30"), row]))
+    assert C.save_details(str(tmp_path), rows) == 1                     # no details were kept on December 30
+    read = lambda: list(csv.DictReader(open(tmp_path / "pick_details.csv", encoding="utf-8", newline="")))
+    r = read()[0]
+    assert (r["away_season_sf"], r["home_season_ga"], r["home_l5_gf"], r["away_rest_days"]) == ("1200", "110", "15", "1")
+    assert (r["away_goalie_confirmed"], r["home_goalie_confirmed"], r["home_goalie_status"]) == ("0", "1", "DFO_CONFIRMED")
+    assert (r["model_home_prob"], r["market_home_prob"], r["late_market_home_prob"]) == ("0.64", "0.58", "")
+    (tmp_path / "late_lines.json").write_text(json.dumps({"2027-01-02": {"AAA @ BBB": {
+        "home_prob": 0.6, "books": 5, "captured_utc": "2027-01-02 23:45"}}}), encoding="utf-8")
+    assert C.save_details(str(tmp_path), rows) == 0 and read()[0]["late_market_home_prob"] == "0.6"
+    assert len(read()) == 1
+
+
+def test_strong_picks_are_counted_apart():
+    rows = [{"win_prob": p, "correct": c} for p, c in (("0.6", "1"), ("0.72", "0"), ("0.5999", "1"), ("0.52", "0"))]
+    assert C.strong_record(rows) == {"floor": 0.6, "games": 2, "correct": 1, "rest_games": 2, "rest_correct": 1}
+
+
+def test_the_build_reads_the_line_through_the_shared_reader():
+    import asyncio
+    from nhlda import data as D
+
+    class Feed:
+        async def get(self, url):
+            return _score_feed() if url.endswith("score/2027-01-02") else None
+    mk = asyncio.run(D.fetch_market_odds(Feed(), "2027-01-02"))
+    assert mk["AAA_vs_BBB"]["books"] == 2 and mk["AAA_vs_BBB"]["home_prob"] == 0.5798
+    assert asyncio.run(D.fetch_market_odds(Feed(), "2027-01-03")) is None

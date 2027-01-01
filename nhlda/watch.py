@@ -40,6 +40,7 @@ import sys
 import urllib.request
 
 from . import dfo
+from . import odds
 from . import schedule as S
 
 WATCH_FROM = (9, 30)            # US Central: after the 9:00 AM main update
@@ -163,6 +164,43 @@ def check(data_path, state_dir, now=None):
     return True, reasons
 
 
+# 1.25.0 (John, 2027-01-01): the betting line near puck drop, kept beside each pick. The
+# feed drops a game's odds when it starts, so each watch run keeps the line of every game
+# within LINE_MIN minutes of its start time; the last one read before the start stays.
+# It never causes a build, so it never changes a pick.
+LATE_LINES_NAME = "late_lines.json"
+LINE_MIN, LINE_KEEP_DAYS = 20, 14
+SCORE_URL = "https://api-web.nhle.com/v1/score/"
+
+
+def save_late_lines(data, state_dir, now, get=None):
+    """Update state/late_lines.json ({date: {"AWY @ HOM": line}}); how many were written."""
+    date = (data or {}).get("date")
+    near = [g for g in ((data or {}).get("slate") or {}).get("games") or []
+            if _t(g.get("start_utc")) and abs((_t(g["start_utc"]) - now).total_seconds()) <= LINE_MIN * 60]
+    if not date or not near:
+        return 0
+    raw = (get or _get)(SCORE_URL + date)
+    try:
+        lines = odds.consensus(json.loads(raw), date, now, not_started=True) if raw else None
+    except (ValueError, AttributeError):
+        lines = None
+    path = os.path.join(state_dir, LATE_LINES_NAME)
+    kept, n = _load(path) or {}, 0
+    for g in near:
+        line = (lines or {}).get(f"{g['away']}_vs_{g['home']}")
+        if line:
+            kept.setdefault(date, {})[f"{g['away']} @ {g['home']}"] = dict(
+                {k: line[k] for k in ("home_prob", "books", "captured_utc")}, start_utc=g["start_utc"])
+            n += 1
+    if n:
+        oldest = (dt.date.fromisoformat(date) - dt.timedelta(days=LINE_KEEP_DAYS)).isoformat()
+        with open(path + ".tmp", "w", encoding="utf-8") as fh:
+            json.dump({d: v for d, v in sorted(kept.items()) if d >= oldest}, fh, indent=1)
+        os.replace(path + ".tmp", path)
+    return n
+
+
 def pages_url(repo=None):
     """The data file on this repository's GitHub Pages site, from GITHUB_REPOSITORY
     (owner/name, set on GitHub's runners); None anywhere else."""
@@ -212,6 +250,11 @@ def main(argv=None, now=None, get=None):
     now = now or dt.datetime.now(UTC)
     build, reasons = check(data_path, state_dir, now)
     behind = None if build else live_behind(_load(data_path), pages_url(), now, get)
+    try:
+        n = save_late_lines(_load(data_path), state_dir, now, get)
+        print(f"Late lines: {n} saved", file=sys.stderr)
+    except Exception as exc:  # noqa: BLE001 - a record for later tests never stops the guard
+        print(f"Late lines: {exc}", file=sys.stderr)
     print(f"build={'true' if build else 'false'}")
     print(f"deploy={'true' if behind else 'false'}")
     print(f"why={why_line(build, reasons, (_load(data_path) or {}).get('generated_utc'), now)}")

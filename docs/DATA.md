@@ -93,7 +93,8 @@ projection uses last season's rates.
 `ssn_xgf_pct`, `rest_days`, `venue`, `venue_games` and `l3_vs_l5_momentum`. Since
 1.24.0 also `form_model` and `form2`: the four rates the weights in use read
 (`l5_shot_share`, `ssn_shot_share`, `ssn_xg_share`, `goal_diff_pg`), after the pull
-toward last season. The venue split and the last-3-games numbers are no longer used.
+toward last season. Since 1.25.0 `season_totals` and `l5_totals` hold shots for, shots
+against, goals for and goals against. The venue split and the last-3-games numbers are no longer used.
 
 Each entry in `absences` holds `player_id`, `name`, `position`, `toi_share`,
 `points_share`, `source` and an `injury_note` when the injury report has one. `source`
@@ -132,9 +133,14 @@ team in points and shots per game, and whether that lead is tied.
 | Key | Meaning |
 | --- | --- |
 | `last_date`, `last_games` | The last settled day and its games: `matchup`, `projected`, `win_prob`, `tier`, `actual`, scores, `last_period` (`REG`, `OT` or `SO`), `correct`, `market_prob`. |
-| `season` | `games`, `correct`, `accuracy`, `gate_cleared`, `gate_correct`, `gate_accuracy`, `brier`, `log_loss`, `by_tier`, `market` (model and market log loss on games with a captured line, and how often they agreed), `calibration`, `first_date`, `last_date`. |
+| `season` | `games`, `correct`, `accuracy`, `gate_cleared`, `gate_correct`, `gate_accuracy`, `brier`, `log_loss`, `by_tier`, `strong` (since 1.25.0: picks of 60 percent or more apart from the rest: `floor`, `games`, `correct`, `rest_games`, `rest_correct`), `market` (model and market log loss on games with a captured line, and how often they agreed), `calibration`, `first_date`, `last_date`. |
 
 The full game-by-game record is `state/results_ledger.csv` in the repository.
+`state/pick_details.csv` (since 1.25.0) keeps, for each settled game, the numbers behind
+the pick: both teams' shots and goals, each goalie and whether he was confirmed, the
+market's line used in the pick, and the last line read in the 20 minutes before puck
+drop. It is a record for later tests; no pick reads it. `state/late_lines.json` holds
+those late lines for 14 days.
 
 ## `standings`
 

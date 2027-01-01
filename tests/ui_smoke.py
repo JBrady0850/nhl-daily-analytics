@@ -921,6 +921,15 @@ def check_form_panel(pg, comp):
     return [f"model form weights: missing {w!r} in {text[:300]!r}" for w in want if w not in text]
 
 
+def check_strong_picks(pg, s):
+    """1.25.0: the Results tab counts the picks of 60 percent or more apart."""
+    pg.click('#tabs button[data-tab="results"]')
+    rows = pg.evaluate("() => [...document.querySelectorAll('section.strong-picks tbody tr')].map(r => [...r.cells].map(c => c.textContent.trim()))")
+    want = [["60% or more", str(s["games"]), str(s["correct"]), f"{s['correct'] / s['games'] * 100:.1f}%"],
+            ["Below 60%", str(s["rest_games"]), str(s["rest_correct"]), "-"]]
+    return [] if rows == want else [f"results strong picks: {rows} (want {want})"]
+
+
 CONTRAST_JS = """() => {
   const rgb = s => (s.match(/[\\d.]+/g) || []).map(Number);
   const lum = ([r, g, b]) => { const f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
@@ -1793,6 +1802,11 @@ def main():
                 fh.write("window.NDA_DATA=" + json.dumps(var) + ";\n")
             reload(pg)
             fails.extend(check_form_panel(pg, comp))
+        var["results"]["season"]["strong"] = {"floor": 0.6, "games": 210, "correct": 149, "rest_games": 0, "rest_correct": 0}
+        with open(os.path.join(noted, "data", "latest.js"), "w", encoding="utf-8") as fh:
+            fh.write("window.NDA_DATA=" + json.dumps(var) + ";\n")
+        reload(pg)
+        fails.extend(check_strong_picks(pg, var["results"]["season"]["strong"]))
         # outline tags stay readable in every theme (John, 2026-11-02)
         with open(os.path.join(noted, "data", "latest.js"), "w", encoding="utf-8") as fh:
             fh.write("window.NDA_DATA=" + json.dumps(mkd) + ";\n")
