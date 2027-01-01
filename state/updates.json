@@ -1,18 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.13",
-   "date": "2026-12-28",
-   "n": 13,
-   "utc": "2026-12-28T22:01:10Z",
-   "why": "Game-day watch: CAR goalie: Pyotr Kochetkov (no report) -> Pyotr Kochetkov (Confirmed), reported by Cory Lavalette",
-   "changes": [
-    "CAR goalie: Pyotr Kochetkov (projected) to Pyotr Kochetkov (confirmed)",
-    "Final: VGK 3, MIN 4 in overtime, the pick won",
-    "New Game Score (latest finished game): MIN, VGK"
-   ]
-  },
-  {
    "id": "2026-12-28.14",
    "date": "2026-12-28",
    "n": 14,
@@ -881,6 +869,24 @@
     "Injury list: removed Luke Hughes (NJD)",
     "Injury list: 9 more changes",
     "Lines changed: BOS"
+   ]
+  },
+  {
+   "id": "2027-01-01.9",
+   "date": "2027-01-01",
+   "n": 9,
+   "utc": "2027-01-01T21:51:07Z",
+   "why": "Game-day watch: PIT goalie: Sergei Murashov (Likely) -> Sergei Murashov (Confirmed), reported by Seth Rorabaugh",
+   "changes": [
+    "PIT goalie: Sergei Murashov (projected) to Sergei Murashov (confirmed)",
+    "Injury list: added Matt Grzelcyk (BUF, IR)",
+    "Injury list: added Alexander Romanov (NYI, IR)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Evgeni Malkin (PIT, OUT)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 7 more changes",
+    "Lines changed: BUF, NYI, PHI, SJS"
    ]
   }
  ]
