@@ -1,19 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.11",
-   "date": "2026-12-28",
-   "n": 11,
-   "utc": "2026-12-28T19:46:20Z",
-   "why": "Game-day watch: LAK goalie: Anton Forsberg (no report) -> Anton Forsberg (Likely), reported by Zach Dooley",
-   "changes": [
-    "Injury list: removed Brennan Othmann (CGY)",
-    "Injury list: Mikko Rantanen (DAL) IR to LTIR",
-    "Injury list: Zack Ostapchuk (SJS) OUT to IR",
-    "Injury list: Michael Misa (SJS) DTD to OUT"
-   ]
-  },
-  {
    "id": "2026-12-28.12",
    "date": "2026-12-28",
    "n": 12,
@@ -883,6 +870,16 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: added Miles Wood (TOR, LTIR)",
     "Injury list: 7 more changes"
+   ]
+  },
+  {
+   "id": "2027-01-01.7",
+   "date": "2027-01-01",
+   "n": 7,
+   "utc": "2027-01-01T20:17:36Z",
+   "why": "Game-day watch: PHI goalie: Joseph Woll (no report) -> Joseph Woll (Confirmed), reported by @NHLFlyers",
+   "changes": [
+    "No change to goalies, picks, results, injuries, lines or Game Scores"
    ]
   }
  ]
