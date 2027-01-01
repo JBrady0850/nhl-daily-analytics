@@ -1,16 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.14",
-   "date": "2026-12-28",
-   "n": 14,
-   "utc": "2026-12-28T22:46:05Z",
-   "why": "Scheduled update (4:45 PM Central)",
-   "changes": [
-    "Injury list: Zach Bogosian (MIN) OUT to IR"
-   ]
-  },
-  {
    "id": "2026-12-28.15",
    "date": "2026-12-28",
    "n": 15,
@@ -887,6 +877,16 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 7 more changes",
     "Lines changed: BUF, NYI, PHI, SJS"
+   ]
+  },
+  {
+   "id": "2027-01-01.10",
+   "date": "2027-01-01",
+   "n": 10,
+   "utc": "2027-01-01T22:01:11Z",
+   "why": "Game-day watch: PIT lineup changed on Daily Faceoff (Projected)",
+   "changes": [
+    "Lines changed: PIT"
    ]
   }
  ]
