@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-29.6",
-   "date": "2026-12-29",
-   "n": 6,
-   "utc": "2026-12-29T16:31:30Z",
-   "why": "Game-day watch: CGY goalie: Dustin Wolf (no report) -> Dustin Wolf (Confirmed), reported by Pat Steinberg; TBL goalie: Andrei Vasilevskiy (no report) -> Dennis Hildeby (Confirmed), reported by Eduardo Encina",
-   "changes": [
-    "CGY goalie: Dustin Wolf (projected) to Dustin Wolf (confirmed)",
-    "TBL goalie: Andrei Vasilevskiy (projected) to Dennis Hildeby (confirmed)"
-   ]
-  },
-  {
    "id": "2026-12-29.7",
    "date": "2026-12-29",
    "n": 7,
@@ -895,6 +884,24 @@
     "Injury list: removed Torey Krug (STL)",
     "Injury list: Jonah Gadjovich (FLA) LTIR to IR",
     "Injury list: 3 more changes"
+   ]
+  },
+  {
+   "id": "2027-01-02.8",
+   "date": "2027-01-02",
+   "n": 8,
+   "utc": "2027-01-02T17:46:22Z",
+   "why": "Game-day watch: MTL goalie: Jacob Fowler (no report) -> Jacob Fowler (Confirmed), reported by David Dwork; FLA lineup changed on Daily Faceoff (Jameson Olive)",
+   "changes": [
+    "MTL goalie: Jacob Fowler (projected) to Jacob Fowler (confirmed)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: Jake Oettinger (DAL) DTD to OUT",
+    "Injury list: 4 more changes",
+    "Lines changed: CGY, FLA"
    ]
   }
  ]
