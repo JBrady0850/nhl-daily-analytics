@@ -1,23 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-28.17",
-   "date": "2026-12-28",
-   "n": 17,
-   "utc": "2026-12-28T23:46:30Z",
-   "why": "Game-day watch: TBL lineup changed on Daily Faceoff (Benjamin Pierce); FLA lineup changed on Daily Faceoff (Jameson Olive)",
-   "changes": [
-    "Injury list: removed Alexander Romanov (NYI)",
-    "Injury list: removed Oliver Bjorkstrand (NYR)",
-    "Injury list: removed Igor Shesterkin (NYR)",
-    "Injury list: removed Joe Veleno (NYR)",
-    "Injury list: removed Nikita Grebenkin (PHI)",
-    "Injury list: removed Ryan Graves (PIT)",
-    "Injury list: 5 more changes",
-    "Lines changed: FLA, TBL"
-   ]
-  },
-  {
    "id": "2026-12-28.18",
    "date": "2026-12-28",
    "n": 18,
@@ -888,6 +871,27 @@
    "why": "Run by hand",
    "changes": [
     "No change to goalies, picks, results, injuries, lines or Game Scores"
+   ]
+  },
+  {
+   "id": "2027-01-02.1",
+   "date": "2027-01-02",
+   "n": 1,
+   "utc": "2027-01-02T15:01:18Z",
+   "why": "Scheduled update (9:00 AM Central)",
+   "changes": [
+    "First update for Sat, Jan 2: 14 games",
+    "New Game Score (latest finished game): ANA, MIN, NJD, PHI, PIT, SJS",
+    "Game Score rescored with newer inputs: BOS, CHI, FLA, NSH",
+    "Season record: 5 more games settled (654 in all)",
+    "Injury list: added Alex Killorn (ANA, DTD)",
+    "Injury list: added Mathieu Olivier (CBJ, IR)",
+    "Injury list: added Anton Frondell (CHI, DTD)",
+    "Injury list: added Alec Regula (EDM, IR)",
+    "Injury list: added Darcy Kuemper (LAK, OUT)",
+    "Injury list: added Anthony Mantha (NJD, OUT)",
+    "Injury list: 6 more changes",
+    "Lines changed: BOS, CGY, NSH, PIT, SEA, TBL, TOR"
    ]
   }
  ]

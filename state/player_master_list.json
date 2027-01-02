@@ -1,7 +1,7 @@
 {
 "season": "20262027",
-"generated": "2027-01-01",
-"count": 802,
+"generated": "2027-01-02",
+"count": 803,
 "players": [
 {
 "team": "ANA",
@@ -5210,6 +5210,14 @@
 "position": "R",
 "role": "skater",
 "jersey": 49
+},
+{
+"team": "TOR",
+"name": "Aatu R\u00e4ty",
+"player_id": "8482691",
+"position": "C",
+"role": "skater",
+"jersey": 26
 },
 {
 "team": "TOR",
