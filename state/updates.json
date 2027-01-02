@@ -1,17 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-29.3",
-   "date": "2026-12-29",
-   "n": 3,
-   "utc": "2026-12-29T16:01:35Z",
-   "why": "Game-day watch: PIT goalie: Sergei Murashov (no report) -> Sergei Murashov (Likely), reported by King Jemison; NYR goalie: Dylan Garand (Likely) -> Dylan Garand (Confirmed), reported by Vince Mercogliano; OTT goalie: Linus Ullmark (no report) -> Linus Ullmark (Likely), reported by TSN 1200",
-   "changes": [
-    "NYR goalie: Dylan Garand (projected) to Dylan Garand (confirmed)",
-    "Lines changed: BOS, OTT"
-   ]
-  },
-  {
    "id": "2026-12-29.4",
    "date": "2026-12-29",
    "n": 4,
@@ -893,6 +882,26 @@
     "WSH goalie: Logan Thompson (projected) to Logan Thompson (confirmed)",
     "Injury list: added Claude Giroux (OTT, DTD)",
     "Lines changed: FLA, OTT"
+   ]
+  },
+  {
+   "id": "2027-01-02.5",
+   "date": "2027-01-02",
+   "n": 5,
+   "utc": "2027-01-02T17:01:32Z",
+   "why": "Game-day watch: NSH goalie: Juuse Saros (no report) -> Juuse Saros (Likely), reported by Alex Daugherty; DAL goalie: Casey DeSmith (no report) -> Casey DeSmith (Likely), reported by Bruce LeVine; CGY goalie: Dustin Wolf (no report) -> Dustin Wolf (Confirmed), reported by Derek Wills; CBJ goalie: ...",
+   "changes": [
+    "CGY goalie: Dustin Wolf (projected) to Dustin Wolf (confirmed)",
+    "CBJ goalie: Jet Greaves (projected) to Jet Greaves (confirmed)",
+    "BUF goalie: Alex Lyon (projected) to Alex Lyon (confirmed)",
+    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
+    "Injury list: added Igor Shesterkin (NYR, LTIR)",
+    "Injury list: added Pavel Dorofeyev (NYR, DTD)",
+    "Injury list: added Nikita Grebenkin (PHI, IR)",
+    "Injury list: added Ryan Graves (PIT, IR)",
+    "Injury list: added Torey Krug (STL, LTIR)",
+    "Injury list: 4 more changes",
+    "Lines changed: DAL"
    ]
   }
  ]
