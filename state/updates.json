@@ -1,22 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-29.4",
-   "date": "2026-12-29",
-   "n": 4,
-   "utc": "2026-12-29T16:04:01Z",
-   "why": "Run by hand",
-   "changes": [
-    "STL @ COL: COL win chance 61.4% to 66.0%",
-    "DET @ NYR: NYR win chance 57.1% to 61.5%",
-    "VGK @ CHI: VGK win chance 55.3% to 58.5%",
-    "CBJ @ MTL: MTL win chance 54.0% to 57.7%",
-    "TOR @ ANA pick: TOR 50.9% to ANA 51.6%",
-    "TBL goalie: Dennis Hildeby (projected) to Andrei Vasilevskiy (projected)",
-    "NSH @ TBL: NSH win chance 52.9% to 50.3%"
-   ]
-  },
-  {
    "id": "2026-12-29.5",
    "date": "2026-12-29",
    "n": 5,
@@ -902,6 +886,17 @@
     "Injury list: added Torey Krug (STL, LTIR)",
     "Injury list: 4 more changes",
     "Lines changed: DAL"
+   ]
+  },
+  {
+   "id": "2027-01-02.6",
+   "date": "2027-01-02",
+   "n": 6,
+   "utc": "2027-01-02T17:16:18Z",
+   "why": "Game-day watch: STL goalie: Joel Hofer (no report) -> Joel Hofer (Confirmed), reported by St. Louis Blues",
+   "changes": [
+    "STL goalie: Joel Hofer (projected) to Joel Hofer (confirmed)",
+    "Lines changed: NYR"
    ]
   }
  ]
