@@ -1,27 +1,6 @@
 {
  "updates": [
   {
-   "id": "2026-12-29.1",
-   "date": "2026-12-29",
-   "n": 1,
-   "utc": "2026-12-29T15:01:41Z",
-   "why": "Scheduled update (9:00 AM Central)",
-   "changes": [
-    "First update for Tue, Dec 29: 11 games",
-    "New Game Score (latest finished game): BUF, CAR, DET, EDM, FLA, LAK, NSH, SJS, TBL, VAN, WPG, WSH",
-    "Game Score rescored with newer inputs: MIN, VGK",
-    "Season record: 7 more games settled (625 in all)",
-    "Model learning cycle 53 run",
-    "Injury list: added Mathieu Olivier (CBJ, IR)",
-    "Injury list: added Brennan Othmann (CGY, DTD)",
-    "Injury list: added Michael Brandsegg-Nygard (DET, DTD)",
-    "Injury list: added Ross Colton (NSH, DTD)",
-    "Injury list: added Oliver Bjorkstrand (NYR, IR)",
-    "Injury list: added Igor Shesterkin (NYR, IR)",
-    "2 more changes"
-   ]
-  },
-  {
    "id": "2026-12-29.2",
    "date": "2026-12-29",
    "n": 2,
@@ -900,6 +879,17 @@
     "Injury list: removed Ryan Graves (PIT)",
     "Injury list: removed Torey Krug (STL)",
     "Injury list: 4 more changes"
+   ]
+  },
+  {
+   "id": "2027-01-02.3",
+   "date": "2027-01-02",
+   "n": 3,
+   "utc": "2027-01-02T15:46:34Z",
+   "why": "Game-day watch: FLA goalie: Jacob Markstrom (Likely) -> Jacob Markstrom (Confirmed), reported by Doug Plagens; CBJ goalie: Jet Greaves (no report) -> Jet Greaves (Likely), reported by Mark Scheig; TBL goalie: Andrei Vasilevskiy (no report) -> Andrei Vasilevskiy (Likely), reported by Benjamin Pierce",
+   "changes": [
+    "FLA goalie: Jacob Markstrom (projected) to Jacob Markstrom (confirmed)",
+    "Lines changed: CBJ, WPG"
    ]
   }
  ]
